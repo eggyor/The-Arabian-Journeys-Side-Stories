@@ -75,7 +75,11 @@
     const narrow = vw <= 760;
     if (S.mode === 'gallery') {
       const H = zoom ? vh * 2.1 : narrow ? Math.min(vh * (vh < 600 ? 0.36 : vh < 700 ? 0.4 : 0.44), vw * 1.7) : vh * 0.93;
-      return { x: narrow ? vw / 2 : vw / 2 - Math.max(0, 60 - (vw - 1280) / 8), H: H, top: zoom ? vh * (narrow ? 0.13 : 0.05) : narrow ? Math.max(vh * 0.11, 68) : vh * 0.045, W: Math.min(vw, H * 0.84) };
+      if (narrow && zoom) { // 手機近看:頭像列和介紹之間,剛好放下半身
+        const y = Math.max(vh * 0.11, 68), z = Math.max(vh * 0.6, ($('.g-mood').offsetTop - y) / 0.5);
+        return { x: vw / 2, H: z, top: y, W: Math.min(vw, z * 0.84) };
+      }
+      return { x: narrow ? vw / 2 : vw / 2 - Math.max(0, 60 - (vw - 1280) / 8), H: H, top: zoom ? vh * 0.05 : narrow ? Math.max(vh * 0.11, 68) : vh * 0.045, W: Math.min(vw, H * 0.84) };
     }
     const H = Math.min(vh * 1.5, vw * (narrow ? 1.5 : 0.95)), high = S.mode === 'wait' || S.mode === 'pick' || S.mode === 'after' || S.mode === 'book';
     const off = narrow ? 0.24 : Math.max(0.2, Math.min(0.28, 0.17 + 130 / vw));
