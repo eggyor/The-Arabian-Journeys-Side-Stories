@@ -68,13 +68,14 @@
   function actor(id) { return cache[id] || (cache[id] = Live25D.load(id)); }
   const home = function () { const h = new Date().getHours(); return h >= 6 && h < 17 ? 'home' : 'home-dusk'; };
   let vw, vh, dpr;
-  function resize() { vw = innerWidth; vh = innerHeight; dpr = Math.min(devicePixelRatio || 1, vw < 760 ? 2 : 1.5); Backdrop.size(vw + 24, vh + 24); drawThread(); }
+  /* 用舞台的大小,不用 innerWidth:Android 會把超出畫面的立繪也算進 innerWidth,整頁就縮小歪掉 */
+  function resize() { vw = $('#stage').clientWidth; vh = $('#stage').clientHeight; dpr = Math.min(devicePixelRatio || 1, vw < 760 ? 2 : 1.5); Backdrop.size(vw + 24, vh + 24); drawThread(); }
   let zoom = false;
   function frameOf(slot) {
     const narrow = vw <= 760;
     if (S.mode === 'gallery') {
-      const H = zoom ? vh * 2.1 : narrow ? Math.min(vh * 0.44, vw * 1.7) : vh * 0.93;
-      return { x: narrow ? vw / 2 : vw / 2 - Math.max(0, 60 - (vw - 1280) / 8), H: H, top: zoom ? vh * (narrow ? 0.13 : 0.05) : narrow ? vh * 0.11 : vh * 0.045, W: Math.min(vw, H * 0.84) };
+      const H = zoom ? vh * 2.1 : narrow ? Math.min(vh * (vh < 600 ? 0.36 : vh < 700 ? 0.4 : 0.44), vw * 1.7) : vh * 0.93;
+      return { x: narrow ? vw / 2 : vw / 2 - Math.max(0, 60 - (vw - 1280) / 8), H: H, top: zoom ? vh * (narrow ? 0.13 : 0.05) : narrow ? Math.max(vh * 0.11, 68) : vh * 0.045, W: Math.min(vw, H * 0.84) };
     }
     const H = Math.min(vh * 1.5, vw * (narrow ? 1.5 : 0.95)), high = S.mode === 'wait' || S.mode === 'pick' || S.mode === 'after' || S.mode === 'book';
     const off = narrow ? 0.24 : Math.max(0.2, Math.min(0.28, 0.17 + 130 / vw));
@@ -227,7 +228,7 @@
   };
 
   /* ---------- 故事集 ---------- */
-  function openBook() { hush(); clearTimeout(murT); mode('book'); pose('host', 'idle'); if (!S.page) S.page = TEA.stories[0]; paintBook(); }
+  function openBook() { $('#book').classList.remove('reading'); hush(); clearTimeout(murT); mode('book'); pose('host', 'idle'); if (!S.page) S.page = TEA.stories[0]; paintBook(); }
   function paintBook(turn) {
     const box = $('#book .list'), top = box.scrollTop, art = $('#book article'), st = S.page, H = heard(); box.innerHTML = '';
     $('#book .count').textContent = T('count', { n: TEA.stories.length });
@@ -236,7 +237,7 @@
       box.append(el('h3', '', L(TEA.regions[r])));
       list.forEach(function (x) {
         const b = el('button', 'entry', L(x.title)); if (x === st) b.setAttribute('aria-current', 'page');
-        b.onclick = function () { S.page = x; paintBook(true); }; box.append(b);
+        b.onclick = function () { S.page = x; $('#book').classList.add('reading'); paintBook(true); }; box.append(b);
       });
     });
     box.scrollTop = top;
@@ -247,11 +248,11 @@
       const li = el('li'), who = TEA.guests.filter(function (g) { return H[st.id + '/' + e.id + '/' + g]; }), w = el('span', 'who');
       li.append(el('b', '', L(e.title)), el('span', 'src', T('from', { s: L(e.source) })));
       who.forEach(function (g) { const im = el('img'); im.src = 'assets/cast/' + g + '/icon.webp'; im.alt = im.title = nameOf(g); w.append(im); });
-      if (!who.length) w.textContent = T('noone'); li.append(w); ul.append(li);
+      if (!who.length) { w.textContent = T('noone'); w.classList.add('none'); } li.append(w); ul.append(li);
     });
-    const up = el('button', 'quiet up', T('index')); up.onclick = function () { $('#book').scrollTo({ top: 0 }); };
+    const up = el('button', 'quiet up', T('index')); up.onclick = function () { $('#book').classList.remove('reading'); };
     art.append(ul, up); art.scrollTop = 0;
-    if (turn) { const c = $('#book [aria-current]'); c.focus({ preventScroll: true }); if (vw <= 760) art.scrollIntoView({ block: 'start' }); }
+    if (turn && vw > 760) $('#book [aria-current]').focus({ preventScroll: true });
   }
   function start(st, short) {
     S.story = st; S.done = 0; S.ending = null; const R = S.R = parse(st.script, st.id), g = S.guest;
@@ -429,7 +430,7 @@
     box.append(el('hr'));
     btn(T('talk'), a.talking, function () { a.talking = !a.talking; galleryMoods(); });
     btn(T('near'), zoom, function () { zoom = !zoom; galleryMoods(); });
-    btn(T('back'), null, closeGallery).style.width = '100%';
+    btn(T('back'), null, closeGallery).className = 'back';
   }
 
   /* ---------- 開始 ---------- */

@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,viewport-fit=cover">
 <title>故事之外的茶席</title>
 <meta name="description" content="Ariadne 在家裡煮茶、說故事，你決定請哪一位朋友來聽、今天說哪一種結尾。">
 <link rel="icon" type="image/png" sizes="48x48" href="assets/icon/icon-48.png">
@@ -13,10 +13,12 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body data-mode="wait">
+<div id="stage" aria-hidden="true">
 <canvas id="bg" aria-hidden="true"></canvas>
 <div id="page" aria-hidden="true"></div>
 <canvas id="c-host" class="actor" aria-hidden="true"></canvas>
 <canvas id="c-guest" class="actor away" aria-hidden="true"></canvas>
+</div>
 <button id="advance" data-label="next"></button>
 
 <p id="murmur"></p>

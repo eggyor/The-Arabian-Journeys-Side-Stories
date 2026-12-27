@@ -8,6 +8,8 @@
 html,body{height:100%;overflow:hidden;background:#2b1b0f;color:var(--ink);font:500 18px/1.65 var(--serif)}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
 :focus-visible{outline:2px solid var(--sash);outline-offset:3px}
+body{position:fixed;inset:0;width:100%}
+#stage{position:absolute;inset:0;overflow:hidden}
 #bg{position:absolute;inset:-12px;width:calc(100% + 24px);height:calc(100% + 24px);filter:blur(1.2px)}
 /* 故事裡的場景,四周化成書頁 */
 #page{position:absolute;inset:0;background:url(../assets/ui/page.webp) center/cover;opacity:0;transition:opacity 1.2s;
@@ -110,6 +112,7 @@ body.bare #talk,body.shift #talk{opacity:0}
 .g-mood h3{width:100%;font:700 18px/1.5 var(--title);margin-top:8px}
 .g-mood button{width:33.33%;padding:3px 4px;color:var(--faded);text-align:left;font-size:17px}
 .g-mood button:hover,.g-mood [aria-pressed=true]{color:var(--sash)}.g-mood [aria-pressed=true]{font-weight:700}
+.g-mood .back{width:100%}
 .g-mood hr{width:100%;border:0;border-top:1px solid #a8782777;margin:8px 0}
 
 dialog{margin:auto;width:min(720px,calc(100vw - 16px));border:0;color:var(--ink);background:url(../assets/ui/tall.webp) center/100% 100%;padding:36px 44px}
@@ -121,25 +124,52 @@ dialog p{padding:4px 0}dialog p b{font:400 19px var(--title);color:var(--c);disp
 #sound label{display:flex;align-items:center;gap:16px;padding:9px 0}#sound label span{flex:0 0 92px;text-align:left}
 #sound input{flex:1;min-width:0;accent-color:var(--sash);height:28px}
 
+/* 手機:盡量一屏看完。按鈕的可按範圍至少約 36～44px 高 */
 @media (max-width:760px){
-  #wait{left:0;top:auto;bottom:0;transform:none;width:100vw;max-height:64vh;padding:24px 24px max(18px,env(safe-area-inset-bottom))}
-  h1{font-size:25px}:lang(en) h1{font-size:27px}.lead{margin:2px 0 8px}
-  .face img{width:60px}#guests{gap:4px;margin:4px 0}.face{font-size:16px}
-  #murmur{left:auto;right:8px;top:12vh;bottom:auto;transform:none;width:47vw;padding:18px;font-size:16px;line-height:1.5}
-  #after{top:68%;max-height:60vh;padding:32px 34px}
-  #pick{top:auto;bottom:4px;transform:translateX(-50%);max-height:62vh;padding:26px 24px 18px;width:calc(100vw - 8px)}
-  #book{right:4px;width:calc(100vw - 8px);height:calc(100vh - 12px);overflow:auto;padding:34px 30px}[data-mode=book] #book{display:block}
-  #book .index{border:0;border-bottom:1px solid #8b623455;padding:0 0 12px;margin-bottom:16px}#book .index .list{max-height:34vh}#book article{overflow:visible;padding:0;scroll-margin-top:34px}#book .up{display:inline-block;margin:16px 0 10px}#book article h2{font-size:27px}
-  #talk{height:196px;padding:26px 28px 14px;bottom:max(6px,env(safe-area-inset-bottom))}.line,:lang(en) .line{font-size:19px;line-height:1.6}.name{font-size:21px}
-  #tools{right:4px;left:4px;top:4px;justify-content:space-around;padding:4px 6px}#tools button{padding:7px 4px;font-size:15px}
-  #fork{padding-left:44px;top:70%}#fork svg{width:46px}.opts{gap:7px}.opts button{padding:13px 20px}.opts b{font-size:19px}.opts span{font-size:16px}
-  .g-cast{left:0;right:0;top:6px;bottom:auto;flex-direction:row;gap:0}.g-cast .face{flex:1;width:auto;font-size:12px}.g-cast .face img{width:44px}
-  .g-mood{left:0;right:0;width:auto;top:auto;bottom:0;transform:none;max-height:51vh;padding:18px 24px}.g-info{font-size:16px}.g-info h2{font-size:25px}.g-info dl{margin:2px 0 4px}.g-info p{line-height:1.5}.g-mood button{width:25%;font-size:15px;padding:4px 2px}.g-mood h3{margin:0;font-size:16px}.g-mood hr{margin:3px 0}
-  dialog{padding:26px 24px}
+  body{font-size:15px;line-height:1.5}
+  .panel{filter:drop-shadow(0 4px 10px #2010058c)}
+  h1{font-size:22px}:lang(en) h1{font-size:23px}h2{font-size:18px}:lang(en) h2{font-size:20px}
+  .go{padding:9px 28px;margin-top:4px}.quiet{padding:8px 6px;text-underline-offset:4px}
+  #wait{left:0;top:auto;bottom:0;transform:none;width:100%;max-height:96%;padding:20px 18px max(10px,env(safe-area-inset-bottom))}
+  #wait h2{display:none}.lead{margin:0 0 6px}
+  #guests{grid-template-columns:repeat(6,1fr);gap:0;margin:2px 0 6px}
+  .face,.g-cast .face{font-size:12px;line-height:1.25}.face img{width:48px;border-width:2px}
+  #random{padding:6px 18px;margin-bottom:2px}#status{min-height:24px}.foot{gap:0 10px;margin-top:2px;font-size:14.5px}.foot .quiet{padding:8px 3px}
+  #murmur{left:auto;right:8px;top:9%;bottom:auto;transform:none;width:44%;padding:14px 16px;font-size:14px;line-height:1.45}
+  #after{top:auto;bottom:8px;transform:translateX(-50%);width:calc(100% - 16px);max-height:96%;padding:24px 28px 18px}.src{margin:2px 0 4px}.acts .go{margin:6px 0}
+  #pick{top:auto;bottom:4px;transform:translateX(-50%);max-height:68%;padding:20px 20px 10px;width:calc(100% - 8px)}#any{margin-top:2px}
+  .chips{gap:0 12px;margin:0 0 2px}.chips button{font-size:14px;padding:7px 3px}
+  #pick h3,#book h3,:lang(en) #pick h3,:lang(en) #book h3{font-size:14px}#pick h3{margin:4px 0 0}
+  .row{padding:7px 6px}.row b,:lang(en) .row b{font-size:18px}.row .place{font-size:14px}
+  .more{padding:0 10px 8px 6px}.more p{line-height:1.45}.more .tip{font-size:14px}.more .go{padding:7px 20px;margin:6px 12px 0 0}
+  [data-mode=book] #book{display:flex}
+  #book{flex-direction:column;right:4px;width:calc(100% - 8px);height:calc(100% - 12px);padding:26px 24px 14px}
+  #book .index{flex:1;border:0;padding:0}#book.reading .index,#book:not(.reading) article{display:none}
+  #book .index h2{font-size:21px}#book .index h3{margin-top:8px}.count{font-size:14px}.entry{padding:7px 8px;font-size:17px}#book-back{margin-top:4px}
+  #book article{flex:1;display:flex;flex-direction:column;padding:0}#book article>*{flex:none}#book article h2{font-size:22px}#book article h3{margin-top:7px}
+  #book article>p,:lang(en) #book article>p{font-size:14.5px;line-height:1.5}#book ul{margin-top:2px}
+  #book li{padding:3px 0 3px 10px;margin-top:5px;column-gap:12px}#book li b,:lang(en) #book li b{font-size:16px}#book li .src{font-size:12.5px;line-height:1.35}.who{font-size:12.5px}.who img{width:28px;height:28px}
+  #book .up{display:block;position:absolute;right:20px;top:22px}#book article h2{padding-right:90px}.who.none{display:none}
+  #talk{width:calc(100% - 12px);height:146px;padding:18px 24px 10px;bottom:max(6px,env(safe-area-inset-bottom))}.line,:lang(en) .line{font-size:17px;line-height:1.5;margin-top:1px}.name{font-size:18px;min-height:24px}
+  #tools{right:4px;left:4px;top:4px;justify-content:space-around;padding:2px 4px}#tools button{min-width:36px;padding:9px 4px;font-size:14px;line-height:1.3}
+  #fork{width:calc(100% - 12px);padding-left:40px;top:auto;bottom:14px;transform:translateX(-50%)}#fork svg{width:42px}.opts{gap:5px}.opts button{padding:10px 18px}.opts b,:lang(en) .opts b{font-size:17px}.opts span{font-size:14px}.opts em{font-size:13px;line-height:24px}
+  .g-cast{left:0;right:0;top:6px;bottom:auto;flex-direction:row;gap:0}.g-cast .face{flex:1;width:auto}.g-cast .face img{width:40px}
+  .g-mood{left:0;right:0;width:auto;top:auto;bottom:0;transform:none;max-height:56%;padding:14px 20px max(6px,env(safe-area-inset-bottom))}
+  .g-info h2{font-size:21px}.g-info dl{margin:0 0 2px;gap:0 12px;line-height:1.4}.g-info p,:lang(en) .g-info p{line-height:1.4}
+  .g-mood button{width:25%;font-size:14.5px;padding:9px 2px;line-height:1.3}.g-mood .back{width:50%;text-align:right}.g-mood h3{display:none}.g-mood hr{margin:3px 0}
+  dialog{padding:22px 20px 16px}#sound label{padding:4px 0}
+}
+/* 很矮的手機(例如 iPhone SE、網址列展開時) */
+@media (max-width:760px) and (max-height:600px){
+  .lead{display:none}#wait{padding-top:16px}#murmur{top:7%}
+  #book{padding-top:20px}#book article>p,:lang(en) #book article>p{font-size:13.5px;line-height:1.42}#book article h3{margin-top:4px}#book li{margin-top:3px;padding:1px 0 1px 10px}
+  .g-info{font-size:14px}.g-mood{max-height:60%}.g-mood button{padding:8px 2px}
 }
 @media (max-height:700px) and (min-width:761px){.g-mood{font-size:16px;padding:20px 30px}.g-info h2{font-size:26px}.g-info p{line-height:1.5}.g-mood hr{margin:5px 0}.g-mood button{font-size:16px;padding:1px 4px}}
 @media (max-height:560px) and (min-width:761px){
   #talk{height:138px;padding:16px 44px 8px;bottom:6px}.name{font-size:20px;min-height:24px}.line,:lang(en) .line{font-size:19px;line-height:1.5;margin:0}
-  .lead{display:none}.face img{width:48px}#guests{grid-template-columns:repeat(6,1fr);gap:4px;margin:2px 0}.face{font-size:14px}.panel{padding:22px 34px}h1,:lang(en) h1{font-size:24px}
+  .lead{display:none}.face img{width:48px}#guests{grid-template-columns:repeat(6,1fr);gap:4px;margin:2px 0}.face{font-size:14px}.panel{padding:16px 34px 12px}h1,:lang(en) h1{font-size:23px}
+  body{font-size:16px}#wait h2{display:none}#random{margin-bottom:4px}.go{margin-top:2px}.foot{margin-top:4px}
+  #murmur{left:18%;width:30vw;bottom:16px;padding:12px 18px;font-size:15px;line-height:1.45}
 }
 @media (prefers-reduced-motion:reduce){.actor,#talk{transition:opacity .3s}}
