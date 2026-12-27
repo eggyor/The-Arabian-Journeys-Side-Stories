@@ -1,12 +1,15 @@
 # -*- coding: utf-8 -*-
-"""把 ../2.5D、../scenes、../characters 的原始素材轉成網頁用的輕量版。
-在 tea-stories 資料夾執行:  python tools/build_assets.py
+"""把原始素材資料夾裡的 2.5D、scenes、characters 轉成網頁用的輕量版。
+在網頁資料夾執行:  python tools/build_assets.py [cast] [scenes]
+原始素材資料夾叫「The Arabian Journeys_Side Stories」,會自動在附近找。
+找不到時用環境變數 TEA_SRC 指定完整路徑。
 需要:  pip install pillow
 原始素材只讀不寫。換了立繪或背景,再跑一次就好。
 
 做的事:
  1. 每個圖層裁掉透明邊,只留有畫東西的範圍,並記下位置(box)。
- 2. 高度超過 MAX_H 的圖縮到 MAX_H。
+ 2. 立繪高度超過 MAX_H 的縮到 MAX_H,頭像縮到 ICON。背景維持原尺寸,只重新壓縮。
+    (1920x1080 全螢幕時立繪大約 1:1、背景已經放大 1.7 倍,尺寸再小就會模糊。)
  3. 補上 model.json 漏接的檔案(見 FIX)。
  4. 產生 assets/models.js(所有角色設定,一個檔案)。
 """
@@ -14,9 +17,16 @@ import json, os, sys
 from PIL import Image
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SRC = os.path.dirname(HERE)
-OUT = os.path.join(HERE, 'assets')
+NAME = 'The Arabian Journeys_Side Stories'
+UP = os.path.dirname(HERE)
+SRC = next((d for d in (os.environ.get('TEA_SRC'), UP, os.path.join(UP, NAME), os.path.join(os.path.dirname(UP), NAME))
+            if d and os.path.isdir(os.path.join(d, '2.5D'))), None)
+if not SRC:
+    sys.exit('找不到原始素材資料夾,請用環境變數 TEA_SRC 指定')
+OUT = os.environ.get('TEA_OUT') or os.path.join(HERE, 'assets')
 MAX_H = 1872
+ICON = 160          # 頭像最大顯示 78px,留兩倍給高解析度螢幕
+Q_CAST, Q_SCENE = 82, 72
 CAST = ['Ariadne', 'Nadir', 'Ahd', 'Vellamo', 'Mizan', 'Chandani', 'Shirin']
 # model.json 裡指到不存在的檔案 → 實際檔案
 FIX = {('Nadir', 'accessories_top'): 'hair_chain.webp',
@@ -40,7 +50,7 @@ def cut(src, dst):
     if H > MAX_H:
         k = MAX_H / H
         im = im.resize((max(1, round(im.width * k)), max(1, round(im.height * k))), Image.LANCZOS)
-    im.save(dst, 'WEBP', quality=90, method=4)
+    im.save(dst, 'WEBP', quality=Q_CAST, alpha_quality=90, method=6)
     return [round(b[0] / W, 5), round(b[1] / H, 5), round((b[2] - b[0]) / W, 5), round((b[3] - b[1]) / H, 5)]
 
 
@@ -82,7 +92,7 @@ def cast():
         ph = {k: v for k, v in m['physics'].items() if k not in ('bgMode', 'stardust')}
         models[cid] = {'w': w, 'h': h, 'physics': ph, 'layers': layers}
         ic = os.path.join(SRC, 'characters', cid, cid + '_idle_icon.webp')
-        Image.open(ic).save(os.path.join(o, 'icon.webp'), 'WEBP', quality=90)
+        Image.open(ic).convert('RGBA').resize((ICON, ICON), Image.LANCZOS).save(os.path.join(o, 'icon.webp'), 'WEBP', quality=85, method=6)
         print(name, 'ok')
     with open(os.path.join(OUT, 'models.js'), 'w', encoding='utf-8') as f:
         f.write('/* 由 tools/build_assets.py 產生,不要手改 */\nwindow.TEA_MODELS = ' + json.dumps(models, ensure_ascii=False) + ';\n')
@@ -95,8 +105,7 @@ def scenes():
         d = os.path.join(SRC, 'scenes', sub)
         for f in sorted(os.listdir(d)):
             if f.endswith('.webp') and 'overlay' not in f:
-                with open(os.path.join(d, f), 'rb') as a, open(os.path.join(o, f), 'wb') as b:
-                    b.write(a.read())
+                Image.open(os.path.join(d, f)).convert('RGB').save(os.path.join(o, f), 'WEBP', quality=Q_SCENE, method=6)
 
 
 if __name__ == '__main__':
