@@ -4,7 +4,7 @@ Ariadne 在家裡煮茶、說故事，玩家決定請哪一位朋友來聽、說
 
 ## 放上 GitHub Pages
 
-只上傳這個 `tea-stories` 資料夾裡的東西，不要連外層一起傳（外層有主遊戲的劇透文件和原始素材）。
+這個 repository 只放網頁本身。主遊戲的劇透文件和原始素材留在另一個資料夾，不要複製進來。
 推上去之後，在 repo 的 Settings → Pages，Source 選 Deploy from a branch，再選 main 和 / (root)。
 
 ## 檔案

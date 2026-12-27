@@ -347,7 +347,7 @@
     }).join('');
   }
   function tell(e) {
-    S.ending = e; S.done = S.story.parts.length; const sec = S.R['end ' + e.id];
+    S.ending = e; pose('guest', 'idle'); S.done = S.story.parts.length; const sec = S.R['end ' + e.id];
     S.queue = part(sec, 'tale').concat({ scene: 'home' }, part(sec, 'after'), part(sec, S.guest), { go: openAfter });
     mode('talk'); next();
   }
