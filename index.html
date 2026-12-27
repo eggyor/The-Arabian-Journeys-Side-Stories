@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>故事之外的茶席</title>
+<meta name="description" content="Ariadne 在家裡煮茶、說故事，你決定請哪一位朋友來聽、今天說哪一種結尾。">
+<link rel="icon" href="assets/cast/ariadne/icon.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-mode="wait">
+<canvas id="bg" aria-hidden="true"></canvas>
+<div id="page" aria-hidden="true"></div>
+<canvas id="c-host" class="actor" aria-hidden="true"></canvas>
+<canvas id="c-guest" class="actor away" aria-hidden="true"></canvas>
+<button id="advance" data-label="next"></button>
+
+<p id="murmur"></p>
+<main id="wait" class="panel">
+  <h1 data-t="title"></h1>
+  <p class="lead" data-t="lead"></p>
+  <h2 data-t="guests"></h2>
+  <div id="guests"></div>
+  <button id="random" data-id="random" data-t="random"></button>
+  <p id="status" role="status"></p>
+  <button id="open" class="go"></button>
+  <div class="foot"><button id="to-book" class="quiet" data-t="book"></button><button id="to-gallery" class="quiet" data-t="gallery"></button><button class="quiet snd" data-t="sound"></button><button class="quiet lang"></button></div>
+</main>
+
+<section id="pick" class="panel"><h2 data-t="pick"></h2><div class="chips"></div><div class="list"></div><button id="any" class="quiet" data-t="any"></button></section>
+
+<section id="book" class="panel"><nav class="index"><h2 data-t="book"></h2><p class="count"></p><div class="list"></div><button id="book-back" class="quiet" data-t="back"></button></nav><article></article></section>
+
+<section id="talk" aria-live="polite">
+  <svg id="thread" aria-hidden="true"></svg>
+  <div class="name"></div>
+  <p class="line"></p>
+</section>
+
+<section id="fork" data-label="fork"><svg aria-hidden="true"></svg><div class="opts"></div></section>
+
+<section id="after" class="panel"><h2></h2><p class="src"></p><div class="acts"></div></section>
+
+<nav id="tools">
+  <button id="t-auto" aria-pressed="false" data-t="auto"></button>
+  <button id="t-log" data-t="log"></button>
+  <button id="t-hide" aria-pressed="false" data-t="hide"></button>
+  <button class="snd" data-t="sound"></button>
+  <button class="lang"></button>
+  <button id="t-leave" data-t="leave"></button>
+</nav>
+
+<section id="gallery"><div class="g-cast" role="group" data-label="cast"></div><div class="g-mood" role="group" data-label="mood"></div></section>
+
+<dialog id="log"><h2 data-t="said"></h2><div></div><form method="dialog"><button class="go" data-t="close"></button></form></dialog>
+
+<dialog id="sound"><h2 data-t="sound"></h2><div>
+  <label><span data-t="music"></span><input type="range" min="0" max="100" data-kind="music"></label>
+  <label><span data-t="ambient"></span><input type="range" min="0" max="100" data-kind="ambient"></label>
+</div><form method="dialog"><button class="go" data-t="close"></button></form></dialog>
+
+<script src="assets/models.js"></script>
+<script src="js/config.js"></script>
+<script src="js/live25d.js"></script>
+<script src="js/backdrop.js"></script>
+<script src="js/sound.js"></script>
+<script src="stories/_visits.js"></script>
+<!-- 新的故事加在這裡 -->
+<script src="stories/feather-robe.js"></script>
+<script src="stories/pied-piper.js"></script>
+<script src="stories/urashima.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
