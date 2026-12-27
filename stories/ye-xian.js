@@ -53,7 +53,7 @@ a|idle|國王的人拿著那隻鞋，一家一家找，現在找到她家了。|
 g|idle|我後來在院子裡練習走路沒有聲音。舅舅問我是不是在偷吃。|I walked round and round our courtyard, trying to make no sound. Uncle asked if I was stealing food.
 g|happy|好了，換你說。她站在爐子旁邊。|Right, your turn. She's by the stove.
 @ahd
-g|idle|後母說家裡沒有別人了。我記得這句。|"There's no one else here," the stepmother said. I remember that.
+g|idle|後母說：「家裡沒有別人了。」我記得這句。|"There's no one else here," the stepmother said. I remember that.
 g|angry|繼續。讓她走出來。|Go on. Let her come out.
 @vellamo
 g|idle|每次有人送我新衣服，我現在都會想一下，那舊的你要拿去做什麼。|These days when someone gives me something new to wear, I wonder what they want the old one for.
@@ -108,7 +108,7 @@ a|idle|有一天打水，她撈到一條小魚，紅色的鰭，金色的眼睛�
 a|idle|她把魚養在盆子裡。魚天天長大，換了好幾個盆都裝不下。|She kept it in a bowl. It grew every day, and outgrew one bowl after another.
 a|idle|最後只好放進後院的池塘。她每餐省一口，拿去餵魚。|In the end she had to put it in the pond out the back. She saved it a mouthful from every meal.
 a|idle|她一來，魚就把頭靠在岸邊。別人來，魚就不出來。|When she came, it would rest its head on the bank. For anyone else, it stayed down.
-a|idle|後母知道了。她對女孩說，你好辛苦，我給你做了一件新衣服。|The stepmother found out. You work so hard, she told the girl. I've made you a new dress.
+a|idle|後母知道了。她對女孩說：「你好辛苦，我給你做了新衣服。」|The stepmother found out. "You work so hard," she told the girl. "I've made you a new dress."
 a|idle|女孩穿著新衣服，到好遠的地方打水。後母就穿上那件舊的。|Off went the girl in her new dress, to fetch water a long way away. And the stepmother put on the old one.
 a|idle|她走到池邊，喊了一聲。魚把頭靠過來，她從袖子裡抽出刀。|She went to the pond and called. The fish laid its head on the bank, and she drew a knife from her sleeve.
 a|sad|如果是我寫，那條魚會先看一眼她的臉。牠只認得那件舊衣服。|If I were writing it, the fish would look at her face first. All it knew was that old dress.
@@ -141,11 +141,11 @@ a|idle|後母把魚煮來吃了，還說味道特別好。骨頭埋在糞堆底�
 s|farmland-dusk
 a|idle|女孩回來，喊了好多聲，水面都沒有動。她跑到野外去哭。|The girl came home and called and called, and the water never stirred. She ran out into the fields and cried.
 a|idle|有個人忽然從天上下來。他披著頭髮，穿著粗布衣服。|Then a man came down out of the sky. His hair was loose, and his clothes were rough.
-a|idle|他說，別哭了，你的魚被後母殺了。骨頭在糞堆底下。|Don't cry, he said. Your stepmother has killed your fish. The bones are under the dung heap.
-a|idle|去挖出來，藏在房間裡。你想要什麼，就跟骨頭說。|Dig them up and hide them in your room. Whatever you want, tell the bones.
+a|idle|他說：「別哭了，你的魚被後母殺了。骨頭在糞堆底下。」|"Don't cry," he said. "Your stepmother has killed your fish. The bones are under the dung heap."
+a|idle|他又說：「去挖出來，藏在房間裡。想要什麼，就跟骨頭說。」|"Dig them up and hide them in your room," he went on. "Whatever you want, tell the bones."
 a|idle|她照做了。要珠子就有珠子，要吃的就有吃的。|So she did. When she asked for pearls, there were pearls. When she asked for food, there was food.
 a|idle|不過她白天還是去砍柴，晚上還是睡在爐灶旁邊，誰都沒有說。|But by day she still cut wood, and by night she still slept by the stove. She didn't tell a soul.
-a|sad|如果是我寫，她第一個願望會先問，能不能讓魚回來。|If I were writing it, her first wish would be to ask if the fish could come back.
+a|sad|如果是我寫，她的第一個願望會先問能不能讓魚回來。|If I were writing it, her first wish would be to ask if the fish could come back.
 @nadir
 g|idle|骨頭可以留好幾千年。肉不見了，形狀還在。|Bones can last for thousands of years. The flesh goes, and the shape stays.
 g|nervous|……牠死了以後，還在照顧她。|…So it was dead, and still looking after her.
@@ -177,7 +177,7 @@ a|idle|一年一次的節日到了。我想大概像開齋節，整座城的人�
 a|idle|後母帶著妹妹去玩，叫女孩留在家裡看果樹。|The stepmother took the sister and left the girl at home to mind the fruit trees.
 a|idle|等她們走遠，她跟魚骨說了一聲。|She waited until they were well away. Then she had a word with the bones.
 a|idle|她穿上翠鳥羽毛那種綠的衣服，踩著一雙金鞋，也去了。|She put on a dress as green as a kingfisher and a pair of gold shoes, and she went, too.
-a|idle|每個人都回頭看她。妹妹說，媽媽，那個人好像姊姊。|Everyone turned to look. Mother, said the sister, that girl looks just like her.
+a|idle|每個人都回頭看她。妹妹說：「媽媽，那個人好像姊姊。」|Everyone turned to look. "Mother," said the sister, "that girl looks just like her."
 a|idle|女孩聽見了，轉身就跑。跑得太急，掉了一隻鞋。|The girl heard, and ran. She ran so fast that she lost a shoe.
 a|idle|後母趕回家一看，她抱著果樹，在樹下睡著了。|The stepmother hurried home, and there she was, asleep under a fruit tree with her arms round it.
 @nadir
@@ -216,7 +216,7 @@ a|idle|國王叫宮裡的人試穿，又叫全國的女人試穿。沒有一個�
 a|sad|他不信鞋是撿來的，把那個人關起來審問。我總覺得他好冤枉。|He didn't believe it had been found, so he had the man locked up. Poor man. All he did was bend down.
 s|private-courtyard-dusk
 a|idle|國王的人只好一家一家找，找到了女孩住的地方。|So the king's men went from house to house, until they came to where the girl lived.
-a|idle|妹妹試了，穿不進去。後母說，沒有了，家裡沒有別人了。|The sister tried it. It wouldn't go on. That's all, said the stepmother. There's no one else here.
+a|idle|妹妹試了，穿不進去。後母說：「沒有了，家裡沒有別人了。」|The sister tried it. It wouldn't go on. "That's all," said the stepmother. "There's no one else here."
 a|idle|爐灶旁邊站著一個女孩。她臉上有灰，手藏在背後。|By the stove stood a girl, with ash on her face and her hands behind her back.
 @nadir
 g|surprised|踩在石頭上沒有聲音？！那是怎麼做的？底要很軟，又不能會彎！|No sound on stone?! How do you make that? The sole has to be soft, but it mustn't bend!
@@ -239,7 +239,7 @@ a|idle|後母擋在前面。|The stepmother's in the way.
 g|idle|那就蹲低一點，從下面看。我找小驢子，都是找很小的腳。|Then crouch down and look underneath. That's how I find the foals. You look for very little feet.
 @shirin
 g|angry|「家裡沒有別人了」！人家天天幫你燒飯耶！|"There's no one else here"! She cooks your dinner every single day!
-g|sad|這句最傷人了。我去年生病三天，回來老闆問我，咦，你有請假嗎。|That's the cruellest line of all. I was off ill for three days last year, and my boss said, oh, were you away?
+g|sad|這句最傷人了。我去年生病三天，老闆問我：「咦，你有請假嗎？」|That's the cruellest line of all. I was ill for three days last year, and my boss said, "Oh, were you away?"
 a|sad|……我會記得你請假的。|…I'd notice if you were away.
 
 # fork
@@ -248,7 +248,7 @@ a|idle|西邊還有兩種。所以是三種。今天說哪一種呢？|And the w
 
 # end tide
 s|private-courtyard-dusk
-a|idle|這是東邊的說法。寫書的人說，是家裡一個老家人講給他聽的。|This is how it goes in the east. The man who wrote it down heard it from an old servant in his house.
+a|idle|這是東邊的說法。寫書的人說是家裡一個老家人講給他聽的。|This is how it goes in the east. The man who wrote it down heard it from an old servant in his house.
 a|idle|女孩穿上兩隻鞋，走了出來。國王帶她回海島，魚骨也帶走了。|The girl put on both shoes and came forward. The king took her home to his island, and the bones, too.
 a|idle|天上飛來石頭，打死了後母和妹妹。村裡的人可憐她們，就埋了。|Stones flew out of the sky and killed the stepmother and sister. The villagers pitied them, and buried them.
 s|palace-hall-dusk
@@ -313,7 +313,7 @@ a|idle|她把南瓜變成馬車，又從鼠籠裡挑了鬍子最長的老鼠，�
 a|idle|鞋是玻璃做的。只有一件事要記住，半夜十二點，全部會變回去。|The shoes were glass. There was only one rule. At midnight, everything would turn back.
 s|private-courtyard-dusk
 a|idle|所以她才跑，才掉了鞋。現在，那隻鞋來到她家了。|That's why she'd run, and lost the shoe. And now it had come to her door.
-a|idle|她笑著說，讓我試試看好嗎？這裡的姊姊有兩個，都笑她。|She smiled and said, may I try? There are two stepsisters here, and they both laughed at her.
+a|idle|她笑著說：「讓我試試看好嗎？」這裡的姊姊有兩個，都笑她。|"May I try?" she said, smiling. There are two stepsisters here, and they both laughed at her.
 a|idle|鞋子剛剛好。她從口袋裡拿出另外一隻，也穿上了。|It fitted. Then she took the other one out of her pocket, and put that on, too.
 a|idle|姊姊們跪下來求她原諒。她把她們扶起來，抱了抱。|Her sisters knelt and begged her pardon. She helped them up, and put her arms round them.
 a|idle|後來她住進王宮，把兩個姊姊也接了過去。|Later, when she went to live at the palace, she sent for them both.
@@ -371,17 +371,17 @@ a|idle|這是北方森林的說法。那裡沒有魚，她媽媽的墳上，長�
 a|idle|她每天去澆水。樹上的鳥，會把她要的東西丟下來。|She watered it every day. And the birds in it would throw down whatever she asked for.
 s|private-courtyard-dusk
 a|idle|這裡有兩個姊姊。大姊的腳趾塞不進那隻鞋。|There are two sisters here. The elder couldn't get her toe into the shoe.
-a|idle|她媽媽遞給她一把刀，說，削掉吧。當了王后，就不用走路了。|Her mother handed her a knife. Cut it off, she said. A queen needn't walk.
-a|idle|王子帶她上馬。鴿子在樹上喊，回頭看，鞋子裡有血。|The prince took her up on his horse. Look back, called the pigeons from the tree. There's blood in the shoe.
+a|idle|她媽媽遞給她一把刀說：「削掉吧。當了王后，就不用走路了。」|Her mother handed her a knife. "Cut it off," she said. "A queen needn't walk."
+a|idle|王子帶她上馬。鴿子在樹上喊：「回頭看，鞋子裡有血。」|The prince took her up on his horse. "Look back!" the pigeons called. "There's blood in the shoe!"
 a|idle|二姊的腳跟太大，也一樣。鴿子又喊了一次。|The second sister's heel was too big. It went just the same. And the pigeons called again.
-a|idle|王子又回來問，真的沒有別人了嗎？女孩洗了臉走出來，鞋子剛好。|The prince came back. Is there really no one else? The girl washed her face and came out, and the shoe fitted.
+a|idle|王子回來問：「真的沒有別人了嗎？」女孩洗了臉出來，鞋子剛好。|The prince came back. "Is there really no one else?" The girl washed her face, came out, and the shoe fitted.
 s|palace-court
 a|idle|婚禮那天，兩個姊姊也來了，想分一點好處。|On the wedding day the two sisters came along, hoping for a share of her luck.
 a|idle|鴿子飛下來，啄瞎了她們的眼睛。|The pigeons flew down and pecked out their eyes.
 @after
 a|sad|我會想到大姊接過刀的時候。遞刀給她的，是她自己的媽媽。|I think of the elder sister taking that knife. It was her own mother who handed it to her.
 a|sad|她那麼痛，還要坐在馬上笑。沒有人問過她想不想當王后。|She was in such pain, and she had to sit on that horse and smile. Nobody ever asked if she wanted to be queen.
-a|idle|如果是我寫，她會把刀放回桌上，說，我穿不下。|If it were mine, she'd put the knife back on the table and say, it doesn't fit me.
+a|idle|如果是我寫，她會把刀放回桌上說：「我穿不下。」|If it were mine, she'd put the knife back on the table and say, "It doesn't fit me."
 @nadir
 g|nervous|（把兩隻腳縮到椅子上）|(Pulling both feet up onto the chair)
 a|sad|對不起。這段有點痛。|I'm sorry. That part hurts a bit.
@@ -392,7 +392,7 @@ g|nervous|那要刻低一點。小孩子才看得到。|Then carve it low down. 
 @ahd
 g|angry|媽媽遞的刀。|Her own mother gave her the knife.
 a|sad|嗯。|Mm.
-g|idle|她應該說，穿不下就算了。家裡還有飯。|She should have said, never mind if it doesn't fit. There's food at home.
+g|idle|她應該說：「穿不下就算了。家裡還有飯。」|She should have said, "Never mind if it doesn't fit. There's food at home."
 g|headache|鴿子說了實話，那是對的。可是眼睛……太多了。|The pigeons told the truth, and that was right. But their eyes… That's too much.
 a|idle|多少才算剛好？|How much would have been enough?
 g|sad|我不知道。可是她們已經付過一次了。用腳。|I don't know. But they'd already paid once. With their feet.

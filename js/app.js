@@ -26,6 +26,7 @@
     if (S.mode === 'fork') openFork();
     if (S.mode === 'after') paintAfter();
     if (S.mode === 'gallery') galleryMoods();
+    fit();
   }
 
   /* ---------- 劇本 ---------- */
@@ -69,7 +70,28 @@
   const home = function () { const h = new Date().getHours(); return h >= 6 && h < 17 ? 'home' : 'home-dusk'; };
   let vw, vh, dpr;
   /* 用舞台的大小,不用 innerWidth:Android 會把超出畫面的立繪也算進 innerWidth,整頁就縮小歪掉 */
-  function resize() { vw = $('#stage').clientWidth; vh = $('#stage').clientHeight; dpr = Math.min(devicePixelRatio || 1, vw < 760 ? 2 : 1.5); Backdrop.size(vw + 24, vh + 24); drawThread(); }
+  function resize() { vw = $('#stage').clientWidth; vh = $('#stage').clientHeight; dpr = Math.min(devicePixelRatio || 1, vw < 760 ? 2 : 1.5); Backdrop.size(vw + 24, vh + 24); drawThread(); fit(); }
+  /* 電腦版:放不下就把字縮小一點,讓一屏看得完。縮到 LEAST 還放不下,才用滾動條。
+     手機版的大小在 css 裡調,這裡不動。 */
+  const LEAST = 0.76;
+  function shrink(box, inner, z) {
+    const set = function (v) { box.style.setProperty('--z', v); };
+    const over = function () { return box.scrollHeight > box.clientHeight + 1 || inner && inner.scrollHeight > inner.clientHeight + 1; };
+    set(z); while (z > LEAST && over()) set(z = Math.max(LEAST, Math.round((z - 0.02) * 100) / 100));
+    return z;
+  }
+  let fitBusy = false;
+  function fit() {
+    if (fitBusy || !['wait', 'pick', 'book', 'gallery', 'after'].includes(S.mode)) return; fitBusy = true;
+    if (vw <= 760) $$('#wait,#pick,#after,.g-mood,#book .index,#book article').forEach(function (e) { e.style.removeProperty('--z'); });
+    else if (S.mode === 'book') { // 每個故事用一樣大的字,照最長的那個算
+      shrink($('#book .index'), $('#book .list'), 1); let z = 1;
+      TEA.stories.forEach(function (st) { fillPage(st); z = shrink($('#book article'), null, z); }); if (S.page) fillPage(S.page);
+    } else if (S.mode === 'pick') shrink($('#pick'), $('#pick .list'), 1);
+    else shrink($(S.mode === 'gallery' ? '.g-mood' : '#' + S.mode), null, 1);
+    fitBusy = false;
+  }
+  if (document.fonts) { document.fonts.ready.then(function () { fit(); }); document.fonts.addEventListener('loadingdone', function () { fit(); }); }
   let zoom = false;
   function frameOf(slot) {
     const narrow = vw <= 760;
@@ -221,7 +243,7 @@
         box.append(it);
       });
     });
-    box.scrollTop = focus === true ? top : 0;
+    fit(); box.scrollTop = focus === true ? top : 0;
     if (focus === true) { const it = $('#pick .item.on'); it.querySelector('.row').focus({ preventScroll: true }); it.scrollIntoView({ block: 'nearest' }); }
     $('#any').hidden = TEA.stories.length < 2;
   }
@@ -232,9 +254,9 @@
   };
 
   /* ---------- 故事集 ---------- */
-  function openBook() { $('#book').classList.remove('reading'); hush(); clearTimeout(murT); mode('book'); pose('host', 'idle'); if (!S.page) S.page = TEA.stories[0]; paintBook(); }
+  function openBook() { $('#book').classList.remove('reading'); hush(); clearTimeout(murT); if (!S.page) S.page = TEA.stories[0]; mode('book'); pose('host', 'idle'); paintBook(); fit(); }
   function paintBook(turn) {
-    const box = $('#book .list'), top = box.scrollTop, art = $('#book article'), st = S.page, H = heard(); box.innerHTML = '';
+    const box = $('#book .list'), top = box.scrollTop, st = S.page; box.innerHTML = '';
     $('#book .count').textContent = T('count', { n: TEA.stories.length });
     Object.keys(TEA.regions).forEach(function (r) {
       const list = TEA.stories.filter(function (x) { return regionOf(x) === r; }); if (!list.length) return;
@@ -244,8 +266,11 @@
         b.onclick = function () { S.page = x; $('#book').classList.add('reading'); paintBook(true); }; box.append(b);
       });
     });
-    box.scrollTop = top;
-    art.innerHTML = '';
+    box.scrollTop = top; fillPage(st);
+    if (turn && vw > 760) $('#book [aria-current]').focus({ preventScroll: true });
+  }
+  function fillPage(st) {
+    const art = $('#book article'), H = heard(); art.innerHTML = '';
     art.append(el('h2', '', L(st.title)), el('p', 'place', L(st.place)), el('h3', '', T('origin2')), el('p', '', L(st.origin)), el('h3', '', T('history')), el('p', '', L(st.history)), el('h3', '', T('ends')));
     const ul = el('ul');
     st.endings.forEach(function (e) {
@@ -256,7 +281,6 @@
     });
     const up = el('button', 'quiet up', T('index')); up.onclick = function () { $('#book').classList.remove('reading'); };
     art.append(ul, up); art.scrollTop = 0;
-    if (turn && vw > 760) $('#book [aria-current]').focus({ preventScroll: true });
   }
   function start(st, short) {
     S.story = st; S.done = 0; S.ending = null; const R = S.R = parse(st.script, st.id), g = S.guest;

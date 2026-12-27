@@ -65,8 +65,8 @@ g|idle|（回應）|(reply)
 # 1
 s|caravan-road
 a|idle|（故事）|(tale)
-a|idle|（故事）|(tale)
-a|idle|（故事）|(tale)
+a|idle|狼說：「（對白）」|"(speech)," said the wolf.
+a|idle|這一句是我自己加的：（Ariadne 加的句子）|I added this line myself: (Ariadne's addition)
 a|idle|（故事）|(tale)
 a|idle|（故事）|(tale)
 a|idle|（故事）|(tale)

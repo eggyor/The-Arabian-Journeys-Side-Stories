@@ -9,6 +9,8 @@ const files = process.argv.slice(2).length ? process.argv.slice(2).map(f => path
 /* 句數範圍:[最少, 最多] */
 const N = { open: [2, 3], openG: [2, 4], recap: [5, 8], recapG: [1, 3], tale: [6, 8], reply: [2, 4], fork: [2, 3], end: [6, 9], after: [2, 4], talk: [6, 9], hello: [3, 4], bye: [2, 3], wait: [25, 40] };
 const BAD = /很久|很輕|很穩(?!定)|停頓|嘀咕|咱們|信息|質量|立馬|（(笑|愣|嘆氣|臉紅|沉默|想了想|頓了頓)[^）]*）|。{2}|\.{3}/;
+/* 這些「說，」不是在帶對白 */
+const SAY_OK = /(這樣|老實|快|點|沒有?|都沒|不用|不|自己)(說|問)|說了，|(對|朝)[^，]{1,6}喊，/g;
 let err = 0, warn = 0;
 const E = (f, l, m) => { err++; console.log(`✗ ${f}${l ? ':' + l : ''}  ${m}`); }, W = (f, l, m) => { warn++; console.log(`△ ${f}${l ? ':' + l : ''}  ${m}`); };
 const isSound = k => k !== 'bgm' && !!TEA.sounds[k] && fs.existsSync(R + 'assets/sounds/' + k + '.mp3');
@@ -34,6 +36,12 @@ function read(f, src, base) {
     if (t[0].length > 30) W(f, n, `中文 ${t[0].length} 字,會分成兩次顯示: ${t[0]}`);
     if (t[1].length > 110) W(f, n, `英文 ${t[1].length} 字元,會分成兩次顯示: ${t[1]}`);
     const b = t[0].match(BAD); if (b) W(f, n, `用字「${b[0]}」: ${t[0]}`);
+    const cnt = (s, x) => s.split(x).length - 1, bare = t[0].replace(/「[^」]*」/g, '').replace(SAY_OK, '');
+    if (cnt(t[0], '「') !== cnt(t[0], '」')) E(f, n, '中文引號不成對: ' + t[0]);
+    if (cnt(t[1], '"') % 2) E(f, n, '英文引號不成對: ' + t[1]);
+    if (/：「/.test(t[0]) && !/"/.test(t[1])) W(f, n, '中文有對白,英文沒有引號: ' + t[1]);
+    if (/(說|問|喊)，/.test(bare)) W(f, n, '對白要寫成 誰說：「……」,轉述則不加逗號: ' + t[0]);
+    if (/這一?句是我(自己)?加的。/.test(t[0])) W(f, n, '自己加的句子,用冒號帶出來: ' + t[0]);
     sec[cur][who].push({ who: c[0], text: t[0] });
   });
   return sec;

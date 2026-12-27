@@ -68,8 +68,8 @@ g|lovestruck|快說快說，這次有沒有比較甜？|Go on, go on, is it any 
 # 1
 s|shoreline-dusk|ocean
 a|idle|從前有個年輕人，住在離水很近的地方。|Once there was a young man who lived close to the water.
-a|idle|南方有個大港叫巴斯拉，那裡的人說，他是金匠。|In Basra, a great port in the south, they say he was a goldsmith.
-a|idle|北方小島上的人說，他是漁夫。|On the small islands up north, they say he was a fisherman.
+a|idle|南方有個大港叫巴斯拉，那裡的人說他是金匠。|In Basra, a great port in the south, they say he was a goldsmith.
+a|idle|北方小島上的人說他是漁夫。|On the small islands up north, they say he was a fisherman.
 a|idle|都說那片水美得不像人間。我沒見過，就想成白鹽港的傍晚。|They say the water was too lovely for this world. I've never seen it, so I picture dusk at White Salt Port.
 a|idle|有一天，十隻大鳥落在岸邊，把羽毛像衣服一樣脫下來。|One day ten great birds landed on the shore and took off their feathers like clothes.
 a|idle|底下是十個姊妹。她們把羽衣搭在石頭上，下水去了。|Underneath were ten sisters. They laid their robes on the rocks and went into the water.
@@ -103,14 +103,14 @@ g|angry|那、那我來學驢叫！她們聽到就會飛走！|Th-then I'll bray
 @shirin
 g|lovestruck|傍晚、水邊，還一次來十個美人！|Dusk, the water's edge, and ten beauties at once!
 g|idle|那他呢？他長得帥嗎？|What about him? Is he handsome?
-a|idle|巴斯拉的人說，非常帥。|In Basra they say extremely.
+a|idle|巴斯拉的人說非常帥。|In Basra they say extremely.
 g|happy|好，那躲起來的事，我先不計較。|Good. Then I'll let the hiding slide. For now.
 
 # 2
 a|idle|天快黑了，姊妹們上岸，一個一個穿上羽衣。|It grew dark. The sisters came ashore and put on their robes, one by one.
 a|idle|最小的妹妹找不到她的那一件。年輕人把它藏起來了。|The youngest couldn't find hers. The young man had hidden it.
 a|idle|姊姊們繞著水邊找，找到天色全黑，只好飛走。|Her sisters circled the shore until the light was gone, and then they had to fly.
-a|sad|第九個姊姊飛得最低。這一句是我自己加的。|The ninth sister flew lowest of all. I added that line myself.
+a|sad|這一句是我自己加的：第九個姊姊飛得最低。|I added this line myself: the ninth sister flew lowest of all.
 s|caravan-road-dusk
 a|idle|年輕人這才走出來，給她披上斗篷，請她跟他回家。|Only then did he step out, put a cloak round her, and ask her to come home with him.
 a|idle|有人說他勸了一整晚，有人說她一路上都沒有開口。|Some say he pleaded all night. Some say she never spoke the whole way.
@@ -191,11 +191,11 @@ g|sad|最難做人的就是她。像我，夾在老闆和客人中間。|She's g
 # 4
 s|inn-room
 a|idle|有一天，年輕人出遠門，要好幾天才回來。|One day the young man went on a long trip and would be gone for days.
-a|idle|巴斯拉的人說，宮裡的貴人想看這件寶物，逼他母親拿出來。|In Basra they say someone at the palace wanted to see this treasure, and made his mother bring it out.
-a|idle|北方島上的人說，是孩子玩耍，在穀堆底下翻到的。|On the northern isles, a child at play turned it up under the corn stack.
+a|idle|在巴斯拉的說法裡，宮裡的貴人想看這件寶物，逼他母親拿出來。|In Basra they say someone at the palace wanted to see this treasure, and made his mother bring it out.
+a|idle|在北方島上的說法裡，是孩子玩耍時在穀堆底下翻到的。|On the northern isles, a child at play turned it up under the corn stack.
 a|idle|總之，羽衣見了光。還是當年的樣子，連折痕都沒有變。|One way or another, the robe saw daylight. It hadn't changed, not even the creases.
-a|idle|孩子問，媽媽，這是誰的衣服？|The child asked, Mama, whose is this?
-a|idle|她說，是媽媽的。|She said, it's Mama's.
+a|idle|孩子問：「媽媽，這是誰的衣服？」|The child asked, "Mama, whose is this?"
+a|idle|她說：「是媽媽的。」|She said, "It's Mama's."
 a|sad|大家都看著她。我會去看那個孩子，他還扶著箱蓋。|Everyone looks at her then. I look at the child, still holding up the lid.
 @nadir
 g|idle|羽毛放那麼多年，會被蟲蛀。箱子裡一定有樟腦。|Moths get into feathers after that many years. There must've been camphor in the chest.
@@ -218,7 +218,7 @@ g|nervous|那她呢？五年，人的形狀會變。還穿得下嗎。|What abou
 a|sad|我也想過這件事。|I've wondered about that too.
 g|sad|（低頭看著茶杯）奇怪，眼睛有點熱。不知道為什麼。|(Looking down at the teacup) Strange. My eyes are warm. I don't know why.
 @chandani
-g|sad|她說，是媽媽的……|She said it's Mama's…
+g|sad|她說「是媽媽的」……|She said, "It's Mama's"…
 g|nervous|我、我把臉埋在驢子脖子上，也會聞到坎貝。|W-when I bury my face in a donkey's neck, I can smell Cambay.
 a|happy|坎貝是什麼味道？|What does Cambay smell like?
 g|laughing|草！還有一點臭。哇嘎嘎！|Grass! And a bit stinky. Wakakaka!
@@ -274,7 +274,7 @@ a|idle|我聽過三種。今天說哪一種呢？|I've heard three. Which shall 
 # end waqwaq
 s|barkala-capital-window-dusk|wind
 a|idle|這是巴斯拉的說法。她抱起兩個孩子，飛到屋頂上。|This is how Basra tells it. She gathered up both children and flew to the rooftop.
-a|idle|她對他的母親說，想我，就到瓦克瓦克群島來。那是世界的盡頭。|She told his mother, if he misses me, let him come to the Islands of Waq. That's the far end of the world.
+a|idle|她對他母親說：「想我，就到瓦克瓦克群島來。」那是世界盡頭。|"If he misses me," she told his mother, "let him come to the Islands of Waq." That's the far end of the world.
 s|ship-underway-dusk|ocean
 a|idle|中間隔著七道山谷、七片海。他走了好幾年，真的去了。|Seven valleys and seven seas lay between. It took him years, but he went.
 a|idle|他在路上得到一頂隱身帽，戴上就沒有人看得見他。|On the way he came by a magic cap. Whoever wore it couldn't be seen.
@@ -283,7 +283,7 @@ a|idle|島上的女王是她的大姊。大姊氣她嫁給凡人，把她關了�
 a|idle|女王身邊有個老婦人。這對姊妹從小就是她帶大的。|The queen had an old woman at her side, who had raised both sisters from when they were small.
 a|idle|老婦人替妹妹求情，被女王打了一頓，趕出宮去。|The old woman pleaded for the younger one. The queen had her beaten and thrown out.
 a|idle|那天晚上，丈夫戴著帽子溜進宮裡，老婦人回來替他們開門。|That night the husband slipped in under his cap, and the old woman came back to open the door for them.
-a|idle|一家人平安回到家。故事說，他們從此沒有再分開。|The family got home safely. The story says they were never parted again.
+a|idle|一家人平安回到家。故事說他們從此沒有再分開。|The family got home safely. The story says they were never parted again.
 @after
 a|sad|說完這一種，大家都記得那頂帽子。我會想到那位老婦人。|After this one, everybody remembers the cap. I think of the old woman.
 a|idle|兩個都是她帶大的孩子。一個關了另一個，她夾在中間。|She raised them both. One locked up the other, and there she was in the middle.
@@ -344,16 +344,16 @@ s|shoreline|ocean
 a|idle|這是北方小島的說法。她是海豹變的，羽衣是一張海豹皮。|This is how the northern islands tell it. There she's a seal, and the robe is her sealskin.
 a|idle|我沒見過海豹。說的人比了半天，我想是一種會游泳的大狗。|I've never seen a seal. The teller waved his hands a good deal. I think it's a kind of large swimming dog.
 a|idle|丈夫帶著大孩子出海，只有小女兒腳受了傷，留在家裡。|The husband took the older ones out fishing. Only the youngest girl was home, with a hurt foot.
-a|idle|母親問她，有沒有見過一張皮。她說，見過，爸爸藏起來了。|Her mother asked if she'd ever seen a skin. Yes, she said, Papa hid it.
+a|idle|母親問她有沒有見過一張皮。她說：「見過，爸爸藏起來了。」|Her mother asked if she'd ever seen a skin. "Yes," she said. "Papa hid it."
 a|idle|母親親了親她，跑到海邊，披上皮，跳進水裡。|Her mother kissed her, ran to the shore, pulled on the skin and leapt in.
 s|underwater
 a|idle|原來她被帶走之前，在海裡早就有丈夫了。他一直在等她。|It turned out she'd had a husband in the sea before she was taken. He'd been waiting for her all along.
 a|idle|她遠遠說了一聲再見，跟著他潛下去了。|She called goodbye from far out, and dived after him.
 s|shoreline-dusk|ocean
-a|idle|有人說，後來孩子在岸邊還見過她。也有人說，再也沒有。|Some say the children saw her again from the shore. Some say they never did.
+a|idle|有人說後來孩子在岸邊還見過她。也有人說再也沒有。|Some say the children saw her again from the shore. Some say they never did.
 @after
 a|sad|說完這一種，我總是想到那個腳受傷的小女兒。|After this one, I always think of the little girl with the hurt foot.
-a|sad|她只是照實回答，媽媽就走了。沒有人跟她說，錯不在她。|She only gave an honest answer, and her mother left. No one told her it wasn't her fault.
+a|sad|她只是照實回答，媽媽就走了。沒有人告訴她錯不在她。|She only gave an honest answer, and her mother left. No one told her it wasn't her fault.
 a|idle|如果是我寫，海豹每年會回來一次，看她的腳好了沒有。|If it were mine, the seal would come back once a year to see if her foot had healed.
 @nadir
 g|idle|海豹要浮上來換氣。每次浮上來，都看得見岸。|Seals have to come up for air. Every time they do, they can see the shore.
@@ -368,7 +368,7 @@ a|happy|我也知道。|I knew that, too.
 g|idle|她走了。這是對的。|She left. That was right.
 g|headache|可是那個孩子沒有做錯，卻要承擔。這裡我算不出來。|But the child did nothing wrong, and she carries it. I can't work that part out.
 a|idle|想像你就在那間屋子裡。你會怎麼做？|Imagine you're in that house. What would you do?
-g|idle|……坐下來。跟她說，你說的是實話。實話沒有錯。|…Sit down. Tell her she told the truth, and there's nothing wrong with the truth.
+g|idle|……坐下來。跟她說：「你說的是實話。實話沒有錯。」|…Sit down. Tell her, "You told the truth, and there's nothing wrong with the truth."
 g|sad|然後替她看腳。|Then look at her foot.
 a|happy|這比我寫的好。|That's better than what I'd have written.
 g|nervous|……下次再說一個。我喜歡聽你說。|…Tell me another next time. I like listening to you.
@@ -376,7 +376,7 @@ g|nervous|不是因為茶。|It's not because of the tea.
 @vellamo
 g|idle|這個版本最狠。沒有配樂，說走就走。|This one's ruthless. No music, she just goes.
 g|surprised|而且還有前夫？這麼重要的角色，現在才說！|And there's a first husband? You can't bring in someone that important now!
-a|idle|島上的人說，大家本來就知道。|The islanders say everybody knew already.
+a|idle|島上的人說大家本來就知道。|The islanders say everybody knew already.
 g|sad|欸，她在水裡回頭看，會不會覺得房子變得好小？|Hey, when she looked back from the water, do you think the house seemed tiny?
 a|idle|你看過那樣的？|Have you seen that?
 g|idle|第一次坐船的時候。整座城小得像一枚紋章。|My first time on a ship. The whole city was as small as a crest.
@@ -408,13 +408,13 @@ g|sad|小女兒來我們錢莊好了。我教她數錢，中午給她糖吃。|T
 
 # end pine
 s|shoreline|ocean
-a|idle|這是東方海邊的說法。那裡的人聽完前面，會說，全錯了。|This is how the eastern shore tells it. They hear all that and say, no, you've got it wrong.
+a|idle|這是東方海邊的說法。那裡的人聽完前面會說：「全錯了。」|This is how the eastern shore tells it. They hear all that and say, "No, you've got it wrong."
 s|forest
 a|idle|他們說松林靠著海。我沒見過，先借一片山裡的樹林。|They say a pine wood stands by the sea. I've never seen it, so I'll borrow a wood from the mountains.
 a|idle|漁夫看見一件羽衣掛在樹上，想帶回家當寶物。|A fisherman finds a feather robe hanging on a tree and means to take it home as a treasure.
-a|idle|羽衣的主人是天上來的仙女。她哭著說，沒有它，我回不了家。|It belongs to a maiden from heaven. She weeps and says, without it I can't go home.
-a|idle|漁夫說，還你可以，請跳一支舞。又怕她拿了就飛走。|He says, I'll return it, if you'll dance for me. But he's afraid she'll take it and fly.
-a|idle|仙女說，會懷疑的是人間，天上沒有騙人的事。|Doubt belongs to people down here, she says. No one deceives in heaven.
+a|idle|羽衣的主人是天上的仙女。她哭著說：「沒有它，我回不了家。」|It belongs to a maiden from heaven. She weeps and says, "Without it I can't go home."
+a|idle|漁夫說：「還你可以，請跳一支舞。」又怕她拿了就飛走。|He says, "I'll return it, if you'll dance for me." But he's afraid she'll take it and fly.
+a|idle|仙女說：「會懷疑的是人間，天上沒有騙人的事。」|"Doubt belongs to people down here," she says. "No one deceives in heaven."
 a|idle|漁夫覺得慚愧，先把羽衣還給她。|The fisherman is ashamed, and gives it back first.
 s|sky|wind
 a|idle|她真的跳了。越跳越高，過了樹梢，過了有雪的山頂。|And she does dance. Higher and higher, past the treetops, past the snow on the mountain.
@@ -429,7 +429,7 @@ a|idle|你一個字都沒有提到舞。|You haven't said a word about the dance
 g|nervous|……應該跳得很好。|…It was probably very good.
 g|idle|先還，再看。這個順序很新。別人都是先藏。|Give it back first, then watch. That's a new order. Everyone else hides it first.
 a|happy|我也最喜歡這個順序。|It's my favourite order, too.
-g|nervous|姊，小時候你說，流星是有人在天上掉了東西。|Sis, when we were little you said a shooting star was someone up there dropping something.
+g|nervous|姊，小時候你說流星是有人在天上掉了東西。|Sis, when we were little you said a shooting star was someone up there dropping something.
 g|happy|我去找了。撿到一顆鈕扣，現在還留著。|I went to look. I found a button. I still have it.
 @ahd
 g|surprised|他還了。|He gave it back.
@@ -460,7 +460,7 @@ g|idle|嗯。有可能。|Mm. Possibly.
 @chandani
 g|happy|他有還！他是好人！我就知道有好人！|He gave it back! He's a good person! I knew there'd be one!
 g|nervous|那她在天上，有沒有小動物陪她？|But does she have any animals to keep her company up there?
-a|idle|東方的人說，月亮上住著一隻兔子。|In the east they say a rabbit lives on the moon.
+a|idle|東方的人說月亮上住著一隻兔子。|In the east they say a rabbit lives on the moon.
 g|surprised|兔子！|A rabbit!
 g|laughing|哇嘎嘎！那就沒問題了！|Wakakaka! Then everything's fine!
 g|happy|跳半支舞的那個人，我也要學。我教驢子一起跳！|I want to learn the half a dance, too. I'll teach the donkeys!

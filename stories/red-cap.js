@@ -75,8 +75,8 @@ a|idle|奶奶住在森林的另一頭，很會縫東西。她給女孩縫了一�
 a|idle|那裡的人戴帽子是因為冷。我一開始還以為是遮太陽。|People there wear caps against the cold. At first I thought it was to keep the sun off.
 a|idle|她天天戴著，大家就叫她小紅帽。本來的名字，沒有人記得了。|She wore it every day, so everyone called her Little Red Cap. Nobody remembers her real name.
 a|idle|有一天，奶奶病了。媽媽烤了蛋糕，又裝了一小罐奶油，叫她送去。|One day the grandmother fell ill. Her mother baked a cake, packed a little pot of butter, and sent her off.
-a|idle|媽媽說，一直走，不要停下來玩。|Go straight there, said her mother. No stopping to play.
-a|sad|這一句是我自己加的。媽媽站在門口，一直看到那點紅色不見為止。|I added this line myself. Her mother stood at the door until that bit of red was out of sight.
+a|idle|媽媽說：「一直走，不要停下來玩。」|"Go straight there," said her mother. "No stopping to play."
+a|sad|這一句是我自己加的：媽媽站在門口，一直看到那點紅色不見。|I added this line myself: her mother stood at the door until that bit of red was out of sight.
 @nadir
 g|idle|生病的人，應該先喝湯。奶油太難消化了。|If she's ill, she should have soup first. Butter's too hard to digest.
 a|idle|也許那是家裡最好的東西了。|Perhaps it was the best thing they had.
@@ -107,11 +107,11 @@ g|sad|唉。每家都有一個走不開的人。|Ah. There's one of those in eve
 s|forest
 a|idle|小紅帽走進森林，遇到一隻狼。她沒有見過狼，所以不怕。|Little Red Cap went into the forest and met a wolf. She'd never seen one, so she wasn't afraid.
 a|idle|狼看見她，很想吃她。可是附近有人在砍柴，他不敢。|The wolf wanted to eat her. But there were men cutting wood nearby, and he didn't dare.
-a|idle|他就很客氣地說，早安，小紅帽。你要去哪裡？|So he said, very politely, good morning, Little Red Cap. Where are you going?
-a|idle|去看奶奶。她病了，一個人住，在三棵大橡樹下面那間房子。|To see my grandmother. She's ill, and she lives by herself, in the house under the three big oaks.
-a|idle|狼說，我們來比賽。一條路叫縫衣針，一條叫別針。你走哪一條？|Let's race, said the wolf. There's the path of needles and the path of pins. Which will you take?
+a|idle|他就很客氣地說：「早安，小紅帽。你要去哪裡？」|So he said, very politely, "Good morning, Little Red Cap. Where are you going?"
+a|idle|她說：「去看奶奶。她病了，一個人住在三棵大橡樹下面。」|"To see my grandmother," she said. "She's ill. She lives alone, in the house under the three big oaks."
+a|idle|狼說：「我們來比賽。一條路叫縫衣針，一條叫別針，你走哪條？」|"Let's race," said the wolf. "There's the path of needles and the path of pins. Which will you take?"
 a|idle|路為什麼叫這種名字，沒有人知道。我問過好多人。|No one knows why the paths have names like that. I've asked a lot of people.
-a|idle|她選了縫衣針。路邊開滿了花，她想，摘一把給奶奶吧。|She chose needles. There were flowers all along it, and she thought, I'll pick some for Grandmother.
+a|idle|她選了縫衣針。路邊開滿了花，她想：「摘一把給奶奶吧。」|She chose needles. There were flowers all along it. "I'll pick some for Grandmother," she thought.
 a|idle|狼走另一條。他一步都沒有停。|The wolf took the other. He didn't stop once.
 @nadir
 g|idle|松樹的葉子就叫松針。那條路上應該都是松樹。|Pine leaves are called needles. That path must have been all pines.
@@ -140,15 +140,15 @@ a|sad|嗯。她一定會。|Mm. She would.
 g|happy|早安耶，還陪她聊天、陪她玩！|He says good morning, he chats, he wants to play!
 g|idle|……這種我遇過。第一句問好，第三句就問你家在哪裡。|…I've met that sort. Hello first, and by the third sentence, where do you live?
 a|surprised|你怎麼回他？|What did you say?
-g|angry|我說，我家有七個哥哥！|I said, with my seven brothers!
+g|angry|我說：「我家有七個哥哥！」|I said, "With my seven brothers!"
 
 # 3
 s|inn-room
 a|idle|狼先到了。奶奶的房間，我想大概像一間小旅店。|The wolf got there first. I picture the grandmother's room as something like a little inn.
-a|idle|他敲敲門。奶奶躺在床上問，是誰呀？|He knocked. Who is it? called the grandmother from her bed.
-a|idle|狼把聲音擠得細細的。是我，小紅帽，我帶蛋糕來了。|The wolf made his voice very thin. It's me, Little Red Cap. I've brought you a cake.
+a|idle|他敲敲門。奶奶躺在床上問：「是誰呀？」|He knocked. "Who is it?" called the grandmother from her bed.
+a|idle|狼把聲音擠得細細的，說：「是我，小紅帽，我帶蛋糕來了。」|The wolf made his voice very thin. "It's me, Little Red Cap," he said. "I've brought you a cake."
 a|idle|門上有一條繩子，從外面一拉，門閂就開了。|There was a cord on the door. Pull it from outside, and the latch came up.
-a|idle|奶奶起不了床，就說，你拉一下繩子吧。|The grandmother couldn't get up, so she said, just pull the cord, dear.
+a|idle|奶奶起不了床，就說：「你拉一下繩子吧。」|The grandmother couldn't get up, so she said, "Just pull the cord, dear."
 a|idle|門開了。狼跳上床，把奶奶整個吞了下去。|The door opened. The wolf leapt onto the bed and swallowed her whole.
 a|idle|然後他戴上她的睡帽，拉好被子，躺下來等。|Then he put on her nightcap, pulled up the covers, and lay down to wait.
 a|sad|我每次說到這裡，都會想到那條繩子。她是為了孫女才裝的。|Whenever I get to this part I think about that cord. She'd put it there for her granddaughter.
@@ -184,9 +184,9 @@ a|idle|小紅帽摘了滿滿一把花，才想起奶奶還在等。|Little Red C
 s|inn-room-dusk
 a|idle|她到的時候，門沒有關好。房間裡好暗。|When she got there, the door wasn't quite shut. It was dark inside.
 a|idle|奶奶躺在床上，睡帽壓得低低的，樣子有點奇怪。|Her grandmother was in bed, with the nightcap pulled down low, and she looked a little strange.
-a|idle|奶奶，你的耳朵好大。這樣才聽得清楚你說話呀。|Grandmother, what big ears you have. All the better to hear you, dear.
-a|idle|奶奶，你的眼睛好大。這樣才看得清楚你呀。|Grandmother, what big eyes you have. All the better to see you.
-a|idle|奶奶，你的手好大。這樣才抱得緊你呀。|Grandmother, what big hands you have. All the better to hold you tight.
+a|idle|她說：「奶奶，你的耳朵好大。」狼說：「這樣才聽得清楚呀。」|"Grandmother, what big ears you have," she said. "All the better to hear you, dear," said the wolf.
+a|idle|她說：「奶奶，你的眼睛好大。」狼說：「這樣才看得清楚呀。」|"Grandmother, what big eyes you have," she said. "All the better to see you," said the wolf.
+a|idle|她說：「奶奶，你的手好大。」狼說：「這樣才抱得緊你呀。」|"Grandmother, what big hands you have," she said. "All the better to hold you tight," said the wolf.
 a|sad|她問了三次。我覺得，她是在給奶奶三次機會。|She asked three times. I think she was giving her grandmother three chances.
 @nadir
 g|nervous|（把椅子往這邊挪了一點）|(Shifting the chair a little closer)
@@ -215,13 +215,13 @@ g|nervous|解釋到後來，你就會覺得是自己太多心。|And after enoug
 a|sad|嗯。就是那樣。|Mm. That's exactly it.
 
 # 5
-a|idle|狼說，蛋糕放桌上吧。過來，坐在我旁邊。|Put the cake on the table, said the wolf. Come and sit by me.
+a|idle|狼說：「蛋糕放桌上吧。過來，坐在我旁邊。」|"Put the cake on the table," said the wolf. "Come and sit by me."
 a|idle|小紅帽走到桌邊。上面有奶奶的剪刀，還有一團紅線。|She went to the table. Her grandmother's scissors were there, and a ball of red thread.
 a|idle|就是縫她那頂帽子的線。針還插著，縫到一半。|It was the thread her cap was sewn with. The needle was still in it, halfway through a seam.
 a|idle|奶奶每天縫東西，手指上有一塊硬硬的繭。她牽過那隻手，她知道。|Her grandmother sewed every day, and had a hard callus on one finger. She'd held that hand. She knew it.
 b|wind
 a|idle|她回頭看床上那隻手。風把門吹開了一點，又關上。|She looked back at the hand on the bed. The wind pushed the door open a little, then shut it.
-a|idle|她還有一句話沒有問。奶奶，你的牙齒……|There was one thing she hadn't asked. Grandmother, your teeth…
+a|idle|她還有一句話沒有問：「奶奶，你的牙齒……」|There was one thing she hadn't asked. "Grandmother, your teeth…"
 a|sad|那塊繭是我自己加的。別人說這個故事，都不提奶奶的手。|I added the callus myself. When other people tell this, they never mention her grandmother's hands.
 @nadir
 g|surprised|繭！那是證據！別人假裝不來！|The callus! That's evidence! No one could fake it!
@@ -253,14 +253,14 @@ a|idle|有三種。今天說哪一種呢？|There are three. Which shall it be t
 # end thread
 s|inn-room-dusk
 a|idle|這是鄉下的人圍著爐火說的。牙齒的事，她沒有問出口。|This is how they tell it round the fire in the country. She never did ask about the teeth.
-a|idle|她說，奶奶，我想上廁所。狼怕她跑掉，拿桌上的紅線綁在她腳上。|She said, Grandmother, I need the privy. In case she ran, the wolf tied the red thread round her foot.
+a|idle|她說：「奶奶，我想上廁所。」狼怕她跑掉，把紅線綁在她腳上。|"Grandmother, I need the privy," she said. In case she ran, the wolf tied the red thread round her foot.
 a|idle|她走到院子裡，把線解下來，綁在李子樹上。然後拚命跑。|Out in the yard she untied it, and tied it to the plum tree. Then she ran for all she was worth.
 a|idle|狼拉一拉線，線是緊的。拉到第三次，他才發現那一頭是棵樹。|The wolf tugged the thread. It was tight. Only on the third tug did he find there was a tree on the end.
 s|shoreline-dusk
 a|idle|前面是一條大河。我沒見過那條河，先借一片海岸。|Ahead of her was a wide river. I've never seen it, so I'm borrowing a seashore.
-a|idle|幾個洗衣婦正在洗床單。最小的那個喊，快，踩上來！|Some washerwomen were doing the sheets. The youngest of them shouted, quick, step on!
+a|idle|幾個洗衣婦正在洗床單。最小的那個喊：「快，踩上來！」|Some washerwomen were doing the sheets. The youngest of them shouted, "Quick, step on!"
 a|idle|她們把床單拉緊，鋪在水面上。小紅帽踩著床單，跑到了對岸。|They pulled a sheet tight across the water, and Little Red Cap ran over it to the other side.
-a|idle|狼也要過去。她們說好啊。等他走到中間，大家一起鬆了手。|The wolf wanted to cross, too. Of course, they said. And when he was halfway over, they all let go.
+a|idle|狼也要過去。她們說：「好啊。」等他走到中間，一起鬆了手。|The wolf wanted to cross, too. "Of course," they said. And when he was halfway over, they all let go.
 @after
 a|sad|床單被河水沖走了。那是客人的東西，最小的洗衣婦要賠。|The sheet was washed away. It was a customer's, so the youngest washerwoman had to pay for it.
 a|sad|大家只記得小紅帽跑得快。沒有人記得是誰先喊的。|People remember how fast Little Red Cap ran. No one remembers who shouted first.
@@ -293,7 +293,7 @@ g|happy|線從她的腳，換到樹上。長度一樣，拉起來也一樣。|Th
 g|idle|狼那一頭，什麼都沒有變。所以他不知道。|Nothing changed at the wolf's end. So he didn't know.
 a|surprised|你把整件事畫成一條線了。|You've drawn the whole thing as one line.
 g|idle|李子樹比較倒楣。它本來只是站在那裡。|It's hard luck on the plum tree. It was only standing there.
-g|happy|狼拉它三次，問它在做什麼。它說，結果。|The wolf tugged it three times and asked how it was. It said, plum tired.
+g|happy|狼拉它三次，問它在做什麼。它說：「結果。」|The wolf tugged it three times and asked how it was. It said, "Plum tired."
 a|happy|……Mizan，剛剛那是笑話嗎？|…Mizan, was that a joke?
 g|happy|嗯。我想了一會兒。|Mm. It took me a while.
 @chandani
@@ -315,10 +315,10 @@ g|happy|好！那兩個人就是好朋友了！我替她們高興！|Good! Then 
 
 # end scissors
 s|inn-room-dusk
-a|idle|這是北方森林裡的人說的。她問了，奶奶，你的牙齒好大。|This is how they tell it in the northern woods. She did ask. Grandmother, what big teeth you have.
+a|idle|這是北方森林的說法。她說出口了：「奶奶，你的牙齒好大。」|This is how they tell it in the northern woods. She did say it. "Grandmother, what big teeth you have."
 a|idle|狼從床上跳起來，把她也吞了下去。然後他躺回去，睡著了。|The wolf sprang out of bed and swallowed her, too. Then he lay back down and fell asleep.
 a|idle|他打呼打得好大聲。有個獵人剛好從門口經過。|He snored terribly loudly. A huntsman happened to be passing the door.
-a|idle|獵人想，老太太怎麼會打這種呼？我進去看看她。|That's a strange snore for an old lady, thought the huntsman. I'd better look in on her.
+a|idle|獵人想：「老太太怎麼會打這種呼？我進去看看她。」|"That's a strange snore for an old lady," thought the huntsman. "I'd better look in on her."
 a|idle|他舉起弓，又放下了。說不定人還在裡面。他拿起了桌上的剪刀。|He raised his bow, and lowered it. They might still be in there. He picked up the scissors from the table.
 s|inn-room
 a|idle|他剪開狼的肚子，先看到一點紅色。小紅帽跳出來，然後是奶奶。|He cut the wolf's belly open and saw a bit of red. Out jumped Little Red Cap, and then her grandmother.
@@ -379,17 +379,17 @@ g|happy|當然啊！隔壁奶奶每次都塞糖給我。我是去看她，不是
 # end stop
 s|inn-room-dusk|wind
 a|idle|這是最早寫進書裡的說法。它最短。|This is how it went when it was first put in a book. It's the shortest.
-a|idle|她問，奶奶，你的牙齒好大。狼說，這樣才好吃掉你。|She asked, Grandmother, what big teeth you have. All the better to eat you, said the wolf.
+a|idle|她說：「奶奶，你的牙齒好大。」狼說：「這樣才好吃掉你。」|"Grandmother, what big teeth you have," she said. "All the better to eat you," said the wolf.
 a|idle|故事就停在這裡。那天沒有人經過，門也沒有再打開。|And that's where it stops. No one was passing that day, and the door didn't open again.
 b|off
-a|idle|寫書的人在後面留了幾句話。他說，狼有好多種。|The man who wrote it left a few words at the end. There are many kinds of wolf, he said.
-a|idle|有的不吵也不凶，會笑著陪你走一段路。那一種，最要小心。|Some are neither loud nor fierce. They smile, and walk along beside you. Those are the ones to watch for.
+a|idle|寫書的人在後面留了幾句話。他說：「狼有好多種。」|The man who wrote it left a few words at the end. "There are many kinds of wolf," he said.
+a|idle|他又說：「有的不凶，會笑著陪你走一段路。那一種最要小心。」|"Some aren't fierce at all," he went on. "They smile, and walk along beside you. Watch for those."
 s|farmland-dusk
-a|idle|接下來是我自己加的。天黑了，媽媽走到村口，往森林那邊看。|The rest I added myself. At dark, her mother walked to the edge of the village and looked towards the forest.
+a|idle|接下來是我自己加的：天黑了，媽媽走到村口，往森林那邊看。|I added the rest myself: at dark, her mother walked to the edge of the village and looked towards the forest.
 a|idle|她提了一盞燈，掛在樹枝上。這樣，走夜路的人就看得到。|She'd brought a lamp, and she hung it from a branch, so that anyone walking in the dark could see it.
 @after
 a|sad|在書裡，媽媽只出現在早上。她把蛋糕遞過去，就沒有再寫到她了。|In the book, the mother's only there in the morning. She hands over the cake, and we never hear of her again.
-a|sad|她說過，不要停下來玩。這句話，她大概會想一輩子。|She'd said, no stopping to play. I think she'd turn those words over for the rest of her life.
+a|sad|她說過：「不要停下來玩。」這句話，她大概會想一輩子。|"No stopping to play," she'd said. I think she'd turn those words over for the rest of her life.
 a|idle|如果是我寫，會有鄰居一個一個走出來，在她旁邊也掛一盞。|If it were mine, the neighbours would come out one by one, and each hang a lamp beside hers.
 @nadir
 g|sad|……沒有了？|…That's it?

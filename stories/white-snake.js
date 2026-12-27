@@ -49,7 +49,7 @@ a|idle|前面你還記得吧。我說快一點。|You remember the first part, I
 s|shoreline|rain
 a|idle|白蛇和青蛇變成兩個女孩，到湖邊來玩。許仙借了一把傘給她們。|A white snake and a green one became two girls and came to the lake. Xu Xian lent them his umbrella.
 s|market-stall
-a|idle|白蛇嫁給他，一起開藥鋪。有個和尚告訴他，你太太是蛇變的。|White married him, and they kept a medicine shop. A monk told him, your wife is a snake.
+a|idle|白蛇嫁給他，一起開藥鋪。有個和尚說：「你太太是蛇變的。」|White married him, and they kept a medicine shop. "Your wife is a snake," a monk told him.
 a|idle|節日那天她喝了酒，現出原形，嚇死了他。她偷來仙草，救活了他。|On the feast day she drank wine and turned back, and he died of fright. She stole a herb and revived him.
 s|shoreline-dusk|ocean
 a|idle|和尚留住許仙不放。她引湖水淹了寺廟，淹到了山下的人家。|The monk wouldn't let Xu Xian go. She raised the lake against his temple, and it drowned the homes below.
@@ -80,7 +80,7 @@ a|idle|她們變成兩個女孩，下山看熱鬧。一個穿白，一個穿青�
 s|shoreline|rain
 a|idle|走到一座大湖邊，忽然下雨了。她們沒有傘，躲在柳樹下。|They'd come to a great lake when it began to rain. They had no umbrella, so they stood under a willow.
 a|idle|有個年輕人把自己的傘遞給她們。他叫許仙，在藥鋪當學徒。|A young man held out his own to them. His name was Xu Xian, and he was a medicine-seller's apprentice.
-a|idle|他說，傘不急，改天再還。說完就自己淋著雨走了。|There's no hurry, he said. Give it back another day. And he walked off in the rain.
+a|idle|他說：「傘不急，改天再還。」說完就自己淋著雨走了。|"There's no hurry," he said. "Give it back another day." And he walked off in the rain.
 a|idle|白蛇看著他的背影，看到雨都停了。|White watched him go, until the rain had stopped.
 a|sad|小青拿著傘站在旁邊。我總覺得，她最早知道姊姊不會回山上了。|Green stood by, holding the umbrella. I always think she was the first to know her sister wouldn't go home.
 @nadir
@@ -115,9 +115,9 @@ a|idle|第二天許仙去拿傘，傘沒有拿到，倒是訂了親。|Next day 
 a|idle|他們成了親，開了一間藥鋪。白蛇看病很準，小青幫忙收錢。|They married and opened a medicine shop. White was never wrong about an illness. Green minded the money.
 a|idle|窮人來看病，不收錢。湖邊的人都喜歡他們。|The poor weren't charged. Everyone round the lake was fond of them.
 a|idle|有一天，廟裡有個和尚走過門口，看了白蛇一眼。|One day a monk from the temple passed the door, and took one look at White.
-a|idle|他把許仙拉到旁邊說，你太太是蛇變的。你會沒命的。|He took Xu Xian aside. Your wife is a snake, he said. She'll be the death of you.
-a|idle|許仙不信。他說，她對我這麼好，怎麼會是蛇。|Xu Xian didn't believe it. She's so good to me, he said. How could she be a snake?
-a|sad|白蛇在裡面秤藥，全都聽見了，沒有出來解釋。這句是我自己加的。|White was inside, weighing herbs. She heard it all, and didn't come out to explain. I added that line myself.
+a|idle|他把許仙拉到旁邊說：「你太太是蛇變的。你會沒命的。」|He took Xu Xian aside. "Your wife is a snake," he said. "She'll be the death of you."
+a|idle|許仙不信。他說：「她對我這麼好，怎麼會是蛇？」|Xu Xian didn't believe it. "She's so good to me," he said. "How could she be a snake?"
+a|sad|這句是我自己加的：白蛇在裡面秤藥，全聽見了，沒有出來解釋。|I added this line myself: White was inside, weighing herbs. She heard it all, and didn't come out to explain.
 @nadir
 g|idle|蛇聽得到。牠們用下巴貼著地，聲音會從骨頭進去。|Snakes can hear. They rest their jaws on the ground, and the sound goes in through the bone.
 g|surprised|所以她一定連和尚走過來的腳步都聽到了！比誰都早！|So she must've heard the monk's footsteps, too! Before anybody!
@@ -134,7 +134,7 @@ g|angry|每次都這樣！撐住整間店的那個，都沒有人寫！|It's alw
 g|idle|藥鋪的抽屜，一格一格，都一樣大。|The drawers in a medicine shop are all the same size.
 g|idle|可是裡面裝的都不一樣。要打開才知道。|But there's something different in each. You don't know till you open one.
 a|sad|他沒有去打開。|He didn't open it.
-g|idle|嗯。他說，外面寫的字很好看。|Mm. He said the label was very pretty.
+g|idle|嗯。他說外面寫的字很好看。|Mm. He said the label was very pretty.
 @chandani
 g|happy|蛇開的藥鋪！給窮人不用錢！她是好蛇！|A medicine shop run by a snake! And free for poor people! She's a good snake!
 g|angry|那個和尚好奇怪！她又沒有咬人！|That monk's strange! She hasn't bitten anybody!
@@ -150,8 +150,8 @@ g|idle|我看他的賬本。他每個月都準時。|I looked at his account. He
 s|inn-room
 a|idle|那個地方，一年有一天專門趕蛇趕蟲。大家會喝一種加了藥粉的酒。|In that country there's one day a year for driving out snakes. Everyone drinks a wine with a powder in it.
 a|idle|小青怕那個味道，一早就躲回山裡。她叫姊姊一起走。|Green couldn't bear the smell, and went off to the hills at dawn. She begged her sister to come.
-a|idle|白蛇說，我走了，他會起疑。她留下來，說自己不舒服，躺在床上。|If I go, he'll wonder, said White. So she stayed. She said she felt ill, and lay in bed.
-a|idle|許仙倒了一杯酒端進來。過節嘛，喝一口就好。|Xu Xian brought her a cup of the wine. It's a feast day, he said. Just one sip.
+a|idle|白蛇說：「我走了，他會起疑。」她留下來裝病，躺在床上。|"If I go, he'll wonder," said White. So she stayed. She said she felt ill, and lay in bed.
+a|idle|許仙倒了一杯酒端進來，說：「過節嘛，喝一口就好。」|Xu Xian brought her a cup of the wine. "It's a feast day," he said. "Just one sip."
 a|idle|她看著他，看了一會兒，把那杯酒喝了。|She looked at him for a while. Then she drank it.
 s|inn-room-dusk
 a|idle|許仙去煮了醒酒湯。回來拉開床帳，床上盤著一條好大的白蛇。|He went to make her some broth. When he drew back the curtain, a great white snake lay coiled on the bed.
@@ -181,7 +181,7 @@ a|sad|大家都說他被嚇到，沒有人說她。|Everyone says how frightened
 g|sad|（把手伸過來，勾住 Ariadne 的袖子）|(Reaching across and hooking a finger in Ariadne's sleeve)
 @shirin
 g|nervous|「喝一口就好」。我最怕這句話。|"Just one sip." I dread hearing that.
-g|idle|每次聚餐，都有人這樣勸我。我現在會說，我等一下還要數錢。|Somebody says it at every dinner. These days I tell them I've still got money to count.
+g|idle|每次聚餐，都有人這樣勸我。我現在會說：「我還要數錢。」|Somebody says it at every dinner. These days I tell them, "I've still got money to count."
 a|happy|這個理由好。|That's a good excuse.
 g|sad|她要是也有一個理由就好了。|I wish she'd had one, too.
 
@@ -192,10 +192,10 @@ a|idle|有座很高的山，長著能救活人的仙草。她叫小青守著他�
 s|sky|wind
 a|idle|我想大概像青金山城後面那一座，還要再高三倍。|I picture the one behind Blue Lapis Mountain, only three times higher.
 a|idle|守仙草的是一隻鶴。鶴吃蛇，她怕得一直發抖，還是伸手去拔。|A crane guarded the herb. Cranes eat snakes. She was shaking all over, and she reached for it anyway.
-a|idle|鶴追上來的時候，山上的老仙人說，讓她拿去吧。她是去救人的。|The crane had nearly caught her when the old man of the mountain spoke. Let her have it. It's to save a life.
+a|idle|鶴追上來時，山上的老仙人說：「讓她拿去吧。她是去救人的。」|The crane had nearly caught her when an old man of the mountain spoke. "Let her. It's to save a life."
 s|inn-room
 a|idle|許仙活過來了。可是從那天起，他有時候會看著她發呆。|Xu Xian came back to life. But from that day on, he would sometimes sit and stare at her.
-a|sad|我每次都想問，小青一個人守著他，守得怕不怕。沒有人寫過。|I always want to ask if Green was afraid, alone with him all that time. Nobody's ever written it.
+a|sad|小青一個人守著他，守得怕不怕呢？我每次都想問。沒有人寫過。|I always want to ask if Green was afraid, alone with him all that time. Nobody's ever written it.
 @nadir
 g|surprised|鶴真的吃蛇！牠們會先用腳踩住！|Cranes really do eat snakes! They pin them down with a foot first!
 g|sad|所以她不是普通的怕。是最怕的那一種。|So she wasn't just a bit scared. It was the thing she feared most.
@@ -226,14 +226,14 @@ g|idle|怕也可以。可是要說「謝謝你，我有點怕」。兩句一起�
 
 # 5
 s|watchtower
-a|idle|許仙去廟裡上香，和尚把他留了下來，說，你回去就沒命了。|Xu Xian went to the temple to pray, and the monk kept him there. Go home, he said, and you're a dead man.
+a|idle|許仙去廟裡上香，和尚留住他說：「你回去就沒命了。」|Xu Xian went to the temple to pray, and the monk kept him there. "Go home," he said, "and you're a dead man."
 a|idle|白蛇和小青來要人。她跪在門口求，和尚不答應。|White and Green came to ask for him. White knelt at the gate and begged. The monk wouldn't have it.
 s|shoreline-dusk|ocean
 a|idle|她就把湖水叫起來，一直淹到寺廟的台階。|So she called up the waters, till they reached the temple steps.
 a|sad|可是水先淹到山下的人家。如果是我寫，會寫出那些人的名字。|But the water reached the homes below first. If I were writing it, I'd put in those people's names.
 s|farmland-dusk
 a|idle|許仙趁亂逃出來，在橋上遇到她們。小青拔出劍，白蛇擋在中間。|In the confusion Xu Xian got away, and met them on a bridge. Green drew her sword. White stepped in between.
-a|idle|他說，我都知道了。我們回家吧。過了幾個月，孩子出生了。|I know everything now, he said. Let's go home. A few months later, their child was born.
+a|idle|他說：「我都知道了。我們回家吧。」過了幾個月，孩子出生了。|"I know everything now," he said. "Let's go home." A few months later, their child was born.
 a|idle|孩子滿月那天，有人敲門。和尚站在外面，手上捧著一個缽。|When the baby was a month old, there was a knock at the door. There stood the monk, with a bowl in his hands.
 @nadir
 g|sad|水往低的地方流。住得最低的人，總是最先淹到。|Water runs downhill. It always gets the people who live lowest first.
@@ -277,7 +277,7 @@ s|watchtower-dusk
 a|idle|小青也被抓了，跟她壓在一起。上面蓋了一座塔。|Green was caught as well, and shut in with her. And a pagoda was built on top.
 a|idle|許仙到處去募款，把塔加蓋到七層。後來他在塔旁邊出家了。|Xu Xian went about collecting money, and had it raised to seven storeys. Later he became a monk beside it.
 @after
-a|sad|書上說，小青沒有害過人。她只是太無聊，跟著白蛇出來玩。|The book says Green never harmed a soul. She'd been lonely, and came out to play with White.
+a|sad|書上說小青沒有害過人。她只是太無聊，跟著白蛇出來玩。|The book says Green never harmed a soul. She'd been lonely, and came out to play with White.
 a|sad|白蛇被罩住的時候，還在替小青求情。沒有人聽。|Even under the bowl, White was begging them to spare Green. Nobody listened.
 a|idle|如果是我寫，塔底下會留一個很小的洞，剛好讓一條青蛇進進出出。|If it were mine, there'd be a little hole at the bottom of the pagoda. Just big enough for a green snake.
 @nadir
@@ -330,23 +330,23 @@ s|inn-room-dusk
 a|idle|這是戲台上演的。孩子才滿月，和尚用缽收走白蛇，壓在塔底下。|This is how it's played on the stage. The monk took White in his bowl, and shut her under the pagoda.
 a|idle|許仙攔不住。小青一個人逃回了山上。|Xu Xian couldn't stop him. Green got away to the mountains alone.
 a|idle|許仙把孩子交給自己的姊姊養。姑姑教他認字，替他補衣服。|Xu Xian gave the baby to his sister to raise. She taught him to read, and she mended his clothes.
-a|idle|孩子長到好大了，姑姑才告訴他，你媽媽在湖邊那座塔底下。|He was nearly grown before his aunt told him. Your mother is under that pagoda by the lake.
+a|idle|孩子長大了，姑姑才告訴他：「你媽媽在湖邊那座塔底下。」|He was nearly grown before his aunt told him, "Your mother is under that pagoda by the lake."
 s|palace-hall
-a|idle|他拚命讀書，考了全國第一。皇帝問他要什麼，他說，想看媽媽。|He studied hard, and came first in all the land. What would you like? asked the emperor. To see my mother.
+a|idle|他苦讀，考了全國第一。皇帝問他要什麼，他說：「想看媽媽。」|He studied hard, and came first in all the land. "What would you like?" asked the emperor. "To see my mother."
 s|watchtower
-a|idle|他穿著新官服，在塔前跪下來，喊了一聲娘。|He knelt before the pagoda in his new robes, and called out to her.
+a|idle|他穿著新官服，在塔前跪下來，喊了一聲：「娘！」|He knelt before the pagoda in his new robes, and called out, "Mother!"
 a|idle|老天爺聽見了。塔門開了，白蛇走出來。她二十年沒有看過他。|Heaven heard him. The door of the pagoda opened, and White came out. She hadn't seen him for twenty years.
 @after
 a|idle|散戲的時候，大家都在擦眼淚，說兒子好孝順。|When the play's over, everyone's wiping their eyes and saying what a good son he was.
 a|sad|我會想到那位姑姑。她養了他二十年。那天她應該也在人群裡面。|I think of the aunt. She'd brought him up for twenty years. She must have been there in the crowd that day.
-a|idle|如果是我寫，白蛇出來以後，會先走到她面前，說辛苦你了。|If it were mine, when White came out, she'd go up to the aunt first, and say, thank you for all you've done.
+a|idle|如果是我寫，白蛇出來以後，會先走到她面前說：「辛苦你了。」|If it were mine, when White came out, she'd go up to the aunt first, and say, "Thank you for all you've done."
 @nadir
 g|idle|他一個月大的時候分開的。不會記得媽媽的臉。|He was a month old when they were parted. He wouldn't remember her face.
 a|sad|嗯。一點都不記得。|Mm. Not at all.
 g|idle|那她出來的時候，他怎麼知道是她？|Then when she came out, how did he know it was her?
 a|sad|……你覺得呢？|…How do you think?
 g|sad|應該是姑姑每天都有跟他說。說她長什麼樣子，說話是什麼聲音。|I think his aunt told him every day. What she looked like. How she talked.
-g|nervous|……有人說，就會記得。|…If somebody tells you, you remember.
+g|nervous|……有人講，就會記得。|…If somebody tells you, you remember.
 a|sad|（把茶推到他手邊）|(Sliding his tea closer to his hand)
 @ahd
 g|idle|考第一名，是為了能站到那座塔前面。|He came first in the land just so that he could stand in front of that pagoda.
@@ -392,14 +392,14 @@ a|idle|她以前最懶，修煉時都在曬太陽。這次每天天沒亮就起�
 a|idle|練了好多好多年。湖邊的人都以為她忘記了。|She trained for years and years. People round the lake thought she'd forgotten.
 s|watchtower|wind
 a|idle|有一天，她下山了。她跟和尚打了三天三夜，塔倒了，湖水也退了。|Then one day she came down. She fought the monk for three days and nights, till the pagoda fell.
-a|idle|白蛇從石頭堆裡站起來。小青說，姊，我來晚了。|White got up from among the stones. I'm sorry I'm late, sister, said Green.
+a|idle|白蛇從石頭堆裡站起來。小青說：「姊，我來晚了。」|White got up from among the stones. "I'm sorry I'm late, sister," said Green.
 s|shoreline-dusk
 a|idle|和尚沒有地方躲，看見一隻螃蟹，就鑽進牠的殼裡，再也沒有出來。|The monk had nowhere to hide. He saw a crab, crept into its shell, and never came out again.
-a|happy|所以那裡的人吃螃蟹都會看一看。他們說，裡面坐著一個小和尚。|So when people there eat a crab, they always look. They say there's a tiny monk sitting inside.
+a|happy|所以那裡的人吃螃蟹都會看一看。他們說裡面坐著一個小和尚。|So when people there eat a crab, they always look. They say there's a tiny monk sitting inside.
 @after
 a|sad|我會想到那隻螃蟹。牠好好地在湖邊散步，忽然就多了一個房客。|I think about that crab. It was out for a stroll by the lake, and all at once it had a lodger.
 a|sad|沒有人問過牠。也沒有人付過房租。|Nobody asked it. Nobody ever paid any rent.
-a|idle|如果是我寫，會讓牠每天晚上敲敲自己的殼，說，師父，該睡了。|If it were mine, it would knock on its own shell every night and say, bedtime, Father.
+a|idle|如果是我寫，牠每天晚上會敲敲自己的殼說：「師父，該睡了。」|If it were mine, it would knock on its own shell every night and say, "Bedtime, Father."
 @nadir
 g|surprised|螃蟹裡面真的有！我看過！那個是牠的胃，有三顆小牙齒！|There really is something in there! I've seen it! It's the stomach, and it's got three little teeth!
 a|surprised|胃裡有牙齒？|Teeth in its stomach?

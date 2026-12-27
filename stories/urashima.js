@@ -18,7 +18,7 @@ a|idle|今天說一個漁夫。他做了一件好事，收到一份禮物。|Tod
 a|idle|故事是從很東邊的海上傳來的，船要走好幾個月。|It comes from the sea far to the east, many months away by ship.
 @nadir
 g|surprised|多東邊？比太陽出來的地方還東邊？|How far east? Farther than where the sun comes up?
-a|happy|那裡的人說，太陽就是從他們家門口出來的。|The people there say it comes up right outside their door.
+a|happy|那裡的人說太陽就是從他們家門口出來的。|The people there say it comes up right outside their door.
 g|idle|每個地方的人都這樣說。|People say that everywhere.
 @ahd
 g|idle|做好事，收到禮物。這麼簡單？|A good deed, and then a present. That simple?
@@ -48,7 +48,7 @@ a|idle|有個年輕漁夫，救了一隻小烏龜。牠其實是海底的公主�
 a|idle|公主請他去海底的宮殿。那裡太好玩，他忘了時間。|She invited him to her palace under the water. It was so lovely that he lost track of time.
 a|idle|三天後他想念母親。公主送他一個盒子，叫他不要打開。|After three days he missed his mother. The princess gave him a box and told him not to open it.
 s|shoreline-dusk|ocean
-a|idle|他回到岸上，家不見了。大家說，那個漁夫失蹤三百年了。|He went back, and his home was gone. That fisherman, people said, had been missing three hundred years.
+a|idle|他回到岸上，家不見了。大家說那個漁夫失蹤三百年了。|He went back, and his home was gone. That fisherman, people said, had been missing three hundred years.
 a|idle|他坐在沙灘上，手裡只剩那個盒子。|He sat down on the sand. The box was all he had left.
 @nadir
 g|idle|一天等於一百年。我後來畫成一張表。|One day is a hundred years. I made a table of it afterwards.
@@ -74,10 +74,10 @@ s|shoreline|ocean
 a|idle|從前有個年輕漁夫，和母親住在海邊。家裡就他們兩個人。|Once a young fisherman lived by the sea with his mother. There were only the two of them.
 a|idle|有一天，他看見幾個孩子圍著一隻小烏龜，用樹枝戳牠。|One day he saw some children poking a little turtle with sticks.
 a|idle|他拿出身上的銅錢，把烏龜買下來，放回海裡。|He took out what coppers he had, bought the turtle from them, and let it go in the sea.
-a|idle|第二天，海上浮起一隻大烏龜。牠說，昨天那隻，是我們的公主。|The next day a great turtle rose from the water. That was our princess yesterday, it said.
-a|idle|公主想當面謝謝你。請坐到我背上來。|She would like to thank you in person. Please climb on my back.
+a|idle|第二天，海上浮起一隻大烏龜。牠說：「昨天那隻是我們的公主。」|The next day a great turtle rose from the water. "That was our princess yesterday," it said.
+a|idle|牠又說：「公主想當面謝謝你，請坐到我背上來。」|"She would like to thank you in person," it went on. "Please climb on my back."
 a|idle|我沒見過能坐人的烏龜。我想，大概有一頭驢子那麼大。|I've never seen a turtle you could ride. I imagine it was about the size of a donkey.
-a|sad|他走的時候，母親在門口補網，沒有看見。這一句是我自己加的。|When he left, his mother was mending nets by the door and didn't see. I added that line myself.
+a|sad|這一句是我自己加的：他走的時候，母親在門口補網，沒有看見。|I added this line myself: when he left, his mother was mending nets by the door and didn't see.
 @nadir
 g|happy|海龜可以閉氣好幾個小時，很適合載人去海底！|Sea turtles can hold their breath for hours. They're perfect for carrying people to the bottom of the sea!
 a|idle|那漁夫呢？|And the fisherman?
@@ -114,10 +114,10 @@ a|idle|烏龜帶著他往下游。水越來越藍，他卻一點都不覺得悶�
 a|idle|海底有一座宮殿。聽說牆是珊瑚做的，屋頂鋪滿珍珠。|At the bottom stood a palace. They say the walls were coral and the roof was covered in pearls.
 a|idle|我沒有去過海底，就把我見過最大的王宮，整座泡進水裡。|I've never been to the bottom of the sea. So I take the biggest palace I know and sink it, whole.
 s|palace-hall
-a|idle|公主出來接他。她說，謝謝你，昨天的烏龜就是我。|The princess came out to meet him. Thank you, she said. I was the turtle yesterday.
+a|idle|公主出來接他，說：「謝謝你，昨天的烏龜就是我。」|The princess came out to meet him. "Thank you," she said. "I was the turtle yesterday."
 a|idle|她請他吃飯，魚群在旁邊跳舞。桌上的菜，他一道都叫不出名字。|She gave him dinner while the fish danced. He couldn't name a single dish on the table.
-a|idle|她說，你想住多久，就住多久。|Stay as long as you like, she said.
-a|idle|漁夫想，就住一天。明天回去，要把這些講給母親聽。|Just one day, he thought. Tomorrow I'll go home and tell Mother all about it.
+a|idle|她說：「你想住多久，就住多久。」|"Stay as long as you like," she said.
+a|idle|漁夫心想：「就住一天。明天回去，要把這些講給母親聽。」|"Just one day," he thought. "Tomorrow I'll go home and tell Mother all about it."
 @nadir
 g|surprised|那麼深的地方，水很重。珍珠屋頂會被壓碎！|The water's so heavy down there. A pearl roof would be crushed!
 g|idle|除非裡面也都是水。裡外一樣重，就不會碎。|Unless it's full of water inside, too. If both sides weigh the same, it won't break.
@@ -126,7 +126,7 @@ g|happy|嗯！那就合理了。|Mm! Then it makes sense.
 @ahd
 g|nervous|我不會游泳。|I can't swim.
 a|surprised|那公主要謝你，怎麼辦？|Then how would the princess thank you?
-g|idle|我在岸上跟她說，不用謝。|I'd stand on the shore and tell her there's no need.
+g|idle|我在岸上跟她說：「不用謝。」|I'd stand on the shore and tell her, "There's no need."
 g|nervous|……腳可以放進去。只有腳。|…I could put my feet in. Only my feet.
 @vellamo
 g|idle|「想住多久，就住多久」。這句話要小心。|"Stay as long as you like." Watch out for that one.
@@ -145,7 +145,7 @@ g|laughing|難怪牠吃東西那麼挑！哇嘎嘎！|No wonder he's so fussy ab
 g|lovestruck|珍珠屋頂，公主親自來接，還有飯吃！|A pearl roof, a princess at the door, and dinner!
 g|sad|我們錢莊中午只有硬掉的餅。|All we get for lunch at the bank is stale bread.
 a|happy|換成你，會住幾天？|How long would you stay?
-g|happy|先住一天。然後每天都說，再住一天。|One day. And then every day I'd say, just one more.
+g|happy|先住一天。然後每天都說：「再住一天。」|One day. And then every day I'd say, "Just one more."
 
 # 3
 s|palace-court
@@ -154,7 +154,7 @@ a|idle|東邊是春天，花都開了。南邊是夏天，有蟬在叫。|To the
 a|idle|西邊的葉子紅了。北邊下著雪，安安靜靜的。|To the west the leaves had turned red. To the north it was snowing, without a sound.
 a|idle|公主帶他一扇一扇看過去。看完一圈，又想從頭再看。|The princess took him from window to window. When they'd been all the way round, he wanted to start again.
 a|idle|他覺得，自己只在那裡過了三天。|He thought he'd been there three days.
-a|idle|第三天，他停在下雪的那扇窗前。母親一個人，窗戶關好了嗎？|On the third day he stopped at the window with the snow. Mother's all alone. Has she shut the windows?
+a|idle|第三天，他停在下雪的窗前，心想：「母親一個人，窗關好了嗎？」|On the third day he stopped at the snowy window. "Mother's all alone," he thought. "Are her windows shut?"
 a|sad|大家都記得那四扇窗。我會想到岸上那一扇，母親每晚替他留著燈。|Everyone remembers those four windows. I think of the one on shore, where his mother kept a lamp lit for him.
 @nadir
 g|surprised|四個季節同時在四邊？那太陽要有四個！|Four seasons on four sides, all at once? They'd need four suns!
@@ -189,10 +189,10 @@ g|idle|不會。心已經走了，人留著，飯也不會好吃。|No. Once his
 
 # 4
 s|palace-hall-dusk
-a|idle|漁夫說，我想回去看看母親，過幾天再來。|I'd like to go and see my mother, he said. I'll come back in a few days.
+a|idle|漁夫說：「我想回去看看母親，過幾天再來。」|"I'd like to go and see my mother," he said. "I'll come back in a few days."
 a|idle|公主沒有攔他。她拿出一個漂亮的盒子，放到他手上。|The princess didn't stop him. She brought out a beautiful box and put it in his hands.
-a|idle|她說，帶著它。可是不管發生什麼事，都不要打開。|Keep this with you, she said. But whatever happens, don't open it.
-a|idle|漁夫問，裡面是什麼？公主只是笑了笑。|What's in it? he asked. The princess only smiled.
+a|idle|她說：「帶著它。可是不管發生什麼事，都不要打開。」|"Keep this with you," she said. "But whatever happens, don't open it."
+a|idle|漁夫問：「裡面是什麼？」公主只是笑了笑。|"What's in it?" he asked. The princess only smiled.
 s|underwater-dusk
 a|idle|她送他到門口，看著烏龜越游越遠。|She went with him as far as the gate, and watched the turtle swim away.
 a|idle|他一路把盒子抱在胸前。裡面一點聲音都沒有。|He held the box against his chest the whole way. There wasn't a sound from inside.
@@ -230,11 +230,11 @@ s|white-salt-port-window
 a|idle|他回到岸上。海灣還是那個海灣，山也還是那座山。|He came back to shore. The bay was the same bay, and the mountain was the same mountain.
 a|idle|可是家不見了。那裡有一棵大樹，要兩個人才抱得住。|But his house was gone. There was a great tree in its place, so big it took two people to reach round it.
 a|idle|路上的人，他一個都不認得。|He didn't know anyone he passed.
-a|idle|他問，住在這裡的漁夫呢？他的母親呢？|Where's the fisherman who lived here? he asked. Where's his mother?
-a|idle|有人說，我爺爺講過這個故事。那個漁夫失蹤三百年了。|My grandfather used to tell that story, someone said. That fisherman went missing three hundred years ago.
+a|idle|他問：「住在這裡的漁夫呢？他的母親呢？」|"Where's the fisherman who lived here?" he asked. "Where's his mother?"
+a|idle|有人說：「我爺爺講過這個故事。那個漁夫失蹤三百年了。」|"My grandfather used to tell that story," someone said. "That fisherman vanished three hundred years ago."
 s|shoreline-dusk|ocean
 a|idle|他走回沙灘坐下。手裡只剩那個盒子。|He walked back to the beach and sat down. The box was all he had left.
-a|sad|沒有人說，母親等了他幾年。我每次說到這裡，都想替她數。|Nobody says how many years his mother waited. Every time I get here, I want to count them for her.
+a|sad|沒有人說母親等了他幾年。我每次說到這裡，都想替她數。|Nobody says how many years his mother waited. Every time I get here, I want to count them for her.
 @nadir
 g|surprised|三天等於三百年。所以一天，就是一百年！|Three days is three hundred years. So one day is a hundred years!
 g|nervous|他多看一會兒窗戶，岸上就有人從小孩變成老人。|He looks out of a window a bit longer, and on shore some child has turned into an old man.
@@ -275,13 +275,13 @@ s|shoreline-dusk|ocean
 a|idle|這是最多人知道的一種。盒子裡，只有一縷白色的煙。|This is the one most people know. There was nothing in the box but a wisp of white smoke.
 a|idle|煙碰到他的臉。他的頭髮白了，背彎了，手上全是皺紋。|It touched his face. His hair went white, his back bent, and his hands were all wrinkles.
 a|idle|原來他少掉的那三百年，公主都收在盒子裡，替他保管。|Those three hundred missing years were in the box. The princess had been keeping them for him.
-a|idle|海那邊傳來公主的聲音。她說，我不是叫你不要打開嗎。|Her voice came from across the water. Didn't I tell you not to open it?
+a|idle|海那邊傳來公主的聲音：「我不是叫你不要打開嗎？」|Her voice came from across the water. "Didn't I tell you not to open it?"
 a|idle|她說得很小聲，浪一來，就蓋過去了。|She said it so quietly that the next wave covered it.
 a|idle|他抱著空盒子，在沙灘上一直坐到天黑。|He sat on the sand with the empty box in his arms until it was dark.
 @after
 a|idle|故事說到他變老，就停了。可是那天晚上，他還是要吃飯睡覺。|The story stops when he turns old. But that night he'd still have needed supper, and somewhere to sleep.
 a|sad|在村裡的人眼裡，只是沙灘上多了一個不認識的老人。|To the people of the village, there was simply an old man on the beach they'd never seen before.
-a|idle|如果是我寫，會有人走過去問他，要不要來我家喝碗湯。|If it were mine, someone would go over and ask him if he'd like to come home for a bowl of soup.
+a|idle|如果是我寫，會有人走過去問他：「要不要來我家喝碗湯？」|If it were mine, someone would go over and ask him, "Would you like to come home for a bowl of soup?"
 @nadir
 g|idle|煙那麼輕，會往上飄。可是三百年應該很重才對。|Smoke's so light, it floats up. But three hundred years ought to be heavy.
 a|idle|你覺得歲月有重量？|You think years weigh something?
@@ -342,7 +342,7 @@ a|idle|三縷紫色的雲飄出來。他一下子老了七百歲。|Three wisps 
 s|sky-dusk|wind
 a|idle|可是還沒有結束。他的手臂變成翅膀，整個人變成了一隻鶴。|But that wasn't the end. His arms became wings, and he turned into a crane.
 a|idle|海面上浮起一隻烏龜。公主游出來找他了。|Down on the water, a turtle came up. The princess had swum out to find him.
-a|idle|那裡的人說，鶴能活一千年，烏龜能活一萬年。他們還在一起。|A crane lives a thousand years, people say there, and a turtle ten thousand. They're together still.
+a|idle|那裡的人說鶴能活一千年，烏龜能活一萬年。他們還在一起。|A crane lives a thousand years, people say there, and a turtle ten thousand. They're together still.
 @after
 a|idle|看守的老人，是我自己加的。總要有人記得去掃落葉。|I added the old man myself. Somebody has to remember to sweep up the leaves.
 a|sad|他替一個不認識的人守著墳。那個人回來了，他也不知道。|He looked after the grave of someone he'd never met. And when that person came back, he never knew.
@@ -396,7 +396,7 @@ g|nervous|我是說這個結局！我可以接受這個結局！|The ending, I m
 s|sky
 a|idle|這是最古老的說法。那座宮殿不在海底，在海上的一座仙島。|This is the oldest telling. The palace isn't under the sea, but on an enchanted island far out on the water.
 a|idle|門口有十五個孩子來接他。他們都是天上的星星變的。|Fifteen children came to the gate to meet him. They were stars from the sky.
-a|idle|七個是昴宿，八個是畢宿。他們喊，烏龜公主的丈夫來了。|Seven were the Pleiades, and eight were the Hyades. The turtle princess's husband is here, they called.
+a|idle|七個是昴宿，八個是畢宿。他們喊：「烏龜公主的丈夫來了！」|Seven were the Pleiades, and eight were the Hyades. "The turtle princess's husband is here!" they called.
 s|shoreline-dusk|ocean
 a|idle|後來他回到岸上，打開盒子。飄出來的是一陣香氣。|Later, back on shore, he opened the box. What came out was a sweet scent.
 a|idle|香氣變成公主的樣子，跟著雲飛走了。他再也見不到她了。|It took the shape of the princess and went away with the clouds. He would never see her again.

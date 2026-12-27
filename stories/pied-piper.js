@@ -72,8 +72,8 @@ a|idle|很北的地方有個小鎮，靠著一條大河。我沒去過，就想�
 a|idle|有一年，鎮上忽然多了好多老鼠。|One year, all at once, the town was full of rats.
 a|idle|牠們吃倉庫的麥子，在鞋子裡做窩，連嬰兒的搖籃都敢爬。|They ate the grain in the storehouse, nested in people's shoes, and even climbed into the cradles.
 a|idle|貓打不過牠們，全都躲到屋頂上去了。|The cats were no match for them. They all went and hid on the roofs.
-a|idle|大家天天去找鎮長。鎮長說，正在想辦法。他說了一整個冬天。|People went to the mayor every day. He was working on it, he said. He said so all winter.
-a|idle|有個跛腳的男孩，每天坐在門口數老鼠。這一句是我自己加的。|There was a boy with a bad leg who sat in his doorway every day, counting rats. I added that line myself.
+a|idle|大家天天去找鎮長。鎮長說：「正在想辦法。」說了一整個冬天。|People went to the mayor every day. "I'm working on it," he said. He said so all winter.
+a|idle|這一句是我自己加的：有個跛腳的男孩，每天坐在門口數老鼠。|I added this line myself: a boy with a bad leg sat in his doorway every day, counting rats.
 a|sad|他後來很重要。可是大家說這個故事，總是到最後才想起他。|He matters later on. But people telling this story never remember him until the end.
 @nadir
 g|idle|老鼠三個星期就能生一窩。一窩大概八隻。|A rat can have a litter in three weeks. About eight at a time.
@@ -106,7 +106,7 @@ g|sad|沒有。都是我們自己想到的。|No. We always had to do it ourselv
 s|diwan-governors-office
 a|idle|有一天，官署來了一個陌生人。他的衣服拼了好多種顏色。|One day a stranger came to the town office. His coat was pieced together from every colour.
 a|idle|我想，大概像把巴爾卡拉的染布攤整個穿在身上。|I imagine it was like wearing a whole dyer's stall from Barkala.
-a|idle|他說，我能把老鼠全部帶走。事成之後，付我一千枚金幣。|He said, I can take away every rat you have. When it's done, pay me a thousand gold pieces.
+a|idle|他說：「我能把老鼠全部帶走。事成之後，付我一千枚金幣。」|"I can take away every rat you have," he said. "When it's done, pay me a thousand gold pieces."
 a|idle|鎮長馬上答應了，還跟他握了手。|The mayor agreed at once, and shook his hand on it.
 s|twin-rivers-granary-window-dusk
 a|idle|花衣人走到街上，拿出一支小笛子，吹了起來。|The piper went out into the street, took out a small pipe, and began to play.
@@ -143,11 +143,11 @@ g|sad|做我們這一行的，都很準。|In my line of work, they always are.
 s|diwan-governors-office-dusk
 a|idle|第二天，花衣人去官署拿錢。|The next day, the piper went to the town office for his money.
 a|idle|老鼠已經沒有了。鎮長看著那一千枚金幣，忽然覺得好多。|The rats were gone. The mayor looked at the thousand gold pieces, and suddenly it seemed like such a lot.
-a|idle|他說，不過是吹吹笛子，五十枚就夠了吧。|All you did was play a pipe, he said. Fifty should be enough.
-a|idle|旁邊的人也跟著說，說不定老鼠本來就是他帶來的。|The others joined in. Perhaps he'd brought the rats here in the first place.
+a|idle|他說：「不過是吹吹笛子，五十枚就夠了吧。」|"All you did was play a pipe," he said. "Fifty should be enough."
+a|idle|旁邊的人也說：「說不定老鼠本來就是他帶來的。」|The others joined in. "Perhaps he brought the rats here in the first place."
 a|idle|花衣人一句話都沒說，連那五十枚也沒拿，就走了。|The piper didn't say a word. He left without even taking the fifty.
 a|idle|大家鬆了一口氣，當天晚上還擺了酒席。|Everyone was relieved. They held a feast that same night.
-a|sad|跛腳的男孩問，答應了不是要給嗎？大人叫他去睡覺。|The boy with the bad leg asked, if you promise, don't you have to pay? The grown-ups sent him to bed.
+a|sad|跛腳的男孩問：「答應了不是要給嗎？」大人叫他去睡覺。|The boy with the bad leg asked, "If you promise, don't you have to pay?" The grown-ups sent him to bed.
 a|sad|如果是我寫，會有一個大人停下來，好好回答他。|If I were writing it, one grown-up would stop and give him a proper answer.
 @nadir
 g|idle|他們算的是吹笛子的時間。|They counted the time he spent playing.
@@ -187,7 +187,7 @@ a|idle|他吹了另一首曲子。這次跑出來的，是孩子。|He played a 
 a|idle|有的才四歲，有的只穿了一隻鞋。一共一百三十個，跟著他跳舞。|Some were only four. Some had one shoe on. A hundred and thirty of them, dancing along behind him.
 a|idle|我想，每個孩子聽見的都不一樣。有人聽見糖，有人聽見海。|I think each child heard something different. One heard sweets. One heard the sea.
 a|idle|他們笑著走出城門，往山的方向去了。|They went laughing out of the gate, towards the mountain.
-a|sad|跛腳的男孩也在裡面。他走得慢，一路喊，等等我。|The boy with the bad leg was with them. He was slow. He kept calling, wait for me.
+a|sad|跛腳的男孩也在裡面。他走得慢，一路喊：「等等我。」|The boy with the bad leg was with them. He was slow. He kept calling, "Wait for me!"
 @nadir
 g|idle|四歲的孩子步伐很小。他要走得很慢，他們才跟得上。|A four-year-old takes tiny steps. He'd have had to walk very slowly for them to keep up.
 g|nervous|……所以他不急。他知道不會有人追來。|…So he wasn't in a hurry. He knew no one was coming after them.
@@ -195,7 +195,7 @@ a|sad|嗯。|Mm.
 @ahd
 g|headache|他被騙了。這是真的。|He was cheated. That's true.
 g|angry|可是要討債，就去找欠債的人。孩子沒有欠他。|But if you're owed, you go to the one who owes you. The children owed him nothing.
-a|idle|有人說，他故意拿走他們最捨不得的。|Some say he took what they could least bear to lose, on purpose.
+a|idle|有人說他故意拿走他們最捨不得的。|Some say he took what they could least bear to lose, on purpose.
 g|sad|那他知道會有多難受，還是做了。|Then he knew how much it would hurt, and did it anyway.
 @vellamo
 g|sad|同一個人，同一支笛子。換一首曲子，就變成這樣。|The same man, the same pipe. One change of tune, and look.
@@ -223,7 +223,7 @@ a|idle|裡面亮亮的，好像有人在唱歌。孩子們一個一個走進去�
 a|idle|大人追到的時候，門剛好關上。山又是一座普通的山。|The door closed just as the grown-ups got there. It was an ordinary mountain again.
 a|idle|外面只剩三個孩子，都是沒跟上的。|Only three children were left outside. They were the ones who hadn't kept up.
 a|idle|一個看不見路，一個聽不見笛聲。還有一個，就是跛腳的男孩。|One couldn't see the way. One couldn't hear the pipe. And one was the boy with the bad leg.
-a|idle|大人圍著他們一直問，人呢？人去哪裡了？|The grown-ups crowded round them. Where are they? Where did they go?
+a|idle|大人圍著他們一直問：「人呢？人去哪裡了？」|The grown-ups crowded round them. "Where are they? Where did they go?"
 a|sad|沒有人問他們怕不怕。如果是我寫，會有人先蹲下來。|No one asked if the three of them were frightened. If it were mine, somebody would kneel down first.
 @nadir
 g|idle|看不見的，記得聲音。聽不見的，看到了路。走得慢的，看到了門。|The one who can't see remembers the sound. The one who can't hear saw the way. The slow one saw the door.
@@ -268,7 +268,7 @@ a|idle|連娶親的隊伍到了街口，也要停下樂器，安靜地走過去�
 a|idle|鎮上記日子，也從那一天算起。孩子離開的第一年，第十年。|The town counted its years from that day, too. The first year since the children left. The tenth.
 @after
 a|sad|我會想到那個小保母。她自己年紀也不大。|I think of that nursemaid. She wasn't very old herself.
-a|sad|她是唯一跑回來的人。大家只會問，你怎麼沒有攔住他。|She was the one who came running back, and all anyone asked was, why didn't you stop him?
+a|sad|她是唯一跑回來的人。大家只會問：「你怎麼沒有攔住他？」|She was the one who came running back, and all anyone asked was, "Why didn't you stop him?"
 a|idle|如果是我寫，她出嫁那天走過那條街，會有人小聲替她哼歌。|If it were mine, on her wedding day someone in that street would hum for her, very softly.
 @nadir
 g|idle|從那一天開始算日子，就是把它當成原點。|Counting from that day makes it the starting point.
@@ -318,7 +318,7 @@ a|happy|好。我寫。|All right. I will.
 
 # end mountain
 s|cave
-a|idle|這是東邊山裡的人說的。他們說，山裡有一條很長的路。|This is how they tell it in the eastern hills. There was a long, long road inside the mountain, they say.
+a|idle|這是東邊山裡的人說的。他們說山裡有一條很長的路。|This is how they tell it in the eastern hills. There was a long, long road inside the mountain, they say.
 a|idle|走在最前面的，是鎮長的女兒。孩子裡面，她年紀最大。|At the front walked the mayor's daughter. She was the eldest of them.
 a|idle|路上很黑，小的會哭。她就叫大家手拉手，一邊走一邊唱歌。|It was dark, and the little ones cried. She had them all hold hands and sing as they went.
 s|forest
@@ -350,9 +350,9 @@ a|happy|那要很寬喔。|It has to be very wide, mind.
 g|happy|等等，所以他們自己蓋了一個鎮？續集呢？我要看續集！|Hang on, they built their own town? Where's the sequel? I want the sequel!
 a|happy|續集大概就是種田。|I expect the sequel is mostly farming.
 g|happy|種田也好看啊！第一次收成，第一次下雪，第一次吵架！|Farming's good, too! First harvest, first snow, first big row!
-g|sad|第一次有小孩問，我們是從哪裡來的。|First time a child asks, where did we come from?
+g|sad|第一次有小孩問：「我們是從哪裡來的？」|First time a child asks, "Where did we come from?"
 a|idle|他們會怎麼回答？|What would they say?
-g|idle|就說，從山裡來的。聽起來很酷，說完會安靜一下。|They'd say, out of the mountain. It sounds grand. Then nobody talks for a bit.
+g|idle|就說：「從山裡來的。」聽起來很酷，說完會安靜一下。|They'd say, "Out of the mountain." It sounds grand. Then nobody talks for a bit.
 @mizan
 g|idle|中間一座山，兩邊各有一個鎮。姓氏一樣。|A mountain in the middle, a town on each side. The same names on both.
 g|happy|像把紙對摺，墨水印到了另一邊。|Like folding a page, and the ink prints on the other half.
@@ -379,7 +379,7 @@ g|happy|希望！不過先讓她放一年假，什麼都不用管。|Yes! But fi
 # end paid
 s|diwan-governors-office-dusk
 a|idle|這是比較晚才有的說法。鎮上的人在官署裡坐了一整夜。|This telling came later. The townspeople sat up all night in the town office.
-a|idle|天快亮的時候，鎮長終於說，是我們欠他的。|Near dawn, the mayor finally said it. We owe him.
+a|idle|天快亮的時候，鎮長終於說：「是我們欠他的。」|Near dawn, the mayor finally said it. "We owe him."
 a|idle|可是一千枚已經不夠了。花衣人要的，是好幾倍的金子。|But a thousand wasn't enough any more. The piper wanted many times that in gold.
 a|idle|他們挨家挨戶去湊。沒有孩子的洗衣婦，也交出了她的銀戒指。|They went from door to door to raise it. Even the washerwoman, who had no children, gave her silver ring.
 s|cave|wind
@@ -407,12 +407,12 @@ a|idle|故事沒有說他出了多少。|The story doesn't say how much he gave.
 g|idle|你寫的時候，替他寫一個數字。寫到他會捨不得。|When you write it, put a number in for him. Make it one he'd feel.
 g|happy|……草戒指。我喜歡那個。|…The grass ring. I like that.
 @vellamo
-g|idle|皆大歡喜的結局，我通常會說，太便宜他們了。|With a happy ending like this, I'd usually say they got off cheaply.
+g|idle|皆大歡喜的結局，我通常會說：「太便宜他們了。」|With a happy ending like this, I'd usually say, "They got off cheaply."
 a|idle|這次呢？|And this time?
 g|happy|這次沒有便宜啊！付了好幾倍！|Not this time! They paid several times over!
 g|nervous|而且老實說，換成我是鎮長，可能也會想殺價。|And to be honest, if I'd been the mayor, I might've wanted to haggle, too.
 a|surprised|你？|You?
-g|sad|想一下下而已！所以才要有人在旁邊說，不可以。|Only for a second! That's why you need someone beside you to say don't.
+g|sad|想一下下而已！所以才要有人在旁邊說：「不可以。」|Only for a second! That's why you need someone beside you to say, "Don't."
 a|happy|那我會在旁邊說。|Then I'll be beside you to say it.
 @mizan
 g|idle|出來的那首曲子，我想是進去那首，倒過來吹。|The tune that brought them out, I think, was the first one played backwards.

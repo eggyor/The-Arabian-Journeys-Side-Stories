@@ -20,7 +20,7 @@ a|idle|《一千零一夜》裡，有三個王子，和一顆蘋果。|It's in t
 g|surprised|只有一顆？三個人要怎麼分？|Only one? How do three people share it?
 a|happy|這就是問題了。|That's just the trouble.
 @ahd
-g|idle|三個王子。你先說，哪一個會惹事。|Three princes. Tell me first which one causes trouble.
+g|idle|三個王子。你先說哪一個會惹事。|Three princes. Tell me first which one causes trouble.
 a|happy|三個都是好人。|All three of them are decent.
 g|surprised|……那問題在哪裡？|…Then where's the trouble?
 @vellamo
@@ -42,7 +42,7 @@ g|nervous|（用兩隻手摀住嘴巴）|(Clapping both hands over her mouth)
 # recap
 a|idle|前面你聽過了。我說快一點。|You've heard the first part, so I'll be quick.
 s|palace-hall
-a|idle|三個王子都喜歡公主。國王說，誰帶回最稀奇的東西，誰就娶她。|Three princes all loved the princess. Whoever brings back the rarest thing may marry her, said the king.
+a|idle|三個王子都愛公主。國王說：「誰帶回最稀奇的東西，誰就娶她。」|Three princes all loved the princess. "Whoever brings back the rarest thing may marry her," said the king.
 a|idle|大王子買了會飛的地毯，二王子買了看得到遠方的管子。|The eldest bought a flying carpet. The second bought a tube that could see anything, however far.
 a|idle|小王子買了一顆蘋果，生病的人聞一聞就會好。|The youngest bought an apple. One sniff, and the sick got well.
 s|sky|wind
@@ -73,7 +73,7 @@ s|palace-hall
 a|idle|印度有個國王，生了三個兒子。他還有一個姪女，從小養在宮裡。|There was a king in India with three sons. His niece had grown up in the palace with them.
 a|idle|四個孩子一起長大。長大以後，三個王子都想娶她。|The four of them grew up together. And when they were grown, all three princes wanted to marry her.
 a|idle|國王誰都捨不得拒絕。他想了一個辦法，叫他們去旅行一年。|The king couldn't bear to refuse any of them. So he had an idea. He sent them travelling for a year.
-a|idle|誰帶回最稀奇的東西，公主就嫁給誰。|Whoever brought back the rarest thing in the world would marry the princess.
+a|idle|他說：「誰帶回最稀奇的東西，公主就嫁給誰。」|"Whoever brings back the rarest thing in the world," he said, "will marry the princess."
 a|idle|三兄弟約好，一年以後在一間旅店會合，再一起回家。|The brothers agreed to meet at an inn when the year was up, and go home together.
 a|idle|隔天早上，他們走到三岔路口，互相抱了一下，就分開了。|Next morning they came to a place where the road split in three. They hugged each other, and went their ways.
 a|sad|我每次說到這裡，都會停一下。沒有一個人去問過公主。|I always stop for a moment here. Nobody had asked the princess.
@@ -106,13 +106,13 @@ s|cambay-window
 a|idle|大王子往南走，走了三個月，到了一座好大的城。我把它想成坎貝。|The eldest went south for three months, and came to a great city. I picture it as Cambay.
 a|idle|市集上有人扛著一塊舊地毯叫賣，六尺見方，花色普通。|In the market a man was hawking an old carpet. It was six feet square, with nothing special about the pattern.
 a|idle|他喊的價錢是四十袋錢。|He was asking forty purses for it.
-a|idle|王子說，再好的地毯也不值這麼多。那個人笑了笑，請他坐上來。|No carpet's worth that, said the prince. The man only smiled, and asked him to sit on it.
-a|idle|他說，心裡想著你住的旅店。|Think of the inn where you're staying, he said.
+a|idle|王子說：「地毯哪裡值這麼多。」那個人笑了笑，請他坐上來。|"No carpet's worth that," said the prince. The man only smiled, and asked him to sit on it.
+a|idle|他說：「心裡想著你住的旅店。」|"Think of the inn where you're staying," he said.
 a|idle|王子才想完，兩個人連地毯，已經在旅店的房間裡了。|The prince had barely thought of it, and there they both were, carpet and all, in his room at the inn.
 a|idle|他馬上付了四十袋錢，又多給了二十枚金幣。|He paid the forty purses on the spot, and twenty gold pieces on top.
 @nadir
 g|happy|所以是用想的！不是用飛的！那風阻怎麼算？|So it goes by thinking! Not by flying! Then what about the wind?
-a|idle|書上說，一下子就到了。|The book says they were there all at once.
+a|idle|書上說一下子就到了。|The book says they were there all at once.
 g|surprised|那更厲害！中間的路不見了耶！它去哪裡了？|That's even better! The road in between disappeared! Where did it go?
 @ahd
 g|nervous|……坐上去，就離開地面了？|…You sit down, and you leave the ground?
@@ -177,13 +177,13 @@ g|sad|她要是來我的櫃檯，我會叫她坐下，喝杯茶，不要急著�
 # 4
 s|inn-dining-hall
 a|idle|一年到了，三兄弟在旅店會合，把寶物擺在桌上，互相炫耀。|The year was up. The brothers met at the inn, set out their treasures, and showed off to one another.
-a|idle|二王子把管子遞過去說，來，看一眼你最想看的人。|The second prince passed the tube round. Here, he said. Look at whoever you most want to see.
+a|idle|二王子把管子遞過去說：「來，看一眼你最想看的人。」|The second prince passed the tube round. "Here," he said. "Look at whoever you most want to see."
 a|idle|大王子看了，笑容忽然不見了。公主躺在床上，旁邊的人都在哭。|The eldest looked, and his smile was gone. The princess lay in bed, and everyone round her was weeping.
-a|idle|小王子說，只要趕得上，我的蘋果可以救她。|If we can only get there in time, said the youngest, my apple can save her.
-a|idle|大王子把地毯鋪開說，都坐上來。|The eldest spread out the carpet. Get on, he said. All of you.
+a|idle|小王子說：「只要趕得上，我的蘋果可以救她。」|"If we can only get there in time," said the youngest, "my apple can save her."
+a|idle|大王子把地毯鋪開說：「都坐上來。」|The eldest spread out the carpet. "Get on," he said. "All of you."
 s|sky-dusk|wind
 a|idle|三個人才坐好，就到了公主的房間。|They'd hardly sat down before they were in the princess's room.
-a|idle|小王子把蘋果放到她鼻子前面。她睜開眼睛說，我睡了好久喔。|The youngest held the apple under her nose. She opened her eyes and said, what a long sleep I've had.
+a|idle|小王子把蘋果放到她鼻子前。她睜開眼說：「我睡了好久喔。」|The youngest held the apple under her nose. She opened her eyes and said, "What a long sleep I've had."
 @nadir
 g|sad|如果我有那根管子……|If I had that tube…
 a|idle|你說要先看土星。|You said Saturn first.
@@ -214,9 +214,9 @@ g|nervous|看過啊！可是每次到這裡，我還是怕地毯遲到！|I have
 # 5
 s|palace-court-dusk
 a|idle|公主好了。國王高興了一會兒，才想起還有一件事沒有決定。|The princess was well, and the king was happy. Then he remembered there was still something to settle.
-a|idle|大王子說，沒有我的地毯，我們趕不回來。|Without my carpet, said the eldest, we'd never have got here in time.
-a|idle|二王子說，沒有我的管子，我們根本不知道她病了。|Without my tube, said the second, we'd never have known she was ill.
-a|idle|小王子說，沒有我的蘋果，看到了、趕到了，也救不了她。|Without my apple, said the youngest, seeing her and reaching her would have been no use.
+a|idle|大王子說：「沒有我的地毯，我們趕不回來。」|"Without my carpet," said the eldest, "we'd never have got here in time."
+a|idle|二王子說：「沒有我的管子，我們根本不知道她病了。」|"Without my tube," said the second, "we'd never have known she was ill."
+a|idle|小王子說：「沒有我的蘋果，看到了、趕到了，也救不了她。」|"Without my apple," said the youngest, "seeing her and reaching her would have been no use."
 a|idle|國王聽完，覺得每一個都對。|The king listened, and every one of them seemed right to him.
 a|idle|他來回走了一整個下午，把院子的石板都走熱了。|He paced up and down all afternoon, until the paving stones were warm.
 a|sad|公主在窗邊，聽得見他們說話。如果是我寫，會有人抬頭看她。|The princess sat at the window, listening to them. If I were writing it, someone would look up.
@@ -252,14 +252,14 @@ a|idle|我聽過三種。今天說哪一種呢？|I've heard three. Which shall 
 
 # end arrow
 s|caravan-road
-a|idle|這是書上的說法。國王說，射箭吧。誰射得最遠，公主就嫁給誰。|This is how the book goes. We'll settle it with arrows, said the king. Whoever shoots farthest marries her.
+a|idle|這是書上的說法。國王說：「射箭吧。誰射得最遠，誰娶公主。」|This is how the book goes. "We'll settle it by archery," said the king. "Whoever shoots farthest marries her."
 a|idle|大王子射得遠，二王子射得更遠。小王子的箭，沒有人找得到。|The eldest shot far. The second shot farther. The youngest's arrow flew off, and no one could find it.
 a|idle|找不到就不能算。所以，二王子贏了。|If it can't be found, it can't be counted. So the second prince won.
 a|idle|大王子沒有去喝喜酒。他離開王宮，一個人到山裡修行。|The eldest didn't go to the wedding. He left the palace, and went to live alone in the hills as a holy man.
 s|cave
 a|idle|小王子一直走，想找他的箭。最後在好幾里外的岩壁下找到了。|The youngest walked and walked, looking for his arrow. He found it miles away, at the foot of a cliff.
 a|idle|岩壁上有一扇門，門裡住著一位仙女。|There was a door in the cliff, and a fairy lived behind it.
-a|idle|她說，箭是我在半空中接住，再送過來的。這樣你才會來。|I caught your arrow in the air, she said, and sent it here. So that you'd come.
+a|idle|她說：「箭是我在半空中接住，再送過來的。這樣你才會來。」|"I caught your arrow in the air," she said, "and sent it here. So that you'd come."
 a|idle|他們就在那裡辦了婚禮。|And they held their wedding there.
 @after
 a|sad|二王子有公主，小王子有仙女。大家說到這裡就散場了。|The second prince has the princess, and the youngest has the fairy. That's when people get up and go home.
@@ -311,13 +311,13 @@ g|sad|因為我現在知道了，不去喝喜酒的那個人，也有好好送�
 # end core
 s|palace-court-dusk
 a|idle|有些地方的人這樣說。那裡的蘋果，要吃下去才有用。|Some places tell it like this. There, the apple only works if you eat it.
-a|idle|國王走累了。窗戶忽然開了，公主說，我可以問一個問題嗎？|The king was tired of pacing, and sat down. Then the window opened. May I ask a question? said the princess.
+a|idle|國王走累了。窗戶忽然開了，公主說：「我可以問個問題嗎？」|The king was tired of pacing. Then the window opened. "May I ask a question?" said the princess.
 s|palace-court
-a|idle|她問大王子，你的地毯還在嗎？他說，還在，還能飛。|She asked the eldest, do you still have your carpet? I do, he said, and it still flies.
-a|idle|她問二王子，你的管子還在嗎？他說，還在，還看得到。|She asked the second, do you still have your tube? I do, he said, and I can still see with it.
-a|idle|她問小王子，你的蘋果呢？他說，你吃完了，只剩果核。|She asked the youngest, and your apple? You ate it all, he said. There's only the core.
-a|idle|她說，你們都救了我，我會謝你們一輩子。|You all saved me, she said, and I'll be grateful as long as I live.
-a|idle|可是只有他，為了我把自己的東西用完了。我選他。|But he's the only one who used up what he had for me. I choose him.
+a|idle|她問大王子：「你的地毯還在嗎？」他說：「還在，還能飛。」|"Do you still have your carpet?" she asked the eldest. "I do," he said, "and it still flies."
+a|idle|她問二王子：「你的管子還在嗎？」他說：「還在，還看得到。」|"Do you still have your tube?" she asked the second. "I do," he said, "and I can still see with it."
+a|idle|她問小王子：「你的蘋果呢？」他說：「你吃完了，只剩果核。」|"And your apple?" she asked the youngest. "You ate it all," he said. "There's only the core."
+a|idle|她說：「你們都救了我，我會謝你們一輩子。」|"You all saved me," she said, "and I'll be grateful as long as I live."
+a|idle|她又說：「可是只有他，為了我把自己的東西用完了。我選他。」|"But he's the only one who used up what he had for me," she said. "I choose him."
 @after
 a|sad|我會想到撒馬爾罕那位太太。她先生的蘋果只有一顆，現在沒有了。|I think of the wife in Samarkand. There was only one of her husband's apples in the world. And now it's gone.
 a|idle|如果是我寫，公主會把果核種在院子裡。隔年春天，寄一枝花給她。|If it were mine, the princess would plant the pips. And next spring, she'd send her a branch in flower.
@@ -342,7 +342,7 @@ g|happy|滿分！商會談判就該請她來！|Full marks! The guild should hav
 a|happy|一分都不扣？|Not one point off?
 g|idle|硬要說的話，地毯那個有點冤。他也有出力，只是東西比較耐用。|If I had to pick at something, I'm sorry for the carpet one. He helped as much. His thing was only sturdier.
 g|nervous|買到耐用的，居然輸了……這要我怎麼跟客人說。|He bought the one that lasts, and he lost… How am I supposed to explain that to customers?
-a|idle|就說，有時候用完的比較貴重。|Tell them that sometimes the thing that's used up is worth more.
+a|idle|就說：「有時候用完的比較貴重。」|Tell them, "Sometimes the thing that's used up is worth more."
 @mizan
 g|idle|地毯還是方的。管子還是長的。蘋果不圓了。|The carpet's still square. The tube's still long. The apple isn't round any more.
 g|happy|她是看形狀有沒有變。|She looked to see whose shape had changed.
@@ -372,13 +372,13 @@ s|caravan-road-dusk
 a|idle|沙漠再往南，有些地方的人圍著火說這個故事。|South of the desert there are places where people tell this story round a fire.
 a|idle|那裡是三個村裡的年輕人。蘋果換成牛尾巴，揮一揮，人就醒了。|There, it's three young men from a village. And the apple's a cow's tail. One wave of it, and she wakes.
 a|idle|女孩醒了，三個人也吵起來了。到這裡，都跟我們說的一樣。|The girl wakes, and the three of them start to argue. So far it's the same as ours.
-a|idle|然後，說故事的人就不說了。他撥一撥柴火，問大家，你們說呢？|And then the storyteller stops. He gives the fire a poke, and asks, well, what do you say?
+a|idle|然後，說故事的人不說了。他撥一撥柴火，問：「你們說呢？」|And then the storyteller stops. He gives the fire a poke, and asks, "Well, what do you say?"
 a|idle|老人站地毯，小孩站管子，有人為了牛尾巴站起來。|The old people are for the carpet, the children for the tube, and somebody stands up for the cow's tail.
 a|idle|他們會吵一整個晚上，吵到火都滅了。隔天，還要再說一次。|They'll argue all night, until the fire's out. And next evening they'll want to hear it again.
 a|happy|所以，這一種沒有結尾。輪到你說了。|So this one has no ending. It's your turn to say.
 @after
 a|sad|不過大家吵得好熱鬧的時候，我會想到剛醒來的那個女孩。|But while they're all having such a lovely argument, I think of the girl who's just woken up.
-a|idle|如果是我寫，天快亮時會有人忽然說，咦，是不是該問問她？|If it were mine, just before dawn somebody would say, hang on. Shouldn't we ask her?
+a|idle|如果是我寫，天快亮時會有人忽然說：「咦，是不是該問她？」|If it were mine, just before dawn somebody would say, "Hang on. Shouldn't we ask her?"
 @nadir
 g|happy|管子！當然是管子！|The tube! Of course it's the tube!
 g|idle|沒有看見，後面就不會開始。所有事情，都是從有人抬頭看開始的。|If no one had seen, the other two would never have begun. Everything starts with somebody looking up.
@@ -390,7 +390,7 @@ a|happy|好。我把你算在管子那邊。|All right. I'll put you down for th
 g|idle|問她。|Ask her.
 a|happy|這麼快？|That quickly?
 g|idle|三個人救她，都是應該的。救了人，不代表可以要那個人。|They were right to save her, all three. Saving someone doesn't mean you get to have her.
-g|idle|她想嫁就嫁。不想，就說謝謝，請他們吃一頓飯。|If she wants to marry, she will. If she doesn't, she says thank you, and gives them a good dinner.
+g|idle|她想嫁就嫁。不想的話，說聲謝謝，請他們吃一頓飯。|If she wants to marry, she will. If she doesn't, she says thank you, and gives them a good dinner.
 a|sad|……要是那天晚上你在火堆旁邊，大概一下子就吵完了。|…If you'd been at that fire, I think they'd have been done arguing in no time.
 g|surprised|會讓大家掃興嗎？|Would I have spoiled their evening?
 a|happy|不會。他們會隔天再來找你吵。|No. They'd be back next day to argue with you.
