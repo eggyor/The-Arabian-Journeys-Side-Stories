@@ -237,11 +237,12 @@
   function paintPick(focus) {
     /* 分三組:沒聽過、還有結尾、都聽過。同一組照地區排。 */
     const order = Object.keys(TEA.regions), used = order.filter(function (r) { return TEA.stories.some(function (st) { return regionOf(st) === r; }); });
-    const chips = $('#pick .chips'); chips.innerHTML = '';
+    const chips = $('#pick .chips'), left = chips.scrollLeft; chips.innerHTML = '';
     if (used.length > 1) [''].concat(used).forEach(function (r) {
       const b = el('button', '', r ? L(TEA.regions[r]) : T('all')); b.setAttribute('aria-pressed', S.region === r);
       b.onclick = function () { S.region = r; S.sel = null; paintPick(); }; chips.append(b);
     });
+    chips.scrollLeft = left;
     const show = TEA.stories.filter(function (st) { return !S.region || regionOf(st) === S.region; }).sort(function (a, b) { return order.indexOf(regionOf(a)) - order.indexOf(regionOf(b)); });
     const G = [[], [], [], []]; show.forEach(function (st) { G[group(st)].push(st); });
     G[0].sort(function (a, b) { return !!b.relay - !!a.relay; }); // 輪到這位客人的接力故事放最上面

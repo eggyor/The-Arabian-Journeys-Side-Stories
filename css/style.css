@@ -41,7 +41,6 @@ h1{font:700 32px/1.3 var(--title)}h2{font:700 21px/1.5 var(--title)}
 .quiet{color:var(--faded);text-decoration:underline;text-underline-offset:5px;padding:4px}.quiet:hover{color:var(--ink)}
 .foot{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 20px;margin-top:12px}
 #murmur{position:absolute;left:28%;bottom:34px;transform:translateX(-50%);width:min(470px,46vw);padding:18px 34px;text-align:center;text-wrap:balance;background:url(../assets/ui/slip.webp) center/100% 100%;transition:opacity .5s;filter:drop-shadow(0 4px 10px #20100566)}
-@media(min-width:761px){.row .place{white-space:nowrap}}
 /* 放不下時,js 會把 --z 調小 */
 #wait,#pick,#after,.g-mood,#book .index,#book article{zoom:var(--z,1)}
 /* 滾動條:平常看不見,滑鼠移進那一區才浮現。沒有箭頭。 */
@@ -61,9 +60,10 @@ h1{font:700 32px/1.3 var(--title)}h2{font:700 21px/1.5 var(--title)}
 #pick .list{flex:1 1 auto;padding-right:6px}
 #pick h3,#book h3{font:700 16px/1.6 var(--title);color:var(--faded)}:lang(en) #pick h3,:lang(en) #book h3{font-weight:400;font-size:18px}
 #pick h3{margin:6px 0 0}#pick h3:first-child{margin-top:0}
-.row{display:flex;width:100%;align-items:center;gap:10px;padding:4px 8px;text-align:left}
+/* 第一行標題,第二行出處和紅線 */
+.row{display:flex;flex-wrap:wrap;width:100%;align-items:center;gap:0 10px;padding:4px 8px;text-align:left}.row b{flex:0 0 100%}
 .row b{font:700 21px/1.4 var(--title)}:lang(en) .row b{font-weight:400;font-size:22px}
-.row .place{color:var(--faded);font-size:16px;flex:1}.row:hover{background:#a8782726}
+.row .place{color:var(--faded);font-size:16px;line-height:1.4;flex:1}.row:hover{background:#a8782726}
 .item.on{background:#a8782722;border-left:4px solid var(--sash)}
 .more{padding:0 14px 12px 8px}.more p{line-height:1.6}.more .tip{color:var(--faded);font-size:16px}.more .go{padding:7px 22px;margin:8px 16px 0 0}
 .knots{flex:none;line-height:0}.knots path{stroke:var(--sash);stroke-width:1.5;opacity:.55}.knots circle{fill:var(--skin);stroke:#a02d2b99;stroke-width:1.5}.knots .on{fill:var(--sash);stroke:var(--sash)}
@@ -149,10 +149,10 @@ dialog p{padding:4px 0}dialog p b{font:400 19px var(--title);color:var(--c);disp
   #random{padding:6px 18px;margin-bottom:2px}#status{min-height:24px}.foot{gap:0 10px;margin-top:2px;font-size:14.5px}.foot .quiet{padding:8px 3px}
   #murmur{left:auto;right:8px;top:9%;bottom:auto;transform:none;width:44%;padding:14px 16px;font-size:14px;line-height:1.45}
   #after{top:auto;bottom:8px;transform:translateX(-50%);width:calc(100% - 16px);max-height:96%;padding:24px 28px 18px}.src{margin:2px 0 4px}.acts .go{margin:6px 0}
-  #pick{top:auto;bottom:4px;transform:translateX(-50%);max-height:68%;padding:20px 20px 10px;width:calc(100% - 8px)}#any{margin-top:2px}
-  .chips{gap:0 12px;margin:0 0 2px}.chips button{font-size:14px;padding:7px 3px}
+  #pick{top:auto;bottom:4px;transform:translateX(-50%);max-height:56%;padding:18px 20px 8px;width:calc(100% - 8px)}#any{margin-top:2px}
+  .chips{gap:0 14px;margin:0 0 2px;flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;padding-right:30px;-webkit-mask:linear-gradient(90deg,#000 calc(100% - 36px),#0000);mask:linear-gradient(90deg,#000 calc(100% - 36px),#0000)}.chips::-webkit-scrollbar{display:none}.chips button{font-size:14px;padding:7px 3px;flex:none}
   #pick h3,#book h3,:lang(en) #pick h3,:lang(en) #book h3{font-size:14px}#pick h3{margin:4px 0 0}
-  .row{padding:7px 6px}.row b,:lang(en) .row b{font-size:18px}.row .place{font-size:14px}
+  .row{padding:6px}.row b,:lang(en) .row b{font-size:18px}.row .place{font-size:14px}
   .more{padding:0 10px 8px 6px}.more p{line-height:1.45}.more .tip{font-size:14px}.more .go{padding:7px 20px;margin:6px 12px 0 0}
   [data-mode=book] #book{display:flex}
   #book{flex-direction:column;right:4px;width:calc(100% - 8px);height:calc(100% - 12px);padding:26px 24px 14px}
