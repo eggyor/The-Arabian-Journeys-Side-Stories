@@ -10,7 +10,7 @@
       const im = new Image();
       im.onload = function () { ok(im); };
       im.onerror = function () { console.warn('找不到場景:', id); ok(null); };
-      im.src = 'assets/scenes/' + id + '.webp';
+      im.src = 'assets/scenes/' + id + '.webp?v=' + TEA_V.scenes;
     }));
   }
   function put(im, s, cx, cy) {

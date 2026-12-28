@@ -31,7 +31,7 @@
       const c = new Live25D(m, base), jobs = [];
       m.layers.forEach(function (l) {
         (l.face ? Object.values(l.face) : [l]).forEach(function (e) {
-          jobs.push(loadImg(base + e.src).then(function (im) { e.im = im; }));
+          jobs.push(loadImg(base + e.src + '?v=' + TEA_V[id]).then(function (im) { e.im = im; }));
         });
       });
       return Promise.all(jobs).then(function () { return c; });

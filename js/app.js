@@ -160,7 +160,7 @@
   /* ---------- 等客人 ---------- */
   function press(box, btn) { box.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b === btn); }); }
   function faceBtn(id) {
-    const b = el('button', 'face'), im = el('img'); im.alt = ''; im.src = 'assets/cast/' + id + '/icon.webp';
+    const b = el('button', 'face'), im = el('img'); im.alt = ''; im.src = 'assets/cast/' + id + '/icon.webp?v=' + TEA_V[id];
     b.append(im, nameOf(id)); b.style.setProperty('--c', TEA.cast[id].color); b.dataset.id = id; return b;
   }
   function invite(id) {
@@ -283,7 +283,7 @@
     st.endings.forEach(function (e) {
       const li = el('li'), who = TEA.guests.filter(function (g) { return H[st.id + '/' + e.id + '/' + g]; }), w = el('span', 'who');
       li.append(el('b', '', L(e.title)), el('span', 'src', T('from', { s: L(e.source) })));
-      who.forEach(function (g) { const im = el('img'); im.src = 'assets/cast/' + g + '/icon.webp'; im.alt = im.title = nameOf(g); w.append(im); });
+      who.forEach(function (g) { const im = el('img'); im.src = 'assets/cast/' + g + '/icon.webp?v=' + TEA_V[g]; im.alt = im.title = nameOf(g); w.append(im); });
       if (!who.length) { w.textContent = T('noone'); w.classList.add('none'); } li.append(w); ul.append(li);
     });
     const up = el('button', 'quiet up', T('index')); up.onclick = function () { $('#book').classList.remove('reading'); };
