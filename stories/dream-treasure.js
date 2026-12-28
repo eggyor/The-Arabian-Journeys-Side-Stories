@@ -82,7 +82,8 @@ a|idle|第二天早上，他鎖上門，真的走了。|The next morning he lock
 @nadir
 g|idle|他去過開羅嗎？|Had he ever been to Cairo?
 a|idle|沒有。|No.
-g|surprised|那他怎麼夢得到？夢裡的東西，都是自己看過的啊！|Then how could he dream about it? Dreams are made of things you've seen!
+g|surprised|那他怎麼夢得到？我夢裡的東西，都是看過的拼起來的！|Then how could he dream about it? Mine are all bits of things I've seen, put together!
+a|idle|不一定。我夢過一種顏色，醒來以後怎麼都找不到。|Not always. I once dreamt of a colour, and I've never been able to find it since.
 @ahd
 g|idle|他把門鎖上了。|He locked the door.
 a|idle|嗯。裡面已經沒有值錢的東西。|Mm. There was nothing worth stealing.
@@ -139,13 +140,14 @@ g|idle|出門要帶一張蓋過章的紙，寫著你是誰。|You should always 
 g|happy|我們錢莊就有！一張兩枚銅錢！|We do them at the bank! Two coppers each!
 
 # 3
-s|cave
-a|idle|牢房我沒有看過。先借一個山洞。|I've never seen a prison cell. I'll borrow a cave.
+s|prison-dusk
 a|idle|官兵問都沒有問，就用棍子打他，打到他站不起來。|The guards didn't ask him anything. They beat him with sticks until he couldn't stand.
 a|idle|然後把他關進牢裡，一關就是三天。|Then they locked him up, and left him there for three days.
+a|sad|窗戶好高，看得到外面的圓頂。開羅長什麼樣子，他都還沒看清楚。|The window was very high, with a dome outside it. He hadn't even had a proper look at Cairo yet.
 a|sad|隔壁牢房的人，從縫裡分給他半塊餅。那半塊餅是我自己加的。|The man in the next cell passed him half a flatbread through a crack. I added the flatbread myself.
 a|idle|他躺在地上想：「夢說財寶在開羅。原來就是這個。」|"The dream said my fortune was in Cairo," he thought, lying on the floor. "So this is it."
 a|idle|真正的小偷有沒有抓到，書上沒有再提。|Whether they ever caught the real thieves, the book doesn't say.
+s|prison
 a|idle|第四天，門開了。有人說：「長官要親自問你。」|On the fourth day the door opened. "The governor wants to question you himself," someone said.
 @nadir
 g|sad|他會不會開始覺得，夢是騙他的？|Do you think he's started to believe the dream lied to him?
