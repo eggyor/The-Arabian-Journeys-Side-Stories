@@ -16,7 +16,7 @@ const E = (f, l, m) => { err++; console.log(`✗ ${f}${l ? ':' + l : ''}  ${m}`)
 const isSound = k => k !== 'bgm' && !!TEA.sounds[k] && fs.existsSync(R + 'assets/sounds/' + k + '.mp3');
 const faces = id => TEA_MODELS[id].layers.find(l => l.face).face;
 
-function read(f, src, base) {
+function read(f, src, base, chapters) {
   const sec = {}; let cur, who, ask = null; // ask = 正在讀的那一題
   const done = n => { if (ask && (ask.opts.length < 2 || ask.opts.length > 4)) E(f, n, `一題要有 2～4 個選項,這題有 ${ask.opts.length} 個`); if (ask) ask.opts.forEach(o => { if (!o) E(f, n, '每個選項底下至少要有一句反應'); }); ask = null; };
   src.split('\n').forEach((raw, i) => {
@@ -38,7 +38,8 @@ function read(f, src, base) {
     const t = c[0] === 'n' ? [c[1], c[2]] : [c[2], c[3]];
     if (c.length !== (c[0] === 'n' ? 3 : 4)) return E(f, n, '欄位數不對(要有中文和英文): ' + s);
     if (c[0] !== 'n') {
-      const m = c[1], ids = c[0] === 'a' ? ['ariadne'] : TEA.guests.includes(who) ? [who] : [];
+      const m = c[1], ch = chapters && (/^\d+$/.test(cur) ? [chapters[cur - 1].guest] : who === 'tale' ? TEA.guests : null); // 接力故事:每段固定一位客人,結局誰都可能在場
+      const ids = c[0] === 'a' ? ['ariadne'] : ch || (TEA.guests.includes(who) ? [who] : []);
       if (c[0] === 'g' && !ids.length) E(f, n, 'g 只能寫在 @客人 底下');
       ids.forEach(id => { if (!faces(id)[m]) E(f, n, `${id} 沒有表情 ${m}`); });
     }
@@ -69,13 +70,20 @@ for (const f of files) {
     for (const k in V) for (const g of TEA.guests) if (/^(hello|bye)/.test(k)) cnt(f, `${k} @${g}`, V[k][g], N[k.split(' ')[0]]);
     continue;
   }
-  const st = TEA.stories[before], S = read(f, st.script, at);
-  if (st.parts.length !== 5) W(f, 0, `parts 有 ${st.parts.length} 段,規範是 5 段`);
-  if (st.endings.length !== 3) W(f, 0, `endings 有 ${st.endings.length} 個,規範是 3 個`);
+  const st = TEA.stories[before], S = read(f, st.script, at, st.chapters);
+  if (!st.relay && st.parts.length !== 5) W(f, 0, `parts 有 ${st.parts.length} 段,規範是 5 段`);
+  if (!st.relay && st.endings.length !== 3) W(f, 0, `endings 有 ${st.endings.length} 個,規範是 3 個`);
   [st.title, st.blurb].concat(...st.endings.map(e => [e.title, e.hint, e.source])).forEach(x => { if (!/^[^|]+\|[^|]+$/.test(x || '')) E(f, 0, '缺中文或英文: ' + x); });
   if (!TEA.regions[st.region]) E(f, 0, 'region 要是其中一個: ' + Object.keys(TEA.regions).join('、'));
   for (const [k, a, b] of [['place', 1, 12], ['origin', 50, 130], ['history', 60, 160]]) {
     const t = (st[k] || '').split('|'); if (t.length !== 2 || !t[0] || !t[1]) E(f, 0, k + ' 缺中文或英文'); else if (t[0].length < a || t[0].length > b) W(f, 0, `${k} 中文 ${t[0].length} 字,建議 ${a}～${b}`);
+  }
+  if (st.relay) { // 接力故事
+    if (st.chapters.length !== TEA.guests.length || new Set(st.chapters.map(c => c.guest)).size !== TEA.guests.length) E(f, 0, '六位客人要剛好各有一段');
+    st.chapters.forEach((c, i) => { cnt(f, `# ${i + 1} ${c.guest}`, S[i + 1] && S[i + 1].tale, [24, 40]); if (!(S[i + 1] || {}).asked) W(f, 0, `# ${i + 1} 沒有題目`); [c.title, c.clue].forEach(x => { if (!/^[^|]+\|[^|]+$/.test(x || '')) E(f, 0, '缺中文或英文: ' + x); }); });
+    cnt(f, '# final', S.final && S.final.tale, [2, 5]); const e = S['end ' + st.endings[0].id] || {}; cnt(f, '# end 故事', e.tale, [6, 14]); cnt(f, '@after', e.after, N.after);
+    TEA.guests.forEach(g => { cnt(f, '# notes @' + g, S.notes && S.notes[g], [1, 2]); cnt(f, '# yours @' + g, S.yours && S.yours[g], [1, 2]); cnt(f, '# end @' + g, e[g], N.talk); });
+    continue;
   }
   cnt(f, '# open', S.open && S.open.tale, N.open); cnt(f, '# fork', S.fork && S.fork.tale, N.fork);
   cnt(f, '# recap', S.recap && S.recap.tale, N.recap);

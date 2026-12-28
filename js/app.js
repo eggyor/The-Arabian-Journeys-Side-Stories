@@ -91,9 +91,9 @@
   function fit() {
     if (fitBusy || !['wait', 'pick', 'book', 'gallery', 'after'].includes(S.mode)) return; fitBusy = true;
     if (vw <= 760) $$('#wait,#pick,#after,.g-mood,#book .index,#book article').forEach(function (e) { e.style.removeProperty('--z'); });
-    else if (S.mode === 'book') { // 每個故事用一樣大的字,照最長的那個算
+    else if (S.mode === 'book') { S.bookZ = 0; // 每個故事用一樣大的字,照最長的那個算
       shrink($('#book .index'), $('#book .list'), 1); let z = 1;
-      TEA.stories.forEach(function (st) { fillPage(st); z = shrink($('#book article'), null, z); }); if (S.page) fillPage(S.page);
+      TEA.stories.forEach(function (st) { if (st.relay) return; fillPage(st); z = shrink($('#book article'), null, z); }); S.bookZ = z; if (S.page) fillPage(S.page);
     } else if (S.mode === 'pick') shrink($('#pick'), $('#pick .list'), 1);
     else shrink($(S.mode === 'gallery' ? '.g-mood' : '#' + S.mode), null, 1);
     fitBusy = false;
@@ -212,11 +212,24 @@
   const count = function (st) { const H = heard(); return st.endings.filter(function (e) { return H[key(st, e)]; }).length; };
   const hasRecap = function (st) { return count(st) > 0 && /^\s*#\s*recap\s*$/m.test(st.script); };
   const regionOf = function (st) { return TEA.regions[st.region] ? st.region : 'other'; };
-  /* 紅線上打了幾個結 = 聽過幾種結尾 */
+  /* 接力故事(relay):每一段固定說給一位朋友,照順序收集,集滿了才有結局。
+     tea.relay = { 故事: { n: 收集到第幾段, picks: { 段: 懷疑的選項 } } } */
+  const relay = function (st) { return (store.get('relay') || {})[st.id] || { n: 0, picks: {} }; };
+  function keep(st, f) { const A = store.get('relay') || {}; A[st.id] = f(relay(st)); store.set('relay', A); }
+  const mine = function (st) { return st.chapters.findIndex(function (c) { return c.guest === S.guest; }); };
+  const full = function (st) { return relay(st).n >= st.chapters.length; };
+  /* 選故事的分組:0 沒聽過、1 還有、2 都聽過、3 接力故事還沒輪到這位客人 */
+  function group(st) {
+    if (!st.relay) { const n = count(st); return !n ? 0 : n < st.endings.length ? 1 : 2; }
+    if (full(st)) return count(st) ? 2 : 1;
+    return mine(st) === relay(st).n ? 0 : 3;
+  }
+  const nextUp = function (st) { return T('relayNext', { n: nameOf(st.chapters[relay(st).n].guest) }); };
+  /* 紅線上打了幾個結 = 聽過幾種結尾(接力故事是收集到幾段) */
   function knots(st) {
-    const n = count(st), m = st.endings.length, e = el('span', 'knots'); let h = '<svg viewBox="0 0 ' + (m * 18) + ' 16" width="' + m * 18 + '" height="16" aria-hidden="true"><path d="M0 8H' + m * 18 + '"/>';
+    const n = st.relay ? relay(st).n : count(st), m = st.relay ? st.chapters.length : st.endings.length, e = el('span', 'knots'); let h = '<svg viewBox="0 0 ' + (m * 18) + ' 16" width="' + m * 18 + '" height="16" aria-hidden="true"><path d="M0 8H' + m * 18 + '"/>';
     for (let i = 0; i < m; i++) h += '<circle cx="' + (i * 18 + 9) + '" cy="8" r="' + (i < n ? 5.5 : 4) + '" class="' + (i < n ? 'on' : '') + '"/>';
-    e.innerHTML = h + '</svg>'; e.title = T('heard', { n: nameOf(S.guest), a: n, b: m }); e.setAttribute('role', 'img'); e.setAttribute('aria-label', e.title); return e;
+    e.innerHTML = h + '</svg>'; e.title = st.relay ? T('relayCount', { a: n, b: m }) : T('heard', { n: nameOf(S.guest), a: n, b: m }); e.setAttribute('role', 'img'); e.setAttribute('aria-label', e.title); return e;
   }
   function openPick() {
     S.step = null; hush(); light(null); mode('pick'); pose('host', 'happy'); S.region = ''; S.sel = null; paintPick();
@@ -230,8 +243,9 @@
       b.onclick = function () { S.region = r; S.sel = null; paintPick(); }; chips.append(b);
     });
     const show = TEA.stories.filter(function (st) { return !S.region || regionOf(st) === S.region; }).sort(function (a, b) { return order.indexOf(regionOf(a)) - order.indexOf(regionOf(b)); });
-    const G = [[], [], []]; show.forEach(function (st) { const n = count(st); G[!n ? 0 : n < st.endings.length ? 1 : 2].push(st); });
-    if (!S.sel) S.sel = G[0].concat(G[1], G[2])[0];
+    const G = [[], [], [], []]; show.forEach(function (st) { G[group(st)].push(st); });
+    G[0].sort(function (a, b) { return !!b.relay - !!a.relay; }); // 輪到這位客人的接力故事放最上面
+    if (!S.sel) S.sel = G[0].concat(G[1], G[2], G[3])[0];
     const box = $('#pick .list'), top = box.scrollTop; box.innerHTML = '';
     G.forEach(function (list, g) {
       if (!list.length) return;
@@ -240,7 +254,8 @@
         const on = S.sel === st, it = el('div', 'item' + (on ? ' on' : '')), b = el('button', 'row'); b.setAttribute('aria-expanded', on);
         b.append(el('b', '', L(st.title)), el('span', 'place', L(st.place)), knots(st));
         b.onclick = function () { if (S.sel !== st) { S.sel = st; paintPick(true); } }; it.append(b);
-        if (on) {
+        if (on && st.relay) it.append(relayMore(st));
+        else if (on) {
           const short = hasRecap(st), go = el('button', 'go', T('tell')), m = el('div', 'more');
           m.append(el('p', '', L(st.blurb))); if (short) m.append(el('p', 'tip', T('short')));
           go.onclick = function () { start(st, short); }; m.append(go);
@@ -254,10 +269,29 @@
     if (focus === true) { const it = $('#pick .item.on'); it.querySelector('.row').focus({ preventScroll: true }); it.scrollIntoView({ block: 'nearest' }); }
     $('#any').hidden = TEA.stories.length < 2;
   }
+  function relayMore(st) {
+    const m = el('div', 'more'), k = mine(st), n = relay(st).n, done = full(st);
+    const btn = function (cls, text, i) { const b = el('button', cls, text); b.onclick = function () { startRelay(st, i); }; m.append(b); };
+    m.append(el('p', '', L(st.blurb)), el('p', 'tip', done ? T('relayReady') : k === n ? T('relayCount', { a: n, b: st.chapters.length }) : nextUp(st)));
+    if (done) btn('go', T('relayFinal'), -1); else if (k === n) btn('go', T('relayTell', { a: k + 1, x: L(st.chapters[k].title) }), k);
+    if (k < n) btn('quiet', T('relayAgain', { x: L(st.chapters[k].title) }), k);
+    return m;
+  }
+  /* i = 第幾段(從 0 開始),-1 = 結局 */
+  function startRelay(st, i) {
+    const R = begin(st), g = S.guest; S.chapter = i;
+    if (i >= 0) { S.done = i; S.queue = part(R[i + 1], 'tale').concat({ knot: i + 1 }, { go: openAfter }); }
+    else {
+      const e = S.R['end ' + st.endings[0].id]; S.done = st.chapters.length; S.ending = st.endings[0]; S.queue = part(R.final, 'tale');
+      st.chapters.forEach(function (c) { S.queue = S.queue.concat(part(c.guest === g ? R.yours : R.notes, c.guest)); }); // 在場的這位自己說,其他人的由 Ariadne 轉述
+      S.queue = S.queue.concat(part(e, 'tale'), part(e, 'after'), part(e, g), { go: openAfter });
+    }
+    mode('talk'); next();
+  }
   /* Ariadne 會先挑這位客人沒聽過的,再來是還有結尾沒聽的 */
   $('#any').onclick = function () {
-    const p = [0, 1, 2].map(function (g) { return TEA.stories.filter(function (st) { const n = count(st); return g === (!n ? 0 : n < st.endings.length ? 1 : 2); }); }).find(function (x) { return x.length; });
-    const st = any(p); start(st, hasRecap(st));
+    const p = [0, 1, 2].map(function (g) { return TEA.stories.filter(function (st) { return group(st) === g; }); }).find(function (x) { return x.length; });
+    const st = any(p); if (st.relay) startRelay(st, full(st) ? -1 : mine(st)); else start(st, hasRecap(st));
   };
 
   /* ---------- 故事集 ---------- */
@@ -286,12 +320,24 @@
       who.forEach(function (g) { const im = el('img'); im.src = 'assets/cast/' + g + '/icon.webp?v=' + TEA_V[g]; im.alt = im.title = nameOf(g); w.append(im); });
       if (!who.length) { w.textContent = T('noone'); w.classList.add('none'); } li.append(w); ul.append(li);
     });
+    if (st.relay) { ul.className = 'relay'; const o = relay(st), m = st.chapters.length; art.querySelector('h3:last-of-type').textContent = T('relayParts', { a: Math.min(o.n, m), b: m });
+      st.chapters.slice().reverse().forEach(function (c, k) {
+        const i = m - 1 - k, on = i < o.n, li = el('li', on ? '' : 'off'), w = el('span', 'who'), im = el('img'); im.src = 'assets/cast/' + c.guest + '/icon.webp?v=' + TEA_V[c.guest]; im.alt = im.title = nameOf(c.guest); w.append(im);
+        li.append(el('b', '', L(c.title)), el('span', 'src', on ? L(c.clue) + (o.picks[i] ? T('suspect', { x: L(o.picks[i]) }) : '') : i === o.n ? nextUp(st) : T('unheard')), w); ul.prepend(li);
+      });
+      const end = ul.lastChild; if (!full(st)) end.remove(); else if (end.querySelector('.none')) end.querySelector('.src').textContent = T('relayReady');
+    }
     const up = el('button', 'quiet up', T('index')); up.onclick = function () { $('#book').classList.remove('reading'); };
     art.append(ul, up); art.scrollTop = 0;
+    if (vw > 760 && S.bookZ) { if (st.relay && S.page === st) shrink(art, null, S.bookZ); else art.style.setProperty('--z', S.bookZ); }
+  }
+  function begin(st) {
+    S.story = st; S.done = 0; S.ending = S.pick = S.chapter = null; S.R = parse(st.script, st.id);
+    (st.script.match(/^\s*s\|[\w-]+/gm) || []).forEach(function (x) { const id = x.split('|')[1]; Backdrop.preload(id === 'home' ? home() : id); });
+    return S.R;
   }
   function start(st, short) {
-    S.story = st; S.done = 0; S.ending = S.pick = null; const R = S.R = parse(st.script, st.id), g = S.guest;
-    (st.script.match(/^\s*s\|[\w-]+/gm) || []).forEach(function (x) { const id = x.split('|')[1]; Backdrop.preload(id === 'home' ? home() : id); });
+    const R = begin(st), g = S.guest;
     if (short) {
       const tale = part(R.recap, 'tale'), n = st.parts.length; S.queue = [];
       tale.forEach(function (q, i) { S.queue.push(q); // 紅線跟著提要一起往前走
@@ -372,9 +418,9 @@
   function openAsk(q) { S.asked = q; S.step = null; hush(); light(null); mode('ask'); paintAsk(); }
   function paintAsk() {
     const q = S.asked, box = $('#ask .opts'); box.innerHTML = ''; $('#ask h2').textContent = L(q.ask);
-    q.opts.forEach(function (o) {
+    q.opts.forEach(function (o, i) {
       const b = el('button'); b.append(el('b', '', L(o.text)));
-      b.onclick = function () { S.pick = o; S.log.push({ who: 'n', text: T2('guessed', o.text) }); mode('talk'); next(); }; box.append(b);
+      b.onclick = function () { S.pick = o; if (S.chapter >= 0 && S.story.relay) S.guess = o.text; S.log.push({ who: 'n', text: T2('guessed', o.text) }); mode('talk'); next(); }; box.append(b);
     });
   }
   function T2(k, s) { const u = TEA.ui[k].split('|'), t = s.split('|'); return u[0].replace('{x}', t[0]) + '|' + u[1].replace('{x}', t[1]); }
@@ -401,15 +447,24 @@
     S.queue = part(sec, 'tale').concat({ scene: 'home' }, part(sec, 'after'), part(sec, S.guest), { go: openAfter });
     mode('talk'); next();
   }
+  const headline = function (t) { const h = L(S.story.title); return h + (S.lang === 'en' ? (/[?!]$/.test(h) ? ' ' : ': ') : '：') + L(t); };
   function paintAfter() {
-    $('#after h2').textContent = L(S.story.title) + (S.lang === 'en' ? ': ' : '：') + L(S.ending.title);
+    if (S.story.relay && S.chapter >= 0) {
+      const c = S.story.chapters[S.chapter], a = $('#after .acts'), bye = el('button', 'go', T('bye', { n: nameOf(S.guest) })); bye.onclick = farewell; a.innerHTML = '';
+      $('#after h2').textContent = headline(c.title); $('#after .src').textContent = T('relayKept');
+      a.append(el('p', 'src', full(S.story) ? T('relayReady') : nextUp(S.story)), bye); return;
+    }
+    $('#after h2').textContent = headline(S.ending.title);
     $('#after .src').textContent = T('from', { s: L(S.ending.source) });
     const a = $('#after .acts'); a.innerHTML = '';
     const bye = el('button', 'go', T('bye', { n: nameOf(S.guest) })); bye.onclick = farewell;
-    a.append(el('p', 'src', T('later')), bye);
+    if (!S.story.relay) a.append(el('p', 'src', T('later'))); a.append(bye);
   }
   function rest() { S.next = Date.now() + WAIT; store.set('next', S.next); }
-  function remember() { const H = heard(); H[key(S.story, S.ending)] = 1; store.set('heard', H); rest(); }
+  function remember() {
+    if (S.story.relay && S.chapter >= 0) { keep(S.story, function (o) { if (S.guess) o.picks[S.chapter] = S.guess; o.n = Math.max(o.n, S.chapter + 1); return o; }); S.guess = null; return rest(); }
+    const H = heard(); H[key(S.story, S.ending)] = 1; store.set('heard', H); rest();
+  }
   function openAfter() {
     S.step = null; hush(); light(null); remember();
     mode('after'); paintAfter();
