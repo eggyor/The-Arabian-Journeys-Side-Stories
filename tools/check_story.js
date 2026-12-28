@@ -78,13 +78,13 @@ for (const f of files) {
   if (!st.relay && st.endings.length !== 3) W(f, 0, `endings 有 ${st.endings.length} 個,規範是 3 個`);
   [st.title, st.blurb].concat(...st.endings.map(e => [e.title, e.hint, e.source])).forEach(x => { if (!/^[^|]+\|[^|]+$/.test(x || '')) E(f, 0, '缺中文或英文: ' + x); });
   if (!TEA.regions[st.region]) E(f, 0, 'region 要是其中一個: ' + Object.keys(TEA.regions).join('、'));
-  for (const [k, a, b] of [['place', 1, 12], ['origin', 50, 130], ['history', 60, 160]]) {
-    const t = (st[k] || '').split('|'); if (t.length !== 2 || !t[0] || !t[1]) E(f, 0, k + ' 缺中文或英文'); else if (t[0].length < a || t[0].length > b) W(f, 0, `${k} 中文 ${t[0].length} 字,建議 ${a}～${b}`);
+  for (const [k, a, b, o = st] of [['place', 1, 12], ['origin', 50, 130], ['history', 60, 160]].concat(st.veil ? [['origin', 50, 130, st.veil], ['history', 60, 160, st.veil]] : [])) {
+    const t = (o[k] || '').split('|'); if (t.length !== 2 || !t[0] || !t[1]) E(f, 0, k + ' 缺中文或英文'); else if (t[0].length < a || t[0].length > b) W(f, 0, `${k} 中文 ${t[0].length} 字,建議 ${a}～${b}`);
   }
   if (st.relay) { // 接力故事
     if (st.chapters.length !== TEA.guests.length || new Set(st.chapters.map(c => c.guest)).size !== TEA.guests.length) E(f, 0, '六位客人要剛好各有一段');
     st.chapters.forEach((c, i) => { cnt(f, `# ${i + 1} ${c.guest}`, S[i + 1] && S[i + 1].tale, [24, 40]); if (!(S[i + 1] || {}).asked) W(f, 0, `# ${i + 1} 沒有題目`); [c.title, c.clue].forEach(x => { if (!/^[^|]+\|[^|]+$/.test(x || '')) E(f, 0, '缺中文或英文: ' + x); }); });
-    cnt(f, '# final', S.final && S.final.tale, [2, 5]); const e = S['end ' + st.endings[0].id] || {}; cnt(f, '# end 故事', e.tale, [6, 16]); cnt(f, '@after', e.after, N.after);
+    cnt(f, '# final', S.final && S.final.tale, [2, 5]); const e = S['end ' + st.endings[0].id] || {}; cnt(f, '# end 故事', e.tale, [6, 18]); cnt(f, '@after', e.after, N.after);
     TEA.guests.forEach(g => { cnt(f, '# notes @' + g, S.notes && S.notes[g], [1, 2]); cnt(f, '# yours @' + g, S.yours && S.yours[g], [1, 2]); cnt(f, '# end @' + g, e[g], N.talk); });
     continue;
   }

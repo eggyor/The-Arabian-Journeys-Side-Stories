@@ -313,8 +313,9 @@
     if (turn && vw > 760) $('#book [aria-current]').focus({ preventScroll: true });
   }
   function fillPage(st) {
-    const art = $('#book article'), H = heard(); let again = null; art.innerHTML = '';
-    art.append(el('h2', '', L(st.title)), el('p', 'place', L(st.place)), el('h3', '', T('origin2')), el('p', '', L(st.origin)), el('h3', '', T('history')), el('p', '', L(st.history)), el('h3', '', T('ends')));
+    const art = $('#book article'), H = heard(), told = st.endings.some(function (e) { return TEA.guests.some(function (g) { return H[st.id + '/' + e.id + '/' + g]; }); });
+    const info = st.veil && !told ? st.veil : st; let again = null; art.innerHTML = ''; // veil = 聽過結局以前先顯示的介紹,免得破梗
+    art.append(el('h2', '', L(st.title)), el('p', 'place', L(st.place)), el('h3', '', T('origin2')), el('p', '', L(info.origin)), el('h3', '', T('history')), el('p', '', L(info.history)), el('h3', '', T('ends')));
     const ul = el('ul');
     st.endings.forEach(function (e) {
       const li = el('li'), who = TEA.guests.filter(function (g) { return H[st.id + '/' + e.id + '/' + g]; }), w = el('span', 'who');
