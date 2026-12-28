@@ -72,12 +72,14 @@
   /* 用舞台的大小,不用 innerWidth:Android 會把超出畫面的立繪也算進 innerWidth,整頁就縮小歪掉 */
   function resize() { vw = $('#stage').clientWidth; vh = $('#stage').clientHeight; dpr = Math.min(devicePixelRatio || 1, vw < 760 ? 2 : 1.5); Backdrop.size(vw + 24, vh + 24); drawThread(); fit(); }
   /* 電腦版:放不下就把字縮小一點,讓一屏看得完。縮到 LEAST 還放不下,才用滾動條。
+     故事列表會一直變長,只縮到 LIST,留大一點的字,用滾的看。
      手機版的大小在 css 裡調,這裡不動。 */
-  const LEAST = 0.76;
+  const LEAST = 0.76, LIST = 0.9;
   function shrink(box, inner, z) {
+    const least = inner ? LIST : LEAST;
     const set = function (v) { box.style.setProperty('--z', v); };
     const over = function () { return box.scrollHeight > box.clientHeight + 1 || inner && inner.scrollHeight > inner.clientHeight + 1; };
-    set(z); while (z > LEAST && over()) set(z = Math.max(LEAST, Math.round((z - 0.02) * 100) / 100));
+    set(z); while (z > least && over()) set(z = Math.max(least, Math.round((z - 0.02) * 100) / 100));
     return z;
   }
   let fitBusy = false;
