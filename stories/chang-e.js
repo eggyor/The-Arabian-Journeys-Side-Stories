@@ -138,6 +138,15 @@ s|blue-lapis-mountain-window
 a|idle|他走了好遠，去找西王母。聽說她住在最西邊的山上。|He went a very long way to find the Queen Mother of the West. She lives on the westernmost mountain, they say.
 a|nervous|最西邊……我每次都想，他是不是有經過我們這裡。|At the end of the west… I always wonder if he came past here.
 a|idle|西王母給他一包藥：「兩個人分著吃，就不會死。」|She gave him some medicine. "Share it between two," she said, "and you'll never die."
+q|如果一個人全部吃掉呢？|What if one person takes it all?
+o|會活兩倍久|They live twice as long
+a|idle|不會死的兩倍，還是不會死啊。不是這個。|Twice as long as for ever is still for ever. It isn't that.
+o|會變回小孩|They turn back into a child
+a|happy|那樣好像也不錯。可是比這個還奇怪。|That might be rather nice. But it's odder than that.
+o|會飛起來|They can fly
+a|surprised|對了！可是，不是想飛就飛的那種。|That's right! But it isn't the sort where you can fly when you like.
+q|end
+r
 a|idle|她又說：「一個人全部吃掉，就會飛上天，再也下不來。」|"If one of you takes it all," she added, "they'll fly up to the sky, and never come down."
 a|idle|后羿把藥帶回家，放在盒子裡，交給嫦娥收好。|Hou Yi took it home, put it in a box, and gave it to Chang'e to keep.
 @nadir
@@ -199,6 +208,16 @@ a|idle|她飛到了月亮上。|She flew all the way to the moon.
 b|off
 a|idle|大家都看到了。可是她為什麼要吃，每個人說的都不一樣。|Everybody saw it. But they've all got a different story about why she did it.
 a|idle|你覺得呢？|What do you think?
+q|她為什麼要吃那包藥？|Why did she take the medicine?
+o|她自己想吃|She wanted to
+a|idle|她自己想。最早的書，就只有寫到這裡。|She wanted to. The oldest books don't go any further than that.
+o|有人逼她|Somebody forced her
+a|sad|有人逼她……那天家裡，說不定真的還有別人。|Somebody forced her… Perhaps she really wasn't alone in the house that day.
+o|她在保護別人|She was protecting someone
+a|surprised|保護別人。那你覺得，她在保護誰？|Protecting someone. Then who do you think it was?
+o|她以為是糖|She thought it was sweets
+a|happy|……我也很想相信這個。書上要是有就好了。|…I'd love to believe that one. If only it were in a book.
+q|end
 @nadir
 g|idle|我覺得……她想知道月亮上面有什麼。|I think… she wanted to know what's on the moon.
 a|surprised|就這樣？|Is that all?
@@ -221,6 +240,8 @@ g|nervous|……我會吃一整包。|…I'd eat the whole packet.
 @shirin
 g|nervous|好的那種，是她在保護他。壞的那種，是他們吵架了。|The nice one is that she was protecting him. The other one is that they'd had a quarrel.
 g|sad|我好想聽好的喔。可是他回家真的太晚了。|I do so want it to be the nice one. But he really was late home.
+@then
+r
 
 # fork
 a|happy|我先不說誰猜對。|I shan't tell you if you're right.

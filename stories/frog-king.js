@@ -103,6 +103,15 @@ g|nervous|……在我另一邊的耳朵上。|…It was in my other ear.
 # 2
 s|forest
 a|idle|公主說：「我的金球掉下去了。你要是撈上來，我什麼都給你。」|"My golden ball's down there," said the princess. "If you get it back, you can have anything you like."
+q|青蛙會要什麼？|What will the frog ask for?
+o|公主的王冠|Her crown
+a|idle|王冠啊。青蛙戴起來會掉到脖子上。他沒有要。|Her crown. It'd slip down round his neck. He didn't want it.
+o|當她的朋友|To be her friend
+a|surprised|對了！你怎麼知道他一個人很無聊？|That's right! How did you know he was lonely?
+o|好多好多蒼蠅|Lots and lots of flies
+a|happy|他應該要考慮一下的。可是他沒有要。|He ought to have thought about that. But he didn't ask for them.
+q|end
+r
 a|idle|青蛙說：「我不要珠寶，也不要衣服。」|"I don't want your jewels," said the frog, "or your clothes."
 a|idle|他說：「我要當你的朋友。跟你同桌吃飯，睡在你的枕頭上。」|"I want to be your friend," he said, "and eat at your table, and sleep on your pillow."
 a|happy|公主說：「好好好，都答應你！」|"Yes, yes, I promise!" said the princess.
@@ -193,6 +202,16 @@ a|idle|他說：「我也累了。把我放到枕頭上，不然我跟你父親�
 a|idle|她坐起來，看著他。他也看著她。|She sat up, and looked at him. He looked at her.
 a|idle|他就是在這裡解開魔法的。|And this is where the spell's broken.
 a|happy|好了。換你猜，是怎麼解開的？|Right. It's your turn. How?
+q|魔法要怎麼解開？|How do you break the spell?
+o|親他一下|Kiss him
+a|happy|親一下。我就知道會有人這樣猜。|A kiss. I knew somebody would say that.
+o|用力摔到牆上|Throw him at the wall
+a|surprised|摔、摔牆？！你看起來那麼溫柔……|Th-throw him?! And you look so gentle…
+o|砍掉他的頭|Chop off his head
+a|nervous|……你有沒有聽過這個故事？沒有？那你好可怕。|…Have you heard this story before? No? Then you're scary.
+o|讓他好好睡覺|Let him have a good sleep
+a|happy|睡一覺就好。我生病的時候，也是這樣想的。|Just sleep it off. That's what I think when I'm ill.
+q|end
 @nadir
 g|happy|先曬乾，再泡水！變兩次，就變回去了！|Dry him out, and then put him back in water! Change him twice, and he's back to normal!
 a|happy|這個書上沒有。|That one's not in any of the books.
@@ -216,6 +235,8 @@ g|idle|……可是她要自己想抱才可以。|…But only if she wants to.
 g|lovestruck|親一下！當然是親一下！這還用猜嗎！|A kiss! Of course it's a kiss! Do you even have to ask?!
 a|nervous|嗯……|Mm…
 g|surprised|你那個「嗯」是什麼意思？！不是嗎？！|What do you mean, "mm"?! Isn't it?!
+@then
+r
 
 # fork
 a|happy|現在大家都說是親一下。可是我翻了好多本老的書，一本都沒有。|People always say it's a kiss now. But I've been through a lot of old books, and it isn't in any of them.

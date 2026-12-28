@@ -105,6 +105,15 @@ s|inn-dining-hall
 a|idle|吃飽了，那個人想坐一下。旁邊有三張椅子。|Now they'd eaten, they wanted to sit down. There were three chairs.
 a|idle|大大熊的太硬，中熊的太軟。小小熊的又是剛剛好。|The great big bear's was too hard. The middling bear's was too soft. The little one's was just right again.
 a|happy|那個人舒舒服服地坐著，還搖了兩下。|They sat back nice and comfortably, and rocked a bit.
+q|接下來，椅子怎麼了？|What happens to the chair next?
+o|一直搖，停不下來|It won't stop rocking
+a|happy|停不下來也很可怕。可是比那個還快。|That would be scary, too. But it's quicker than that.
+o|壞掉了|It breaks
+a|happy|你有聽到聲音對不對。|You heard it creak, didn't you?
+o|椅子也睡著了|It falls asleep as well
+a|happy|熊的家具，說不定會喔。可是這張沒有。|With bears' furniture, you never know. But not this one.
+q|end
+r
 a|surprised|啪！椅子底掉了，那個人坐在地上。|Crack! The bottom fell out of the chair, and down they went on the floor.
 a|idle|那個人站起來，罵了椅子一句，就上樓去了。|They got up, said something rude to the chair, and went upstairs.
 a|sad|如果是我寫，會有人把那張椅子扶起來。|If I were writing it, somebody would have stood that chair up again.
@@ -197,6 +206,16 @@ a|surprised|小小熊說：「有人睡在我的床上，還在這裡！」|"Som
 a|idle|大大熊的聲音，那個人在夢裡聽成打雷。中熊的，聽成有人在說話。|In their sleep they'd heard the big bear as thunder, and the middling bear as somebody talking in a dream.
 a|idle|只有小小熊的聲音又尖又細，一下子就把人叫醒了。|But the little bear's voice was so shrill that it woke them up at once.
 a|surprised|棉被動了一下。|The covers moved.
+q|棉被裡是誰？|Who's under the covers?
+o|一隻狐狸|A fox
+a|happy|狐狸啊。會偷吃東西，又會自己開門。很有道理。|A fox. They steal food, and they can open doors. That makes sense.
+o|一位老婆婆|An old woman
+a|surprised|老婆婆！大部分的人都猜不到這個。|An old woman! Most people never think of that.
+o|一個小女孩|A little girl
+a|happy|小女孩。小小熊的椅子跟床，她都剛剛好。|A little girl. The little bear's chair and bed would be just right for her.
+o|第四隻熊|A fourth bear
+a|surprised|第四隻！那牠們就要煮四碗粥了。|A fourth! Then they'll have to make four bowls of porridge.
+q|end
 @nadir
 g|surprised|尖的聲音比較容易叫醒人！真的！|High sounds do wake you up more easily! It's true!
 g|nervous|……等一下，三隻熊站在床邊看著你，那才會醒吧！|…Hang on, three bears are standing there looking at you! That's what'd wake you up!
@@ -217,6 +236,8 @@ g|nervous|是、是誰……是大的還是小的……|Wh-who is it… Is it bi
 g|happy|是帥哥！拜託是帥哥！|A handsome stranger! Please let it be a handsome stranger!
 a|nervous|……坐得進小小熊的椅子喔。|…One who fits in the little bear's chair.
 g|surprised|啊。那是小帥哥！|Oh. A small handsome stranger!
+@then
+r
 
 # fork
 a|happy|好，要掀棉被了。|Right. Time to lift the covers.
