@@ -63,7 +63,7 @@ window.TEA = {
     relayParts: '六個人的說法（{a}／{b}）|Six accounts ({a} of {b})', relayCount: '收集到 {a}／{b} 段|{a} of {b} parts collected', unheard: '還沒有聽到|Not heard yet',
     relayTell: '說第 {a} 段：{x}|Tell part {a}: {x}', relayAgain: '再聽一次{x}|Hear {x} again', relayFinal: '說結局|Tell the ending',
     relayNext: '下一段要說給 {n} 聽。|The next part is for {n}.', relayReady: '六段都收集好了，可以請任何一位朋友來聽結局。|You have all six parts. Invite anyone you like to hear the ending.',
-    relayKept: '這一段記進故事集了。|This part\'s now in the story collection.', suspect: '（你猜：{x}）| (Your guess: {x})',
+    relayKept: '這一段記進故事集了。|This part\'s now in the story collection.', suspect: '（你選：{x}）| (You chose: {x})',
     heard: '{n} 聽過 {a}／{b} 種結尾|{n} has heard {a} of {b} endings',
     full: '從頭再說一次|Tell it from the beginning',
     ask: '猜答案|Make a guess', guessed: '（你選：{x}）|(You chose: {x})',

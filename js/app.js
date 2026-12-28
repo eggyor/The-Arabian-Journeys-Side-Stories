@@ -12,7 +12,7 @@
 
   /* ---------- 語言 ---------- */
   function L(s) { if (!s) return ''; const i = s.indexOf('|'); return i < 0 ? s : S.lang === 'en' ? s.slice(i + 1) : s.slice(0, i); }
-  function T(k, v) { return L(TEA.ui[k]).replace(/\{(\w)\}/g, function (_, n) { return v[n]; }); }
+  function T(k, v) { return L(TEA.ui[k]).replace(/\{(\w)\}/g, function (_, n) { return v && v[n] != null ? v[n] : _; }); }
   const nameOf = function (id) { return TEA.cast[id].name; };
   function setLang(l) {
     S.lang = l; store.set('lang', l); document.documentElement.lang = l === 'en' ? 'en' : 'zh-Hant';
@@ -52,6 +52,8 @@
       if (c[0] === 'q') { if (c[1] === 'end') { ask = null; return; } sec[who].push({ ask: c[1] + '|' + c[2], opts: [] }); ask = sec[who][sec[who].length - 1].opts; return; }
       if (c[0] === 'o') { ask.push({ text: c[1] + '|' + c[2], lines: [] }); return; }
       if (c[0] === 'r') { sec[who].push({ reply: true }); return; }
+      if (c[0] === 'k') { sec[who].push({ recall: +c[1] }); return; }
+      if (c[0] === 'm') { ask[ask.length - 1].memo = { who: 'a', mood: c[1], text: c[2] + '|' + c[3] }; return; }
       if (c[0] === 'b') { sec[who].push({ amb: c[1].trim() }); return; }
       if (c[0] === 'n') { sec[who].push({ who: 'n', text: c[1] + '|' + (c[2] || c[1]) }); return; }
       if (!/^[ag]$/.test(c[0]) || c.length < 3) { console.warn(id + ' 第 ' + (i + 1) + ' 行看不懂:', s); return; }
@@ -321,7 +323,7 @@
       who.forEach(function (g) { const im = el('img'); im.src = 'assets/cast/' + g + '/icon.webp?v=' + TEA_V[g]; im.alt = im.title = nameOf(g); w.append(im); });
       if (!who.length) { w.textContent = T('noone'); w.classList.add('none'); } li.append(w); ul.append(li);
     });
-    if (st.relay) { ul.className = 'relay'; const o = relay(st), m = st.chapters.length; art.querySelector('h3:last-of-type').textContent = T('relayParts', { a: Math.min(o.n, m), b: m });
+    if (st.relay) { ul.className = 'relay'; const o = relay(st), m = st.chapters.length; art.querySelector('h3:last-of-type').textContent = (st.heading ? L(st.heading) : T('relayParts')).replace('{a}', Math.min(o.n, m)).replace('{b}', m);
       st.chapters.slice().reverse().forEach(function (c, k) {
         const i = m - 1 - k, on = i < o.n, li = el('li', on ? '' : 'off'), w = el('span', 'who'), im = el('img'); im.src = 'assets/cast/' + c.guest + '/icon.webp?v=' + TEA_V[c.guest]; im.alt = im.title = nameOf(c.guest); w.append(im);
         li.append(el('b', '', L(c.title)), el('span', 'src', on ? L(c.clue) + (o.picks[i] ? T('suspect', { x: L(o.picks[i]) }) : '') : i === o.n ? nextUp(st) : T('unheard')), w); ul.prepend(li);
@@ -359,6 +361,10 @@
     if (q.knot) { S.done = q.knot; drawThread(); return next(); }
     if (q.ask) return openAsk(q);
     if (q.reply) { S.queue = (S.pick ? S.pick.lines : []).concat(S.queue); return next(); }
+    if (q.recall) { // 接力故事:玩家在第幾段選了什麼,結局就說那個選項的 m
+      const o = [].concat.apply([], S.R[q.recall].tale.map(function (x) { return x.opts || []; })), p = relay(S.story).picks[q.recall - 1];
+      S.queue.unshift((o.find(function (x) { return x.text === p; }) || o[0]).memo); return next();
+    }
     if (q.amb) { Sound.ambient(q.amb); return next(); }
     if (q.scene) {
       const ms = scene(q.scene, false, q.sound); if (!ms) return next();

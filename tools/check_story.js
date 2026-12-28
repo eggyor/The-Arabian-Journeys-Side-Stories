@@ -17,7 +17,7 @@ const isSound = k => k !== 'bgm' && !!TEA.sounds[k] && fs.existsSync(R + 'assets
 const faces = id => TEA_MODELS[id].layers.find(l => l.face).face;
 
 function read(f, src, base, chapters) {
-  const sec = {}; let cur, who, ask = null, any = false; // ask = 正在讀的那一題
+  const sec = {}; let cur, who, ask = null, any = false; const recalls = [], memos = {}; // ask = 正在讀的那一題
   const done = n => { if (ask && (ask.opts.length < 2 || ask.opts.length > 4)) E(f, n, `一題要有 2～4 個選項,這題有 ${ask.opts.length} 個`); if (ask) ask.opts.forEach(o => { if (!o) E(f, n, '每個選項底下至少要有一句反應'); }); ask = null; };
   src.split('\n').forEach((raw, i) => {
     const s = raw.trim(), n = base + i; if (!s) return;
@@ -32,6 +32,8 @@ function read(f, src, base, chapters) {
       if (c[0] === 'q') { done(n); ask = { opts: [] }; sec[cur].asked = any = true; } else if (!ask) return E(f, n, 'o 要寫在 q 底下: ' + s); else ask.opts.push(0);
       return;
     }
+    if (c[0] === 'k') { if (!chapters || !chapters[c[1] - 1]) E(f, n, 'k 後面要寫第幾段: ' + s); recalls.push([+c[1], n]); return; }
+    if (c[0] === 'm') { if (!ask || !ask.opts.length) return E(f, n, 'm 要寫在 o 底下: ' + s); if (c.length !== 4 || !faces('ariadne')[c[1]]) E(f, n, 'm 的格式是 m|表情|中文|English: ' + s); memos[cur] = (memos[cur] || 0) + 1; return; }
     if (c[0] === 'r') { done(n); if (!any) E(f, n, 'r 前面沒有題目'); return; }
     if (c[0] === 'b') { if (c[1] !== 'off' && !isSound(c[1])) E(f, n, '沒有這個場景音: ' + c[1]); return; }
     if (!/^[agn]$/.test(c[0])) return E(f, n, '開頭要是 a、g、n、s、b、q、o 或 r: ' + s);
@@ -55,6 +57,7 @@ function read(f, src, base, chapters) {
     if (ask) { if (!ask.opts.length) return E(f, n, 'q 後面要先寫 o: ' + s); ask.opts[ask.opts.length - 1]++; return; } // 選項的反應不算進句數
     sec[cur][who].push({ who: c[0], text: t[0] });
   });
+  recalls.forEach(([i, n]) => { if ((memos[i] || 0) < 2) E(f, n, `第 ${i} 段的選項沒有寫 m`); });
   return sec;
 }
 const cnt = (f, where, list, [a, b]) => { const n = (list || []).length; if (!n) E(f, 0, where + ' 沒有內容'); else if (n < a || n > b) W(f, 0, `${where} 有 ${n} 句,建議 ${a}～${b}`); };
@@ -81,7 +84,7 @@ for (const f of files) {
   if (st.relay) { // 接力故事
     if (st.chapters.length !== TEA.guests.length || new Set(st.chapters.map(c => c.guest)).size !== TEA.guests.length) E(f, 0, '六位客人要剛好各有一段');
     st.chapters.forEach((c, i) => { cnt(f, `# ${i + 1} ${c.guest}`, S[i + 1] && S[i + 1].tale, [24, 40]); if (!(S[i + 1] || {}).asked) W(f, 0, `# ${i + 1} 沒有題目`); [c.title, c.clue].forEach(x => { if (!/^[^|]+\|[^|]+$/.test(x || '')) E(f, 0, '缺中文或英文: ' + x); }); });
-    cnt(f, '# final', S.final && S.final.tale, [2, 5]); const e = S['end ' + st.endings[0].id] || {}; cnt(f, '# end 故事', e.tale, [6, 14]); cnt(f, '@after', e.after, N.after);
+    cnt(f, '# final', S.final && S.final.tale, [2, 5]); const e = S['end ' + st.endings[0].id] || {}; cnt(f, '# end 故事', e.tale, [6, 16]); cnt(f, '@after', e.after, N.after);
     TEA.guests.forEach(g => { cnt(f, '# notes @' + g, S.notes && S.notes[g], [1, 2]); cnt(f, '# yours @' + g, S.yours && S.yours[g], [1, 2]); cnt(f, '# end @' + g, e[g], N.talk); });
     continue;
   }
