@@ -17,15 +17,24 @@ const isSound = k => k !== 'bgm' && !!TEA.sounds[k] && fs.existsSync(R + 'assets
 const faces = id => TEA_MODELS[id].layers.find(l => l.face).face;
 
 function read(f, src, base) {
-  const sec = {}; let cur, who;
+  const sec = {}; let cur, who, ask = null; // ask = 正在讀的那一題
+  const done = n => { if (ask && (ask.opts.length < 2 || ask.opts.length > 4)) E(f, n, `一題要有 2～4 個選項,這題有 ${ask.opts.length} 個`); if (ask) ask.opts.forEach(o => { if (!o) E(f, n, '每個選項底下至少要有一句反應'); }); ask = null; };
   src.split('\n').forEach((raw, i) => {
     const s = raw.trim(), n = base + i; if (!s) return;
+    if (s[0] === '#' || s[0] === '@') done(n);
     if (s[0] === '#') { cur = s.slice(1).trim(); who = 'tale'; sec[cur] = { tale: [] }; return; }
-    if (s[0] === '@') { who = s.slice(1).trim(); if (!TEA.guests.includes(who) && who !== 'after') E(f, n, '沒有這位客人: ' + who); sec[cur][who] = []; return; }
+    if (s[0] === '@') { who = s.slice(1).trim(); if (!TEA.guests.includes(who) && who !== 'after' && who !== 'then') E(f, n, '沒有這位客人: ' + who); sec[cur][who] = []; return; }
     const c = s.split('|');
     if (c[0] === 's') { if (c[1] !== 'home' && !scenes.has(c[1])) E(f, n, '沒有這個場景: ' + c[1]); if (c[2] && !isSound(c[2])) E(f, n, '沒有這個場景音: ' + c[2]); return; }
+    if (c[0] === 'q' || c[0] === 'o') {
+      if (c[1] === 'end') return done(n);
+      if (c.length !== 3 || !c[1] || !c[2]) return E(f, n, '欄位數不對(要有中文和英文): ' + s);
+      if (c[0] === 'q') { done(n); ask = { opts: [] }; sec[cur].asked = true; } else if (!ask) return E(f, n, 'o 要寫在 q 底下: ' + s); else ask.opts.push(0);
+      return;
+    }
+    if (c[0] === 'r') { done(n); if (!sec[cur].asked) E(f, n, 'r 前面沒有題目'); return; }
     if (c[0] === 'b') { if (c[1] !== 'off' && !isSound(c[1])) E(f, n, '沒有這個場景音: ' + c[1]); return; }
-    if (!/^[agn]$/.test(c[0])) return E(f, n, '開頭要是 a、g、n、s 或 b: ' + s);
+    if (!/^[agn]$/.test(c[0])) return E(f, n, '開頭要是 a、g、n、s、b、q、o 或 r: ' + s);
     const t = c[0] === 'n' ? [c[1], c[2]] : [c[2], c[3]];
     if (c.length !== (c[0] === 'n' ? 3 : 4)) return E(f, n, '欄位數不對(要有中文和英文): ' + s);
     if (c[0] !== 'n') {
@@ -42,6 +51,7 @@ function read(f, src, base) {
     if (/：「/.test(t[0]) && !/"/.test(t[1])) W(f, n, '中文有對白,英文沒有引號: ' + t[1]);
     if (/(說|問|喊)，/.test(bare)) W(f, n, '對白要寫成 誰說：「……」,轉述則不加逗號: ' + t[0]);
     if (/這一?句是我(自己)?加的。/.test(t[0])) W(f, n, '自己加的句子,用冒號帶出來: ' + t[0]);
+    if (ask) { if (!ask.opts.length) return E(f, n, 'q 後面要先寫 o: ' + s); ask.opts[ask.opts.length - 1]++; return; } // 選項的反應不算進句數
     sec[cur][who].push({ who: c[0], text: t[0] });
   });
   return sec;

@@ -24,6 +24,7 @@
     if (S.mode === 'pick') paintPick();
     if (S.mode === 'book') paintBook();
     if (S.mode === 'fork') openFork();
+    if (S.mode === 'ask') paintAsk();
     if (S.mode === 'after') paintAfter();
     if (S.mode === 'gallery') galleryMoods();
     fit();
@@ -40,17 +41,21 @@
     return out;
   }
   function parse(src, id) {
-    const R = {}; let sec, who;
+    const R = {}; let sec, who, ask = null; // ask = 正在讀的那一題的選項
     src.split('\n').forEach(function (raw, i) {
       const s = raw.trim(); if (!s) return;
+      if (s[0] === '#' || s[0] === '@') ask = null;
       if (s[0] === '#') { sec = R[s.slice(1).trim()] = { tale: [] }; who = 'tale'; return; }
       if (s[0] === '@') { who = s.slice(1).trim(); sec[who] = []; return; }
       const c = s.split('|');
       if (c[0] === 's') { sec[who].push({ scene: c[1].trim(), sound: (c[2] || '').trim() }); return; }
+      if (c[0] === 'q') { if (c[1] === 'end') { ask = null; return; } sec[who].push({ ask: c[1] + '|' + c[2], opts: [] }); ask = sec[who][sec[who].length - 1].opts; return; }
+      if (c[0] === 'o') { ask.push({ text: c[1] + '|' + c[2], lines: [] }); return; }
+      if (c[0] === 'r') { sec[who].push({ reply: true }); return; }
       if (c[0] === 'b') { sec[who].push({ amb: c[1].trim() }); return; }
       if (c[0] === 'n') { sec[who].push({ who: 'n', text: c[1] + '|' + (c[2] || c[1]) }); return; }
       if (!/^[ag]$/.test(c[0]) || c.length < 3) { console.warn(id + ' 第 ' + (i + 1) + ' 行看不懂:', s); return; }
-      sec[who].push({ who: c[0], mood: c[1], text: c[2] + '|' + (c[3] || c[2]) });
+      (ask && ask.length ? ask[ask.length - 1].lines : sec[who]).push({ who: c[0], mood: c[1], text: c[2] + '|' + (c[3] || c[2]) });
     });
     return R;
   }
@@ -285,7 +290,7 @@
     art.append(ul, up); art.scrollTop = 0;
   }
   function start(st, short) {
-    S.story = st; S.done = 0; S.ending = null; const R = S.R = parse(st.script, st.id), g = S.guest;
+    S.story = st; S.done = 0; S.ending = S.pick = null; const R = S.R = parse(st.script, st.id), g = S.guest;
     (st.script.match(/^\s*s\|[\w-]+/gm) || []).forEach(function (x) { const id = x.split('|')[1]; Backdrop.preload(id === 'home' ? home() : id); });
     if (short) {
       const tale = part(R.recap, 'tale'), n = st.parts.length; S.queue = [];
@@ -293,7 +298,7 @@
         const k = Math.floor((i + 1) * n / tale.length); if (k > Math.floor(i * n / tale.length)) S.queue.push({ knot: k }); });
       S.queue = S.queue.concat(part(R.recap, g));
     } else S.queue = part(R.open, 'tale').concat(part(R.open, g));
-    if (!short) st.parts.forEach(function (_, i) { const sec = R[i + 1]; S.queue = S.queue.concat(part(sec, 'tale'), part(sec, g), { knot: i + 1 }); });
+    if (!short) st.parts.forEach(function (_, i) { const sec = R[i + 1]; S.queue = S.queue.concat(part(sec, 'tale'), part(sec, g), part(sec, 'then'), { knot: i + 1 }); });
     S.queue = S.queue.concat({ scene: 'home' }, part(R.fork, 'tale'), { go: openFork });
     mode('talk'); next();
   }
@@ -305,6 +310,8 @@
     const q = S.queue.shift(); if (!q) return;
     if (q.go) return q.go();
     if (q.knot) { S.done = q.knot; drawThread(); return next(); }
+    if (q.ask) return openAsk(q);
+    if (q.reply) { S.queue = (S.pick ? S.pick.lines : []).concat(S.queue); return next(); }
     if (q.amb) { Sound.ambient(q.amb); return next(); }
     if (q.scene) {
       const ms = scene(q.scene, false, q.sound); if (!ms) return next();
@@ -359,6 +366,18 @@
     for (let i = 1; i <= n; i++) h += '<circle cx="' + X(i) + '" cy="' + y + '" r="' + (i <= S.done ? 7.5 : 4.5) + '" fill="' + (i <= S.done ? '#a02d2b' : dim) + '"/>';
     svg.innerHTML = h;
   }
+
+  /* ---------- 猜答案 ----------
+     選了以後先記著,演到劇本裡的 r 那一行,才說這個選項的反應 */
+  function openAsk(q) { S.asked = q; S.step = null; hush(); light(null); mode('ask'); paintAsk(); }
+  function paintAsk() {
+    const q = S.asked, box = $('#ask .opts'); box.innerHTML = ''; $('#ask h2').textContent = L(q.ask);
+    q.opts.forEach(function (o) {
+      const b = el('button'); b.append(el('b', '', L(o.text)));
+      b.onclick = function () { S.pick = o; S.log.push({ who: 'n', text: T2('guessed', o.text) }); mode('talk'); next(); }; box.append(b);
+    });
+  }
+  function T2(k, s) { const u = TEA.ui[k].split('|'), t = s.split('|'); return u[0].replace('{x}', t[0]) + '|' + u[1].replace('{x}', t[1]); }
 
   /* ---------- 結尾 ---------- */
   function openFork() {

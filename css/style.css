@@ -18,9 +18,9 @@ body.tale #page{opacity:1}
 .actor{position:absolute;top:0;height:100%;pointer-events:none;transition:filter .35s,opacity .6s,transform .7s cubic-bezier(.2,.7,.2,1)}
 .actor.away{opacity:0;transform:translateX(90px)}
 .actor.rest{filter:brightness(.8) sepia(.18)}
-#wait,#pick,#talk,#fork,#after,#tools,#gallery,#book,#advance,#murmur{display:none}
-[data-mode=wait] #wait,[data-mode=wait] #murmur,[data-mode=pick] #pick,[data-mode=book] #book,[data-mode=after] #after,[data-mode=fork] #fork,[data-mode=talk] #talk,[data-mode=talk] #advance,[data-mode=gallery] #gallery{display:block}
-[data-mode=talk] #tools,[data-mode=fork] #tools,[data-mode=pick] #tools{display:flex}
+#wait,#pick,#talk,#ask,#fork,#after,#tools,#gallery,#book,#advance,#murmur{display:none}
+[data-mode=wait] #wait,[data-mode=wait] #murmur,[data-mode=pick] #pick,[data-mode=book] #book,[data-mode=after] #after,[data-mode=fork] #fork,[data-mode=ask] #ask,[data-mode=talk] #talk,[data-mode=talk] #advance,[data-mode=gallery] #gallery{display:block}
+[data-mode=talk] #tools,[data-mode=fork] #tools,[data-mode=ask] #tools,[data-mode=pick] #tools{display:flex}
 
 .panel{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(440px,calc(100vw - 24px));max-height:calc(96vh/var(--z,1));overflow:auto;
   background:url(../assets/ui/tall.webp) center/100% 100%;padding:42px 44px 38px;text-align:center;text-wrap:balance;filter:drop-shadow(0 8px 18px #2010058c)}
@@ -103,6 +103,8 @@ body.bare #talk,body.shift #talk{opacity:0}
 #fork svg{position:absolute;left:0;top:0;width:104px;height:100%;overflow:visible;filter:drop-shadow(0 1px 2px #2010059c)}
 #fork path{fill:none;stroke:#c23a35;stroke-width:4;transition:stroke .2s,stroke-width .2s}
 #fork path.hot{stroke:#f0c25e;stroke-width:6}
+#ask{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(500px,calc(100vw - 16px));text-align:center}
+#ask h2{font:700 27px/1.4 var(--title);background:url(../assets/ui/slip.webp) center/100% 100%;padding:20px 30px;margin:0 -26px 20px;color:var(--sash);filter:drop-shadow(0 4px 9px #20100573)}#ask .opts button{text-align:center;padding:14px 30px}
 .opts{display:grid;gap:12px}
 .opts button{text-align:left;background:url(../assets/ui/slip.webp) center/100% 100%;padding:17px 30px;filter:drop-shadow(0 4px 9px #20100573)}
 .opts button:hover,.opts button:focus-visible{color:var(--sash);outline:0}
@@ -161,6 +163,7 @@ dialog p{padding:4px 0}dialog p b{font:400 19px var(--title);color:var(--c);disp
   #book .up{display:block;position:absolute;right:20px;top:22px}#book article h2{padding-right:90px}.who.none{display:none}
   #talk{width:calc(100% - 12px);height:146px;padding:18px 24px 10px;bottom:max(6px,env(safe-area-inset-bottom))}.line,:lang(en) .line{font-size:17px;line-height:1.5;margin-top:1px}.name{font-size:18px;min-height:24px}
   #tools{right:4px;left:4px;top:4px;justify-content:space-around;padding:2px 4px}#tools button{min-width:36px;padding:9px 4px;font-size:14px;line-height:1.3}
+  #ask{width:calc(100% - 28px);top:auto;bottom:14px;transform:translateX(-50%)}#ask h2{font-size:20px;padding:12px 18px;margin:0 -8px 8px}#ask .opts button{padding:9px 18px}
   #fork{width:calc(100% - 12px);padding-left:40px;top:auto;bottom:14px;transform:translateX(-50%)}#fork svg{width:42px}.opts{gap:5px}.opts button{padding:10px 18px}.opts b,:lang(en) .opts b{font-size:17px}.opts span{font-size:14px}.opts em{font-size:13px;line-height:24px}
   .g-cast{left:0;right:0;top:6px;bottom:auto;flex-direction:row;gap:0}.g-cast .face{flex:1;width:auto}.g-cast .face img{width:40px}
   .g-mood{left:0;right:0;width:auto;top:auto;bottom:0;transform:none;max-height:56%;padding:14px 20px max(6px,env(safe-area-inset-bottom))}
