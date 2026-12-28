@@ -85,6 +85,7 @@ h1{font:700 32px/1.3 var(--title)}h2{font:700 21px/1.5 var(--title)}
 #book li b{font:700 20px/1.4 var(--title)}:lang(en) #book li b{font-weight:400;font-size:21px}#book li .src{grid-column:1;margin:0;font-size:16px;line-height:1.45}
 .who{grid-column:2;grid-row:1/3;color:var(--faded);font-size:15px;display:flex}.who img{width:34px;height:34px;border-radius:50%;background:var(--shade);border:2px solid var(--gold);margin-left:-8px}
 #book .relay li{padding:4px 0 4px 14px;margin-top:5px}#book .relay .off{border-color:#8b623455}#book .relay .off b,#book .relay .off .src{color:var(--faded)}#book .relay .off img{filter:grayscale(.8);opacity:.55}
+.again{margin-top:12px}.again p{line-height:1.6;margin-bottom:6px}.again .go{padding:7px 22px;margin-right:18px}
 
 #advance{position:absolute;inset:0;width:100%;height:100%;outline:0}
 #talk{position:absolute;left:50%;bottom:max(22px,env(safe-area-inset-bottom));transform:translateX(-50%);width:min(900px,calc(100vw - 16px));height:186px;
@@ -161,7 +162,7 @@ dialog p{padding:4px 0}dialog p b{font:400 19px var(--title);color:var(--c);disp
   #book article{flex:1;display:flex;flex-direction:column;padding:0}#book article>*{flex:none}#book article h2{font-size:22px}#book article h3{margin-top:7px}
   #book article>p,:lang(en) #book article>p{font-size:14.5px;line-height:1.5}#book ul{margin-top:2px}
   #book li{padding:3px 0 3px 10px;margin-top:5px;column-gap:12px}#book li b,:lang(en) #book li b{font-size:16px}#book li .src{font-size:12.5px;line-height:1.35}.who{font-size:12.5px}.who img{width:28px;height:28px}
-  #book .up{display:block;position:absolute;right:20px;top:22px}#book article h2{padding-right:90px}.who.none{display:none}
+  #book article{position:relative}#book .up{display:block;position:absolute;right:0;top:0}#book article h2{padding-right:90px}.who.none{display:none}
   #talk{width:calc(100% - 12px);height:146px;padding:18px 24px 10px;bottom:max(6px,env(safe-area-inset-bottom))}.line,:lang(en) .line{font-size:17px;line-height:1.5;margin-top:1px}.name{font-size:18px;min-height:24px}
   #tools{right:4px;left:4px;top:4px;justify-content:space-around;padding:2px 4px}#tools button{min-width:36px;padding:9px 4px;font-size:14px;line-height:1.3}
   #ask{width:calc(100% - 28px);top:auto;bottom:14px;transform:translateX(-50%)}#ask h2{font-size:20px;padding:12px 18px;margin:0 -8px 8px}#ask .opts button{padding:9px 18px}

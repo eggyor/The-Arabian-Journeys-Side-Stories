@@ -220,11 +220,11 @@
   function keep(st, f) { const A = store.get('relay') || {}; A[st.id] = f(relay(st)); store.set('relay', A); }
   const mine = function (st) { return st.chapters.findIndex(function (c) { return c.guest === S.guest; }); };
   const full = function (st) { return relay(st).n >= st.chapters.length; };
-  /* 選故事的分組:0 沒聽過、1 還有、2 都聽過、3 接力故事還沒輪到這位客人 */
+  /* 選故事的分組:0 沒聽過、1 還有、2 都聽過、3 接力故事還沒輪到這位客人、4 接力故事輪到他了 */
   function group(st) {
     if (!st.relay) { const n = count(st); return !n ? 0 : n < st.endings.length ? 1 : 2; }
     if (full(st)) return count(st) ? 2 : 1;
-    return mine(st) === relay(st).n ? 0 : 3;
+    return mine(st) === relay(st).n ? 4 : 3;
   }
   const nextUp = function (st) { return T('relayNext', { n: nameOf(st.chapters[relay(st).n].guest) }); };
   /* 紅線上打了幾個結 = 聽過幾種結尾(接力故事是收集到幾段) */
@@ -246,12 +246,11 @@
     });
     chips.scrollLeft = left;
     const show = TEA.stories.filter(function (st) { return !S.region || regionOf(st) === S.region; }).sort(function (a, b) { return order.indexOf(regionOf(a)) - order.indexOf(regionOf(b)); });
-    const G = [[], [], [], []]; show.forEach(function (st) { G[group(st)].push(st); });
-    G[0].sort(function (a, b) { return !!b.relay - !!a.relay; }); // 輪到這位客人的接力故事放最上面
-    if (!S.sel) S.sel = G[0].concat(G[1], G[2], G[3])[0];
+    const G = [[], [], [], [], []]; show.forEach(function (st) { G[group(st)].push(st); });
+    if (!S.sel) S.sel = G[4].concat(G[0], G[1], G[2], G[3])[0];
     const box = $('#pick .list'), top = box.scrollTop; box.innerHTML = '';
-    G.forEach(function (list, g) {
-      if (!list.length) return;
+    [4, 0, 1, 2, 3].forEach(function (g) { // 輪到這位客人的接力故事放最上面
+      const list = G[g]; if (!list.length) return;
       box.append(el('h3', '', T('g' + g, { n: nameOf(S.guest) })));
       list.forEach(function (st) {
         const on = S.sel === st, it = el('div', 'item' + (on ? ' on' : '')), b = el('button', 'row'); b.setAttribute('aria-expanded', on);
@@ -293,7 +292,7 @@
   }
   /* Ariadne 會先挑這位客人沒聽過的,再來是還有結尾沒聽的 */
   $('#any').onclick = function () {
-    const p = [0, 1, 2].map(function (g) { return TEA.stories.filter(function (st) { return group(st) === g; }); }).find(function (x) { return x.length; });
+    const p = [0, 1, 2].map(function (g) { return TEA.stories.filter(function (st) { return group(st) % 4 === g; }); }).find(function (x) { return x.length; });
     const st = any(p); if (st.relay) startRelay(st, full(st) ? -1 : mine(st)); else start(st, hasRecap(st));
   };
 
@@ -314,7 +313,7 @@
     if (turn && vw > 760) $('#book [aria-current]').focus({ preventScroll: true });
   }
   function fillPage(st) {
-    const art = $('#book article'), H = heard(); art.innerHTML = '';
+    const art = $('#book article'), H = heard(); let again = null; art.innerHTML = '';
     art.append(el('h2', '', L(st.title)), el('p', 'place', L(st.place)), el('h3', '', T('origin2')), el('p', '', L(st.origin)), el('h3', '', T('history')), el('p', '', L(st.history)), el('h3', '', T('ends')));
     const ul = el('ul');
     st.endings.forEach(function (e) {
@@ -328,11 +327,23 @@
         const i = m - 1 - k, on = i < o.n, li = el('li', on ? '' : 'off'), w = el('span', 'who'), im = el('img'); im.src = 'assets/cast/' + c.guest + '/icon.webp?v=' + TEA_V[c.guest]; im.alt = im.title = nameOf(c.guest); w.append(im);
         li.append(el('b', '', L(c.title)), el('span', 'src', on ? L(c.clue) + (o.picks[i] ? T('suspect', { x: L(o.picks[i]) }) : '') : i === o.n ? nextUp(st) : T('unheard')), w); ul.prepend(li);
       });
-      const end = ul.lastChild; if (!full(st)) end.remove(); else if (end.querySelector('.none')) end.querySelector('.src').textContent = T('relayReady');
+      const end = ul.lastChild, fresh = !!end.querySelector('.none'); if (fresh && !full(st)) end.remove(); else if (fresh) end.querySelector('.src').textContent = T('relayReady');
+      if (!fresh && o.n) again = againBox(st);
     }
     const up = el('button', 'quiet up', T('index')); up.onclick = function () { $('#book').classList.remove('reading'); };
-    art.append(ul, up); art.scrollTop = 0;
+    art.append(ul); if (again) art.append(again); art.append(up); art.scrollTop = 0;
     if (vw > 760 && S.bookZ) { if (st.relay && S.page === st) shrink(art, null, S.bookZ); else art.style.setProperty('--z', S.bookZ); }
+  }
+  /* 聽過結局以後,可以把六段的進度和選擇清掉,從頭收集。聽過結局的紀錄會留著 */
+  function againBox(st) {
+    const box = el('div', 'again'), ask = el('button', 'quiet', T('relayAnew'));
+    ask.onclick = function () {
+      const yes = el('button', 'go', T('relayYes')), no = el('button', 'quiet', T('relayNo')); box.innerHTML = '';
+      yes.onclick = function () { keep(st, function () { return { n: 0, picks: {} }; }); fillPage(st); };
+      no.onclick = function () { box.replaceWith(againBox(st)); };
+      box.append(el('p', '', T('relaySure')), yes, no); box.scrollIntoView({ block: 'nearest' }); no.focus({ preventScroll: true });
+    };
+    box.append(ask); return box;
   }
   function begin(st) {
     S.story = st; S.done = 0; S.ending = S.pick = S.chapter = null; S.R = parse(st.script, st.id);
@@ -465,7 +476,7 @@
     $('#after .src').textContent = T('from', { s: L(S.ending.source) });
     const a = $('#after .acts'); a.innerHTML = '';
     const bye = el('button', 'go', T('bye', { n: nameOf(S.guest) })); bye.onclick = farewell;
-    if (!S.story.relay) a.append(el('p', 'src', T('later'))); a.append(bye);
+    a.append(el('p', 'src', T(S.story.relay ? 'relayHint' : 'later'))); a.append(bye);
   }
   function rest() { S.next = Date.now() + WAIT; store.set('next', S.next); }
   function remember() {
