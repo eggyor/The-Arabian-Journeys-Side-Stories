@@ -5,7 +5,7 @@ TEA.stories.push({
   blurb: '小鎮鬧老鼠，來了一個會吹笛子的人。他只要求一件事：說好的錢，要給。|A town is overrun with rats, and a man with a pipe turns up. He asks one thing: pay what you promised.',
   region: 'europe', place: '德國|Germany',
   origin: '出自德國漢默林鎮。據說一二八四年，鎮上有一百三十個孩子跟著一個穿花衣的人走了，再也沒有回來。最早的記錄是教堂裡一面大約一三〇〇年的彩繪玻璃窗。那時候沒有人能解釋發生了什麼事，到現在也沒有定論。|From the town of Hamelin in Germany. In 1284, it\'s said, a hundred and thirty children followed a man in many colours and never came back. The oldest trace was a stained-glass window in the church, made around 1300. No one has ever settled what really happened.',
-  history: '最早的版本裡沒有老鼠。老鼠和賴帳的情節，要到十六世紀中才出現。十七世紀初，有人說孩子們從外西凡尼亞的山裡走了出來。後來格林兄弟把它收進《德國傳說集》，它才傳遍世界。|There were no rats in the early versions. The rats, and the broken promise, only appear in the middle of the sixteenth century. By the early seventeenth, people were saying the children had come out of a mountain in Transylvania. Then the Brothers Grimm put it in their German Legends, and it went round the world.',
+  history: '最早的版本裡沒有老鼠。老鼠和賴賬的情節，要到十六世紀中才出現。十七世紀初，有人說孩子們從外西凡尼亞的山裡走了出來。後來格林兄弟把它收進《德國傳說集》，它才傳遍世界。|There were no rats in the early versions. The rats, and the broken promise, only appear in the middle of the sixteenth century. By the early seventeenth, people were saying the children had come out of a mountain in Transylvania. Then the Brothers Grimm put it in their German Legends, and it went round the world.',
   parts: ['老鼠', '花衣人', '五十枚', '另一首曲子', '山腳'],
   endings: [
     { id: 'silence', title: '沒有鼓聲的街|The Street Without Drums', hint: '小鎮自己的說法：門沒有再打開。|As the town tells it: the door never opened again.', source: '格林兄弟記錄的德國漢默林傳說|the legend of Hamelin, Germany, as recorded by the Brothers Grimm' },
@@ -167,7 +167,7 @@ g|angry|我現在沒有胃口！……好啦，吃一口。|I've lost my appetit
 g|idle|一千變成五十。剩二十分之一。|A thousand became fifty. One twentieth.
 g|angry|我不喜歡這個鎮長。|I don't like this mayor.
 a|surprised|你很少這樣說一個人。|You don't often say that about anyone.
-g|idle|嗯。他連賴帳，都挑一個整齊的數字。|Mm. Even to cheat, he chose a tidy number.
+g|idle|嗯。他連賴賬，都挑一個整齊的數字。|Mm. Even to cheat, he chose a tidy number.
 @chandani
 g|angry|騙人！答應了就要給！|Liar! If you promise, you have to give it!
 g|angry|我答應阿芒兩根蘿蔔，沒有蘿蔔也要去借！|If I promise Amang two radishes and I haven't got any, I go and borrow some!

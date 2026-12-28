@@ -206,7 +206,7 @@ g|nervous|從那麼高的地方……我不敢算。|From that high up… I don'
 g|idle|沒有在主人面前吵。鳥兒很有禮貌。|They didn't fight in front of the hosts. Those birds have manners.
 g|idle|出了門再算。這樣對。|Settle it outside. That's the right way.
 @vellamo
-g|happy|來了來了！要收帳了！|Here it comes! Time to pay up!
+g|happy|來了來了！要收賬了！|Here it comes! Time to pay up!
 g|idle|他忘記了，他身上每一樣東西都有主人。|He forgot that everything he's wearing belongs to somebody.
 @mizan
 g|idle|他們沒有說話。安靜的時候，形狀會變清楚。|They didn't speak. Shapes get clearer when it's quiet.
@@ -298,7 +298,7 @@ g|idle|烏龜欠她最多。|She's the one he owes the most to.
 g|happy|哈哈哈砰！活該！我等這一聲等好久了！|Ha ha ha, crash! Serves him right! I've been waiting for that!
 g|idle|不過醫生的錢誰付？|Who paid the doctor, though?
 a|nervous|……書上沒有寫。|…The book doesn't say.
-g|happy|一定是記在「你們大家」的帳上！|I bet it went on All of You's bill!
+g|happy|一定是記在「你們大家」的賬上！|I bet it went on All of You's bill!
 a|happy|那還是他自己付。|Then he'd be paying for it himself.
 g|happy|對！這個名字終於派上正當用場了！九十五分！|Exactly! That name's finally being used honestly! Ninety-five!
 @mizan
