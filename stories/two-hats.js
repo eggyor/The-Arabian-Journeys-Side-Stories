@@ -309,6 +309,8 @@ g|happy|同一顆星，在紅塔看跟在南邊看，高度不同！要寫下你
 g|idle|不寫的話，兩個人就會吵誰量錯。其實誰都沒有錯。|If you don't, two people will argue about who measured it wrong. And neither of them did.
 a|surprised|所以大家都站在不一樣的地方，看同一個天空。|So we're all standing in different places, looking at the same sky.
 g|happy|嗯！月亮還有一面，誰都沒有看過呢！|Yes! And the moon's got a side that nobody's ever seen!
+g|happy|姊你最方便！一隻眼睛看一邊！|It's easy for you! You've got a different eye for each side!
+a|happy|……還是要走過去看的。|…I've still got to walk over and look.
 @ahd
 g|idle|他說得對。可是他先害人吵架。|What he says is true. But he started the fight.
 a|nervous|嗯。聽說他是在考驗他們。|Mm. People there say that he was testing them.
@@ -326,12 +328,13 @@ a|idle|哪一邊對？|Which side's right?
 g|happy|兩邊都有給錢，兩邊都對！九十五分！|They both paid, so they're both right! Ninety-five!
 @mizan
 g|happy|他轉了一圈。大家第一次看到整個形狀。|He turned it all the way round. It was the first time they'd seen the whole shape.
-a|idle|嗯。|Mm.
-g|idle|可是轉的時候，還是一次只看得到一邊。|But even then, they only saw one side at a time.
-a|surprised|……對。整頂都看到，是在心裡看到的。|…That's true. You only see the whole of it in your head.
-g|happy|所有的東西都是這樣。茶壺也是。你也是。|Everything's like that. The teapot is. So are you.
-a|nervous|我有幾邊？|How many sides have I got?
-g|happy|還沒有數完。|I haven't finished counting.
+g|idle|你也有兩種顏色。左眼一種，右眼一種。|You've got two colours, too. One in your left eye, and one in your right.
+a|surprised|……真的。跟那頂帽子一樣。|…So I have. Just like the hat.
+a|idle|小時候爸媽跟我說，我兩邊的祝福都拿到了。|When I was little, my parents told me that I'd been given a blessing from each side.
+a|happy|長大以後，我自己想的是：那我要帶著兩邊的眼光，去看世界。|Now that I'm grown, I think of it like this: I ought to look at the world from both sides.
+g|happy|難怪你說故事，都會走到對面，看看還有誰。|So that's why you always cross over in your stories, to see who else is there.
+a|nervous|……我沒有發現自己會這樣。|…I never noticed that I did.
+g|happy|從我這邊看得很清楚。|It's very clear from over here.
 @chandani
 g|happy|兩個都對！！太好了！！沒有人是騙子！！|Both right!! Hooray!! Nobody's a liar!!
 a|happy|嗯。沒有人是騙子。|Mm. Nobody's a liar.
