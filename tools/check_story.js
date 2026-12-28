@@ -17,7 +17,7 @@ const isSound = k => k !== 'bgm' && !!TEA.sounds[k] && fs.existsSync(R + 'assets
 const faces = id => TEA_MODELS[id].layers.find(l => l.face).face;
 
 function read(f, src, base, chapters) {
-  const sec = {}; let cur, who, ask = null; // ask = 正在讀的那一題
+  const sec = {}; let cur, who, ask = null, any = false; // ask = 正在讀的那一題
   const done = n => { if (ask && (ask.opts.length < 2 || ask.opts.length > 4)) E(f, n, `一題要有 2～4 個選項,這題有 ${ask.opts.length} 個`); if (ask) ask.opts.forEach(o => { if (!o) E(f, n, '每個選項底下至少要有一句反應'); }); ask = null; };
   src.split('\n').forEach((raw, i) => {
     const s = raw.trim(), n = base + i; if (!s) return;
@@ -29,10 +29,10 @@ function read(f, src, base, chapters) {
     if (c[0] === 'q' || c[0] === 'o') {
       if (c[1] === 'end') return done(n);
       if (c.length !== 3 || !c[1] || !c[2]) return E(f, n, '欄位數不對(要有中文和英文): ' + s);
-      if (c[0] === 'q') { done(n); ask = { opts: [] }; sec[cur].asked = true; } else if (!ask) return E(f, n, 'o 要寫在 q 底下: ' + s); else ask.opts.push(0);
+      if (c[0] === 'q') { done(n); ask = { opts: [] }; sec[cur].asked = any = true; } else if (!ask) return E(f, n, 'o 要寫在 q 底下: ' + s); else ask.opts.push(0);
       return;
     }
-    if (c[0] === 'r') { done(n); if (!sec[cur].asked) E(f, n, 'r 前面沒有題目'); return; }
+    if (c[0] === 'r') { done(n); if (!any) E(f, n, 'r 前面沒有題目'); return; }
     if (c[0] === 'b') { if (c[1] !== 'off' && !isSound(c[1])) E(f, n, '沒有這個場景音: ' + c[1]); return; }
     if (!/^[agn]$/.test(c[0])) return E(f, n, '開頭要是 a、g、n、s、b、q、o 或 r: ' + s);
     const t = c[0] === 'n' ? [c[1], c[2]] : [c[2], c[3]];

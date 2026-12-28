@@ -66,7 +66,7 @@ window.TEA = {
     relayKept: '這一段記進故事集了。|This part\'s now in the story collection.', suspect: '（你猜：{x}）| (Your guess: {x})',
     heard: '{n} 聽過 {a}／{b} 種結尾|{n} has heard {a} of {b} endings',
     full: '從頭再說一次|Tell it from the beginning',
-    ask: '猜答案|Make a guess', guessed: '（你猜：{x}）|(Your guess: {x})',
+    ask: '猜答案|Make a guess', guessed: '（你選：{x}）|(You chose: {x})',
     fork: '選擇結尾|Choose an ending', told: '說過了|Told',
     from: '取材自{s}|From {s}',
     later: '別的結尾，下次來訪再說。|The other endings will keep for another visit.', bye: '送 {n} 出門|See {n} to the door',
