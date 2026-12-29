@@ -147,7 +147,8 @@ o|會飛起來|They can fly
 a|surprised|對了！可是，不是想飛就飛的那種。|That's right! But it isn't the sort where you can fly when you like.
 q|end
 r
-a|idle|她又說：「一個人全部吃掉，就會飛上天，再也下不來。」|"If one of you takes it all," she added, "they'll fly up to the sky, and never come down."
+a|idle|西王母又說：「一個人全部吃掉，就會飛上天，再也下不來。」|"If one of you takes it all," she added, "they'll fly up to the sky, and never come down."
+a|idle|我是這樣想的：一個人只裝得下一半，多的那一半就把人往上帶。|This is what I think: one body can only hold half. The other half carries you up.
 a|idle|后羿把藥帶回家，放在盒子裡，交給嫦娥收好。|Hou Yi took it home, put it in a box, and gave it to Chang'e to keep.
 @nadir
 g|surprised|兩個人吃是不會死，一個人吃是會飛！量加倍，效果不一樣！|For two, it stops you dying! For one, it makes you fly! Double the dose, and it does something else!

@@ -324,8 +324,10 @@ a|idle|手會晃，會勾住，會出聲，會動，是暖的。還有，沒有�
 q|到底是誰害了說笑話的人？|So who killed the jester?
 o|裁縫|The tailor
 a|happy|裁縫是第一個。可是你看看這些線索，再想一下喔。|The tailor was the first. But look at those clues again.
+a|surprised|會晃，會動，還是暖的……這樣的人，說不定還活著呢。|He wobbled, and he moved, and he was warm… Perhaps somebody like that is still alive.
 o|管家|The steward
 a|happy|管家那一棍最重。可是你看看這些線索，再想一下喔。|The steward's blow was the hardest. But look at those clues again.
+a|surprised|會晃，會動，還是暖的……這樣的人，說不定還活著呢。|He wobbled, and he moved, and he was warm… Perhaps somebody like that is still alive.
 o|沒有人，他還活著|Nobody. He's alive
 a|surprised|他還活著……你想到了！跟理髮師一樣！|He's alive… You've got it! Just like the barber!
 q|end

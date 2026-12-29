@@ -81,8 +81,10 @@ a|idle|動物都笑了。老虎也想笑，牠說：「可以。先幫我做一�
 q|老虎要他做什麼？|What does Tiger want him to do?
 o|幫牠抓背|Scratch his back
 a|happy|他抓一下，老虎大概沒有感覺。不是這個。|I don't think Tiger would even feel it. It isn't that.
+a|surprised|老虎想的是誰都做不到的事：把蛇活捉來。|Tiger wanted something that nobody could do: catch Snake alive.
 o|講一百個笑話|Tell a hundred jokes
 a|happy|這個阿南西一定會。所以老虎沒有選。|Anansi could do that easily. So Tiger didn't choose it.
+a|surprised|老虎想的是誰都做不到的事：把蛇活捉來。|Tiger wanted something that nobody could do: catch Snake alive.
 o|把蛇活捉來|Catch Snake alive
 a|surprised|對了！大家都覺得這是不可能的。|That's right! Everyone thought it was impossible.
 q|end
@@ -120,9 +122,11 @@ o|蛇太重，壓住了藤蔓|Snake was too heavy
 a|happy|蛇太重，對了！牠整條壓在藤蔓上，他一點都拉不動。|Too heavy is right! He was lying on the vine with all his weight, and Anansi couldn't budge it.
 o|阿南西忘了拉|Anansi forgot to pull
 a|happy|他有拉喔，而且拉到臉都紅了。是拉不動。|He didn't forget. He pulled till he was red in the face. It just wouldn't move.
+a|idle|蛇整條壓在藤蔓上。牠太重了。|Snake was lying on the vine with all his weight. He was too heavy.
 o|蛇其實不愛吃果子|Snake doesn't like berries
 a|happy|蛇很愛吃，全部都吃光了。沒抓到，是因為牠太重。|He does like them. He ate every one. It was his weight that did it.
 q|end
+r
 @nadir
 g|happy|是力的問題！藤蔓被壓住了，拉的力氣過不去！|It's to do with forces! If the vine's pinned down, the pull can't get past!
 g|idle|他應該把藤蔓繞過樹枝，從上面拉。|He should've run the vine over a branch, and pulled from above.
@@ -142,7 +146,6 @@ g|nervous|啊，不對，我是站阿南西那邊的！|Oh, no, wait, I'm on Ana
 g|happy|他躲在草叢裡，拉到整隻都翻過去了吧！|I bet he pulled so hard that he fell over backwards in those bushes!
 g|happy|這種事，沒有人看到就不算！|It doesn't count if nobody saw!
 @then
-r
 a|idle|阿南西坐在草叢裡，手都磨紅了。他說：「明天再來。」|Anansi sat in the bushes. His hands were sore. "I'll try again tomorrow," he said.
 
 # 3
@@ -156,10 +159,12 @@ a|surprised|過了一會兒，坑裡的香蕉都不見了。蛇一滴油都沒�
 q|蛇是怎麼吃到的？|How did Snake get them?
 o|請別人下去拿|He sent somebody else down
 a|happy|請別人拿的話，那個人就上不來了。蛇是自己吃到的。|Then they'd have been stuck down there. No, he did it by himself.
+a|surprised|尾巴繞著樹，頭伸下去，吃完再縮回來。這樣就不會滑下去了。|He wound his tail round a tree, put his head down, and ate the lot. So he never slipped.
 o|用尾巴勾住樹|He held on to a tree with his tail
 a|surprised|用尾巴，對了！尾巴繞著樹，頭伸下去，吃完再縮回來。|With his tail, that's right! He wound it round a tree, put his head down, and ate the lot.
 o|把坑填滿|He filled in the pit
 a|happy|填滿了，香蕉就在最下面了啊。牠用的是自己的尾巴。|Then the bananas would be underneath. No, what he used was his own tail.
+a|surprised|尾巴繞著樹，頭伸下去，吃完再縮回來。這樣就不會滑下去了。|He wound his tail round a tree, put his head down, and ate the lot. So he never slipped.
 q|end
 @nadir
 g|surprised|轉過身去！線索是轉過身去！為什麼要轉？！|He turned round! That's the clue! Why did he turn round?!
@@ -195,10 +200,12 @@ a|sad|如果是我寫，會先寫小豬有沒有名字。|If I were writing it, 
 q|結果怎麼了？|What happened?
 o|小豬跟蛇變成朋友|Pig and Snake made friends
 a|happy|我也想要那樣。可是牠們只來得及互看一眼。|I'd have liked that. But they only had time for one look at each other.
+a|happy|小豬嚇得撞壞籠子，一路叫著跑回家了。|The pig was so scared that it burst the cage, and ran squealing all the way home.
 o|小豬撞壞籠子跑了|The pig smashed the cage and ran
 a|happy|小豬跑掉了，對了！籠子整個散開，牠一路叫著跑回家。|The pig got away, that's right! The cage flew to bits, and it ran squealing all the way home.
 o|蛇吃太飽睡著了|Snake ate too much and fell asleep
 a|happy|牠一口都沒有吃到。你可以放心，小豬沒事。|He didn't get a single bite. Don't worry, the pig's all right.
+a|happy|小豬嚇得撞壞籠子，一路叫著跑回家了。|The pig was so scared that it burst the cage, and ran squealing all the way home.
 q|end
 @nadir
 g|nervous|這個計畫有一個地方沒有算到。小豬也會動。|There's one thing this plan leaves out. The pig can move, too.
@@ -234,8 +241,10 @@ a|idle|他說了一句話。蛇一聽，就自己躺到竹子旁邊去了。|He 
 q|阿南西說了什麼？|What did Anansi say?
 o|「躺下來，背就不痛了」|"Lie down. It's good for your back"
 a|happy|蛇全身都是背耶，那要躺好久。他說的是跟長度有關的。|Snakes are all back, though. It'd take for ever. No, it was about how long he was.
+a|surprised|他說：「大家都說，你沒有這根竹子長。」蛇最愛面子了。|"Everyone says that you're shorter than this bamboo," he said. And Snake's very proud.
 o|「這根竹子送你」|"You can have this pole"
 a|happy|送牠竹子，牠也沒有手可以拿。他說的是跟長度有關的。|He's got no hands to hold it with. No, it was about how long he was.
+a|surprised|他說：「大家都說，你沒有這根竹子長。」蛇最愛面子了。|"Everyone says that you're shorter than this bamboo," he said. And Snake's very proud.
 o|「大家說你沒有竹子長」|"They say the bamboo's longer"
 a|surprised|就是這一句！你也好會騙蛇。|That's the one! You'd be good at tricking snakes.
 q|end
@@ -335,10 +344,12 @@ a|idle|她又說：「挖一個坑，早上再去看。」豹就掉進去了。|
 q|看不見的小精靈，要怎麼抓？|How do you catch a fairy you can't see?
 o|灑麵粉|Throw flour about
 a|happy|灑了會看得到，可是抓不住。阿索的辦法更黏。|Then you'd see her, but you couldn't hold her. Aso's idea was stickier.
+a|surprised|她叫阿南西做一個黏黏的娃娃。|She told Anansi to make a sticky doll.
 o|做一個黏黏的娃娃|Make a sticky doll
 a|surprised|你跟阿索想的一樣！|You think just like Aso!
 o|叫她的名字|Call her name
 a|happy|叫了她會應，可是還是看不見。阿索想的是，讓她自己黏上來。|She'd answer, but you still couldn't see her. Aso's idea was to make her stick to something.
+a|surprised|她叫阿南西做一個黏黏的娃娃。|She told Anansi to make a sticky doll.
 q|end
 r
 a|happy|娃娃是樹膠做的，旁邊放一碗山藥泥。小精靈吃完，說了謝謝。|The doll was made of gum, with a bowl of mashed yam beside it. The fairy ate it up, and said thank you.

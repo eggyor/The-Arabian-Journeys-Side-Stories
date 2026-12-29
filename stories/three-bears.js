@@ -115,6 +115,7 @@ a|happy|熊的家具，說不定會喔。可是這張沒有。|With bears' furni
 q|end
 r
 a|surprised|啪！椅子底掉了，那個人坐在地上。|Crack! The bottom fell out of the chair, and down they went on the floor.
+a|idle|那張是小小熊的椅子，做得小小的。那個人還一直搖。|It was the little bear's chair, and it wasn't made for that. And they would keep rocking.
 a|idle|那個人站起來，罵了椅子一句，就上樓去了。|They got up, said something rude to the chair, and went upstairs.
 a|sad|如果是我寫，會有人把那張椅子扶起來。|If I were writing it, somebody would have stood that chair up again.
 @nadir

@@ -78,10 +78,12 @@ a|idle|天鵝拍拍翅膀，往南邊飛。那裡有另外一個國家。|The sw
 q|天鵝要幫他做什麼？|What's the swan going to do for him?
 o|帶一袋金子回來|Bring him a bag of gold
 a|happy|金子？牠自己就是金色的。不過那羅不缺金子。|Gold? It's gold already. But Nala isn't short of that.
+a|surprised|牠要去跟一位公主說他有多好。牠是一隻媒人天鵝。|It was going to tell a princess how nice he was. It's a matchmaking swan.
 o|去跟一位公主說他有多好|Tell a princess how nice he is
 a|surprised|跟公主說他好，對了！牠是一隻媒人天鵝。|Telling a princess is right! It's a matchmaking swan.
 o|教他怎麼飛|Teach him to fly
 a|happy|教他飛！我也想學。可是牠覺得，那羅缺的是別的東西。|Flying! I'd like to learn, too. But the swan thought that he needed something else.
+a|surprised|牠要去跟一位公主說他有多好。牠是一隻媒人天鵝。|It was going to tell a princess how nice he was. It's a matchmaking swan.
 q|end
 r
 a|happy|天鵝對達摩衍蒂公主說：「有個人叫那羅，抓到我又放了我。」|The swan said to Princess Damayanti, "There's a man called Nala. He caught me, and then he let me go."
@@ -119,8 +121,10 @@ o|幫他們向公主求婚|Ask the princess for them
 a|surprised|向公主求婚……對了。他們也想娶她。|Ask the princess… That's right. They want to marry her, too.
 o|幫他們做一頓飯|Cook them a dinner
 a|happy|做飯的話，那羅會很高興。他菜做得好好。可惜不是。|He'd have loved that. He's a wonderful cook. It wasn't that, though.
+a|surprised|四位神要他去幫他們求婚。他們也想娶那位公主。|They wanted him to propose for them. They all hoped to marry the princess, too.
 o|幫他們看著馬車|Mind their chariot
 a|happy|看馬車他也會。他最懂馬了。可惜沒有那麼簡單。|He could do that, too. Nobody knows horses like he does. But it wasn't that easy.
+a|surprised|四位神要他去幫他們求婚。他們也想娶那位公主。|They wanted him to propose for them. They all hoped to marry the princess, too.
 q|end
 @nadir
 g|nervous|他先答應才問！！順序錯了！！|He said yes before he asked!! That's the wrong way round!!
@@ -156,8 +160,10 @@ a|sad|他一個字都沒有漏掉。連神有多好，他都老實說了。|He d
 q|公主怎麼回答？|What did the princess say?
 o|「那我選水神」|"I'll have the god of water"
 a|happy|選水神的話，故事就到這裡了。她搖搖頭。|Then the story would stop right here. No, she shook her head.
+a|surprised|她說：「我選你。」她喜歡的，是連這種話都老實說的那羅。|"I choose you," she said. What she loved was a man who'd be honest even about this.
 o|「你走，我不要見你」|"Go away. I won't see you"
 a|happy|她有一點生氣，可是沒有叫他走。她看得出來，他說得好難過。|She was a little cross, but she didn't send him away. She could see how hard it was for him.
+a|surprised|她說：「我選你。」她喜歡的，是連這種話都老實說的那羅。|"I choose you," she said. What she loved was a man who'd be honest even about this.
 o|「我選你」|"I choose you"
 a|surprised|「我選你」，對了！她說得好直接。|"I choose you" is right! She came straight out with it.
 q|end
@@ -194,10 +200,12 @@ a|idle|老人說過，神跟人有地方不一樣。可是她一個都看不到�
 q|如果是你，你會怎麼找？|How would you find him?
 o|問只有他知道的事|Ask something only he knows
 a|happy|問只有他知道的事，好聰明！可惜他們只見過一次，神也都聽到了。|Asking something only he knows is clever! But they'd only met once, and the gods had heard all of it.
+a|surprised|線索都在神手上。所以她說了真心話，請神幫忙。|Only the gods could give her a clue. So she spoke from the heart, and asked them.
 o|說真心話，請神幫忙|Speak from the heart, and ask the gods
 a|surprised|說真心話，請神幫忙……公主就是這樣做的。|Speak from the heart, and ask the gods… That's just what she did.
 o|隨便選一個，賭賭看|Choose one, and hope
 a|nervous|用賭的，五次裡面會錯四次。她不想賭。|If you guess, you're wrong four times out of five. She didn't want to risk it.
+a|surprised|線索都在神手上。所以她說了真心話，請神幫忙。|Only the gods could give her a clue. So she spoke from the heart, and asked them.
 q|end
 @nadir
 g|idle|五個一樣，沒有線索。這題現在是無解的。|They're all the same, and there aren't any clues. It can't be solved like this.
@@ -235,12 +243,15 @@ a|idle|第四個，腳沒有碰到地。第五個，衣服上一點灰塵都沒�
 q|哪一個是真的那羅？|Which one's the real Nala?
 o|沒有影子的|The one with no shadow
 a|happy|沒有影子的，好特別。可是人站在太陽下，都會有影子。|No shadow is certainly special. But people do have shadows, in the sun.
+a|surprised|要找會流汗、花會枯的那一個。只有人才會這樣。|The one to look for is the one who sweats, and whose flowers fade. Only people do that.
 o|都不眨眼的|The one who never blinks
 a|happy|都不眨眼的，好專心。可是人不眨眼，眼睛會好酸。|He's paying attention, isn't he? But if a person never blinked, his eyes would sting.
+a|surprised|要找會流汗、花會枯的那一個。只有人才會這樣。|The one to look for is the one who sweats, and whose flowers fade. Only people do that.
 o|流汗，花枯了的|The one with sweat and fading flowers
 a|surprised|花枯了的，對了！會流汗，會枯，就是人。|Fading flowers is right! He sweats, and things fade on him. He's a person.
 o|腳沒有碰到地的|The one whose feet don't touch the floor
 a|happy|腳沒有碰到地的，好輕。可是人都要踩在地上。|He's very light. But people have to stand on the ground.
+a|surprised|要找會流汗、花會枯的那一個。只有人才會這樣。|The one to look for is the one who sweats, and whose flowers fade. Only people do that.
 q|end
 @nadir
 g|happy|用刪的！沒影子不行，不眨眼不行，飄著不行，沒灰塵不行！|Cross them out! No shadow, no blinking, floating, no dust!
@@ -340,10 +351,12 @@ a|surprised|有人說：「這個人不用點火，就有火。鍋子空了，�
 q|達摩衍蒂想確定是不是他。她先要了什麼？|She wanted to be sure that it was him. What did she ask for first?
 o|他的一根頭髮|One of his hairs
 a|happy|頭髮也變了，看不出來。她要的是一口他煮的菜。|His hair had changed, too. No, what she asked for was a mouthful of his cooking.
+a|surprised|臉會變，頭髮會變，煮出來的味道不會變。|A face can change, and so can hair. The way he cooks can't.
 o|一口他煮的菜|A mouthful of his cooking
 a|surprised|他煮的菜，對了！臉會變，味道不會。|His cooking is right! A face can change, but not that taste.
 o|他寫的字|Something he'd written
 a|happy|看字也是好辦法。她用的是更香的。她要了一口他煮的菜。|That's a good idea, too. Hers smelled nicer. She asked for a mouthful of his cooking.
+a|surprised|臉會變，頭髮會變，煮出來的味道不會變。|A face can change, and so can hair. The way he cooks can't.
 q|end
 r
 a|sad|她吃一口就哭了。她叫孩子過去，馬車夫抱著他們，也哭了。|She took one bite, and began to cry. She sent the children to him. The coachman held them, and he cried, too.
@@ -409,10 +422,12 @@ a|surprised|這時候，有人去天上，把四位神的太太都請來了。|A
 q|四位太太走進大廳，看到五個那羅。然後呢？|The four wives walked in, and saw five Nalas. What happened?
 o|她們也認不出來|They couldn't tell, either
 a|happy|認不出來？太太怎麼可能認不出來。她們馬上就看著那四個人。|Not tell? Of course they could. They looked straight at the right four.
+a|happy|每天都在看的人，不用找影子，也知道是哪一個。|When you see somebody every day, you don't need to look for a shadow.
 o|她們馬上認出來了|They knew them at once
 a|surprised|馬上認出來，對了。太太不用看影子。|At once is right. A wife doesn't need to look for a shadow.
 o|她們也變成公主|They turned into the princess
 a|happy|變成五個公主！那就更亂了！可惜沒有。她們馬上認出自己的先生。|Five princesses! That'd be a muddle! No, they knew their own husbands at once.
+a|happy|每天都在看的人，不用找影子，也知道是哪一個。|When you see somebody every day, you don't need to look for a shadow.
 q|end
 r
 a|nervous|四位神不吵了。大廳裡，忽然只剩一個那羅。|The quarrel stopped. And all at once, there was only one Nala in the hall.

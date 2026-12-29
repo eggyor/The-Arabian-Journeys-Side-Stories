@@ -112,6 +112,7 @@ g|happy|真的嗎？！那我可以加分嗎？！|Really?! Do I get extra point
 @then
 r
 a|idle|妹妹說：「雷聲比號角還響。」|"Thunder's louder than a horn," said the youngest.
+a|idle|號角只有一個村子聽得到。打雷的話，山的那一邊也聽得到。|One village can hear a horn. But thunder, they hear on the far side of the hills.
 a|happy|騎士點點頭。外面剛好打了一聲雷。|The knight nodded. Just then there was a clap of thunder outside.
 
 # 2
@@ -152,6 +153,7 @@ g|nervous|那個真的會刺到背上。|You can feel it right between your shou
 @then
 r
 a|idle|妹妹說：「餓比刺還尖。」她一直看著那碗湯。|"Hunger's sharper than a thorn," said the youngest. She was looking at the bowl of soup.
+a|idle|刺是從外面刺你。肚子餓的時候，是從裡面刺的。|A thorn pricks you from outside. Hunger pricks you from inside.
 a|idle|騎士也看了那碗湯一眼。他說：「你說對了。」|The knight glanced at it, too. "Right again," he said.
 
 # 3
@@ -193,6 +195,7 @@ g|happy|這題是我的！誰都不可以跟我搶！|This one's mine! Nobody el
 @then
 r
 a|idle|妹妹說：「愛比路還長。」|"Love's longer than the road," said the youngest.
+a|idle|路再長，也會走到底。喜歡一個人，是找不到底的。|However long a road is, it stops somewhere. Loving someone doesn't.
 a|surprised|騎士這次沒有馬上說話。過了一會兒，才說：「也對。」|This time the knight didn't answer at once. "That's right, too," he said after a while.
 
 # 4
@@ -272,6 +275,7 @@ g|idle|他是誰嘛……長得高，牙齒白，靴子又乾淨。太好了，�
 @then
 r
 a|idle|妹妹說：「地獄比海還深。」|"Hell's deeper than the sea," said the youngest.
+a|idle|海再深，也有一個底。歌裡的人覺得，那個地方沒有。|However deep the sea is, it has a floor. The people who sang this thought that the other place hadn't.
 a|surprised|蠟燭的火跳了一下。騎士站了起來。|The candle flame jumped. The knight got to his feet.
 
 # fork
@@ -406,8 +410,10 @@ a|surprised|妹妹想了又想。前面每一題，裡面都有答案。這一�
 q|做得出沒有針線的衣服嗎？|Can you make a shirt with no needlework?
 o|用蜘蛛網|Out of spider's web
 a|happy|好漂亮。可是那是蜘蛛做的，騎士不會算你做的。|How pretty. But the knight would say that the spider made it, and not you.
+a|surprised|這種題目，做什麼他都能挑毛病。所以她不做，換她出題。|Whatever you made, he'd find something wrong with it. So she didn't. She set him one instead.
 o|用一整片大葉子|Out of one big leaf
 a|happy|沒有接縫！可是騎士會嫌它是葉子，不是衣服。|No seams! But then he'd say that it's a leaf, and not a shirt.
+a|surprised|這種題目，做什麼他都能挑毛病。所以她不做，換她出題。|Whatever you made, he'd find something wrong with it. So she didn't. She set him one instead.
 o|換我出題給他|Set him one instead
 a|happy|……你好會。她就是這樣做的。|…Oh, you're good. That's just what she did.
 q|end

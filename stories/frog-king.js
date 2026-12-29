@@ -106,10 +106,12 @@ a|idle|公主說：「我的金球掉下去了。你要是撈上來，我什麼�
 q|青蛙會要什麼？|What will the frog ask for?
 o|公主的王冠|Her crown
 a|idle|王冠啊。青蛙戴起來會掉到脖子上。他沒有要。|Her crown. It'd slip down round his neck. He didn't want it.
+a|idle|他在井裡一個人住了好久。他想要的，是有人當他的朋友。|He'd lived all alone in that well for so long. What he wanted was a friend.
 o|當她的朋友|To be her friend
 a|surprised|對了！你怎麼知道他一個人很無聊？|That's right! How did you know he was lonely?
 o|好多好多蒼蠅|Lots and lots of flies
 a|happy|他應該要考慮一下的。可是他沒有要。|He ought to have thought about that. But he didn't ask for them.
+a|idle|他在井裡一個人住了好久。他想要的，是有人當他的朋友。|He'd lived all alone in that well for so long. What he wanted was a friend.
 q|end
 r
 a|idle|青蛙說：「我不要珠寶，也不要衣服。」|"I don't want your jewels," said the frog, "or your clothes."

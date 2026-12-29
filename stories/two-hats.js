@@ -220,11 +220,14 @@ a|idle|兩個朋友馬上抬頭看。這次一定要看清楚！|Up went both th
 q|你站的地方跟早上一樣。你會看到什麼顏色？|You're standing where you stood this morning. What colour do you see?
 o|跟早上一樣的顏色|The same as this morning
 a|happy|跟早上一樣？再想想看。他轉身走回來，帽子也跟著他轉過去了喔。|The same? Think again. He's turned round to come back, and so has his hat.
+a|surprised|左邊的顏色到了右邊。所以你會看到另一種顏色。|What was on the left is on the right now. So you see the other colour.
 o|跟早上不一樣的顏色|Not the same as this morning
 a|surprised|不一樣，對了！他轉身，帽子也跟著轉。左邊的變成右邊的了。|Not the same is right! He turned round, and so did the hat. The left side's on the right now.
 o|兩種顏色都看到|Both colours
 a|happy|兩種都看到就好了！可惜他走在正中間，還是只看得到一邊。|If only! But he's right in the middle, so you can still see just one side.
+a|surprised|而且他轉身了，帽子也跟著轉。所以你會看到另一種顏色。|And he's turned round, and so has his hat. So you see the other colour.
 q|end
+r
 @nadir
 g|happy|轉身！他轉身，帽子也轉！我用手試一下！|He turned round, so the hat did, too! Let me try it with my hands!
 g|surprised|啊！那兩個人都會看到對方說的那個顏色！|Oh! Then they'll each see the colour that the other one said!
@@ -241,10 +244,9 @@ g|idle|可是他們兩個都沒有動。|But the two of them haven't moved.
 g|surprised|我知道！小驢子去河邊，我看到牠這邊有泥巴！回來就看不到了！|I know this one! On the way to the river, I can see the muddy side of a donkey! On the way back, I can't!
 g|happy|因為牠轉過去了！我每次都少刷一邊！|Because it's turned round! I always miss that side when I'm brushing!
 @shirin
-g|happy|太好了，再看一次就知道誰對了！|Good, now they can look again, and see who was right!
+g|happy|太好了，這樣他們兩個就會和好了！|Oh good, now the two of them can make up!
 g|nervous|……不對，你在笑。你笑的時候都有事。|…No, wait. You're smiling. When you smile like that, there's a catch.
 @then
-r
 a|surprised|阿德說：「對不起，是黑的！」歐拉說：「不，你對，是紅的！」|"I'm sorry! It's black!" said Ade. "No, you were right!" said Ola. "It's red!"
 a|angry|然後他們又吵起來了。這次，兩個人說的剛好反過來。|And off they went again. Only this time, they'd changed places.
 

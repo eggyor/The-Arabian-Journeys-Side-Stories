@@ -80,10 +80,12 @@ a|idle|鳥兒心軟了。可是他沒有翅膀。|The birds felt sorry for him. 
 q|烏龜要怎麼上天？|How does Tortoise get up to the sky?
 o|抓著老鷹的腳|Hold on to an eagle's feet
 a|happy|抓著老鷹上去，希臘的烏龜就是這樣！不過這一隻不是。|Holding on to an eagle is how the Greek tortoise did it! But not this one.
+a|surprised|他跟每隻鳥借一根羽毛。只少一根，誰都不會捨不得。|He borrowed one feather from each bird. It was only one, so nobody minded.
 o|跟每隻鳥借一根羽毛|Borrow a feather from every bird
 a|surprised|一隻借一根，對了！這樣誰都不會捨不得。|One feather from each is right! That way, nobody minds.
 o|爬一座很高的山|Climb a very high mountain
 a|happy|用爬的話，等他到了，大餐早就吃完了。|If he'd climbed, the feast would have been over long before he got there.
+a|surprised|他跟每隻鳥借一根羽毛。只少一根，誰都不會捨不得。|He borrowed one feather from each bird. It was only one, so nobody minded.
 q|end
 r
 a|happy|他用一根一根借來的羽毛，做了兩隻好大的翅膀，什麼顏色都有。|He made two great wings out of borrowed feathers. They had every colour in them.
@@ -194,8 +196,10 @@ a|idle|鳥兒看著他，全部沒有說話。然後鸚鵡走過來了。|The bi
 q|鳥兒做了什麼？|What did the birds do?
 o|一起罵他|They all shouted at him
 a|happy|用罵的，他一定罵得贏。鳥兒這次沒有要跟他比嘴巴。|He'd have won a shouting match. This time they weren't going to use words.
+a|surprised|鳥兒把自己的羽毛拿回來了。沒有羽毛，他就飛不了。|They took back their own feathers. Without them, he couldn't fly.
 o|把他關在天上|They locked him up in the sky
 a|happy|不用關。只要做一件小事，他自己就走不了了。|They didn't need to. One small thing, and he couldn't go anywhere.
+a|surprised|鳥兒把自己的羽毛拿回來了。沒有羽毛，他就飛不了。|They took back their own feathers. Without them, he couldn't fly.
 o|把羽毛拿回來|They took back their feathers
 a|surprised|拿回羽毛，對了。本來就是借的。|Took them back is right. They'd only lent them.
 q|end

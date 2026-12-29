@@ -81,10 +81,12 @@ a|nervous|國王又說：「答不出來，全村要罰錢。」|"If you can't t
 q|怎麼知道哪一頭是樹根？|How can you find the root end?
 o|聞聞看|Smell it
 a|happy|聞聞看！兩頭都是木頭的味道。村子裡的狗倒是很高興。|Smell it! Both ends smell of wood. The village dogs were pleased, though.
+a|surprised|大藥把木棍放進水裡。靠近樹根的那頭比較重，會先沉下去。|He put it in water. The wood's heavier near the root, so that end sinks first.
 o|放進水裡|Put it in water
 a|surprised|放進水裡，對了！靠近樹根的那一頭比較重，會先沉下去。|Put it in water is right! The wood's heavier near the root, so that end sinks first.
 o|數數看有幾圈|Count the rings
 a|happy|數年輪！好聰明，可是國王叫人磨得太光滑，看不清楚了。|Count the rings! That's clever. But the king had it polished so smooth that you couldn't see them.
+a|surprised|大藥把木棍放進水裡。靠近樹根的那頭比較重，會先沉下去。|He put it in water. The wood's heavier near the root, so that end sinks first.
 q|end
 r
 a|idle|國王看到答案，好高興。賽那迦說：「小事不算。再等等。」|They sent the answer back. The king was delighted. "That's nothing much," said Senaka. "Let's wait."
@@ -119,8 +121,10 @@ a|sad|如果是我寫，會先寫那條舊的線。它在裡面陪了寶石好�
 q|大藥怎麼把線穿過去？|How does he get the thread through?
 o|用很細很細的針|With a very, very fine needle
 a|happy|針是直的，洞彎了八次。走到第一個彎，就卡住了。|A needle's straight, and the hole has eight bends. It'd get stuck at the first one.
+a|surprised|要找一個自己會轉彎，又喜歡蜂蜜的。大藥找了螞蟻。|He needed something that can turn corners, and likes honey. So he found an ant.
 o|用蜂蜜把線變硬|He stiffens the thread with honey
 a|happy|把線變硬！可是硬了就不會轉彎。蜂蜜不是給線用的。|Stiffen it! But then it couldn't go round the bends. The honey isn't for the thread.
+a|surprised|要找一個自己會轉彎，又喜歡蜂蜜的。大藥找了螞蟻。|He needed something that can turn corners, and likes honey. So he found an ant.
 o|請螞蟻幫忙|He gets help from the ants
 a|surprised|螞蟻，對了！洞再彎，螞蟻也走得過去。|Ants is right! However much it bends, an ant can walk it.
 q|end
@@ -160,8 +164,10 @@ o|去宮裡哭：「我爸爸要生了！」|Go and cry, "My father's having a b
 a|surprised|「我爸爸要生了」，對了！你怎麼這麼會想！|"My father's having a baby" is right! How did you come up with that?
 o|哭到國王心軟|Cry till the king gives in
 a|happy|哭到心軟，也許有用。可是大藥想讓國王自己說出答案。|That might work. But he wanted the king to say the answer himself.
+a|surprised|他要那個人去宮裡哭：「我爸爸要生了！」|So the man was to go and wail, "My father's having a baby!"
 o|假裝是小牛|Pretend to be the calf
 a|happy|假裝是小牛！我好想看。可惜不是。|Pretend to be the calf! I'd love to see that. It isn't it, though.
+a|surprised|他要哭「我爸爸要生了」。這樣，國王就會自己說出答案。|He was to wail, "My father's having a baby!" Then the king would say the answer himself.
 q|end
 r
 a|happy|那個人在宮門口大哭：「我爸爸生了七天，還生不出來！」|The man stood wailing at the palace gate. "My father's been in labour for seven days!"
@@ -198,10 +204,12 @@ a|happy|這一題，跟公牛那題有一點像。你也可以自己想出來。
 q|你要怎麼回答國王？|What will you say to the king?
 o|「加一點水，試試看」|"We'll add some water, and try"
 a|happy|加水！搓得出一小段，一曬乾又散了。國王等著看大家忙呢。|Add water! You'd get a bit of rope, and then it'd dry, and fall to bits. The king's waiting to see them try.
+a|surprised|所以要反過來，請國王先給大家看一段舊的。他也拿不出來。|So you turn it round. Ask the king for a bit of the old one. He hasn't got it, either.
 o|「請先給我們看一段舊的」|"Please send us a bit of the old one"
 a|surprised|「給我們看一段舊的」，對了！你已經學會他的辦法了！|"A bit of the old one" is right! You've learned how he does it!
 o|「沙子做不了繩子」|"You can't make rope out of sand"
 a|happy|老實說！也沒有錯。只是國王會說：「那就罰錢。」|That's honest, and it's true. But the king would only say, "Then you're fined."
+a|surprised|所以要反過來，請國王先給大家看一段舊的。他也拿不出來。|So you turn it round. Ask the king for a bit of the old one. He hasn't got it, either.
 q|end
 @nadir
 g|happy|我懂了！題目自己有洞！要從洞裡面把題目推回去！|I get it! There's a hole in the question! You've got to push it back out through the hole!
@@ -237,8 +245,10 @@ a|idle|大藥蹲下來看水，再抬起頭。湖邊有一棵好高的棕櫚樹�
 q|寶石在哪裡？|Where's the jewel?
 o|在魚的肚子裡|Inside a fish
 a|happy|在魚肚子裡！那魚會發光了。可是湖水舀乾的時候，沒有看到魚呀。|Inside a fish! It'd glow! But when they emptied the lake, there wasn't a fish to be seen.
+a|surprised|水沒了，寶石就沒了。那只是影子，真的在樹上。|No water, no jewel. So it was only a reflection. The real one was up in the tree.
 o|在更深的泥巴裡|Deeper down in the mud
 a|happy|賽那迦也這樣想，所以他還要再挖一天。|That's what Senaka thought. He was going to dig for another day.
+a|surprised|水沒了，寶石就沒了。那只是影子，真的在樹上。|No water, no jewel. So it was only a reflection. The real one was up in the tree.
 o|在樹上|Up in the tree
 a|surprised|在樹上，對了！湖裡的，只是它的影子。|Up in the tree is right! What they saw in the lake was only its reflection.
 q|end

@@ -81,10 +81,12 @@ a|idle|他們問她：「這裡有船嗎？」她說：「明天早上才有。�
 q|三個人說了什麼？|What did the three of them say?
 o|「那就等明天」|"We'll wait till tomorrow, then"
 a|happy|「等明天」！要是他們這麼聽話，就沒有今天的故事了。|"Wait till tomorrow!" If they were that sensible, there'd be no story.
+a|surprised|他們三個一起說：「我們誰需要船啊！」下巴都抬得好高。|"Who needs a boat!" they all said together, with their chins in the air.
 o|「我們誰需要船啊」|"Who needs a boat"
 a|surprised|「誰需要船啊」！對了，三個人一起說的，下巴都抬得好高。|"Who needs a boat!" That's right. They all said it together, with their chins in the air.
 o|「婆婆，我揹你過去」|"Let me carry you over, Grandmother"
 a|happy|「我揹你」！好乖。可惜他們三個，那時候都沒有想到。|"Let me carry you!" That's kind. I'm afraid that it didn't occur to any of them.
+a|surprised|他們三個一起說：「我們誰需要船啊！」下巴都抬得好高。|"Who needs a boat!" they all said together, with their chins in the air.
 q|end
 r
 @nadir
@@ -119,8 +121,10 @@ o|河水分成兩邊|The river split in two
 a|surprised|分成兩邊，對了！中間露出一條乾乾的路。|In two is right! There was a dry path right down the middle.
 o|劍卡在河底的石頭上|The sword stuck in a rock
 a|happy|卡在石頭上！老婆婆也覺得會這樣，所以才把魚籃挪開。|Stuck in a rock! That's what the old woman expected, too. That's why she'd moved her basket.
+a|surprised|那一劍下去，河水分成兩邊，中間露出一條乾乾的路。|With that one stroke, the river split in two. There was a dry path right down the middle.
 o|他自己掉進水裡|He fell in
 a|happy|掉進水裡！我每次都希望是這個。可惜，他真的有兩下子。|He fell in! I always hope for that. But he really was rather good.
+a|surprised|那一劍下去，河水分成兩邊，中間露出一條乾乾的路。|With that one stroke, the river split in two. There was a dry path right down the middle.
 q|end
 @nadir
 g|surprised|劍砍水？！水沒有形狀，砍了會合起來啊！|You can't cut water! It hasn't got a shape, so it just closes up again!
@@ -156,11 +160,14 @@ a|surprised|最後，布的另一頭，輕輕落在對岸。|And at last the far
 q|接下來他怎麼做？|What did he do next?
 o|拉著布游過去|He swam across, holding it
 a|happy|游過去！那他何必帶布呢。不過他頭髮梳得好整齊，才不肯下水。|Swim! Then why bring the cloth? Besides, his hair was so nicely combed. He'd never have gone in the water.
+a|surprised|他把布當成橋。一步一步走在水上面，布連動都沒有動。|He used the cloth as a bridge. He walked over it, step by step, and it never even stirred.
 o|坐在布上面，等風吹|He sat on it, and waited for the wind
 a|happy|坐在上面等風！那就變成飛毯了。那個是我們這裡的故事。|Waited for the wind! That'd make it a flying carpet. Those are from our part of the world.
+a|surprised|他把布當成橋。一步一步走在水上面，布連動都沒有動。|He used the cloth as a bridge. He walked over it, step by step, and it never even stirred.
 o|把布當成橋，走過去|He used it as a bridge, and walked over
 a|surprised|當成橋，對了！他一步一步，走在水上面，布連動都沒有動。|A bridge is right! He walked over the water, step by step, and the cloth never even stirred.
 q|end
+r
 @nadir
 g|surprised|布是軟的！軟的東西不能當橋！除非兩邊拉得好緊好緊！|Cloth's soft! You can't make a bridge out of it! Unless you pull it very, very tight!
 g|idle|可是對岸沒有人拉啊……用劍的那個有幫忙嗎？|But there's nobody to pull it at the other end… Did the one with the sword help?
@@ -180,7 +187,6 @@ g|nervous|可是鞋子會不會把布踩髒……|But won't his shoes make it di
 g|happy|「不錯，不過好大聲喔」！這個人講話好壞！我喜歡！|"Not bad, rather noisy"! What a cheeky thing to say! I like him!
 g|idle|頭髮還梳得好整齊。我改投這一個。|And his hair's so tidy. I'm switching to this one.
 @then
-r
 a|happy|到了對岸，他一拉，布就全部捲回來了，乾乾淨淨。|On the far side he gave a tug, and the cloth came rolling back to him, as clean as ever.
 
 # 4
@@ -194,11 +200,14 @@ a|happy|對岸兩個人笑他：「你要把箭送給樹喔？」|"Are you givin
 q|他在瞄什麼？|What was he aiming at?
 o|樹上的果子|The fruit on the tree
 a|happy|果子！他可能真的餓了。不過他瞄的是一個更小的東西。|The fruit! He may well have been hungry. But he was aiming at something smaller.
+a|surprised|是第一支箭的尾巴。一支插著一支，就會慢慢往回長。|It was the tail of the first arrow. If each one sticks in the last, the line grows back towards him.
 o|第一支箭的尾巴|The tail of the first arrow
 a|surprised|箭的尾巴，對了！一支插著一支，慢慢往回長。|The tail of the first is right! Each one stuck in the end of the last, and the line grew back towards him.
 o|對岸那兩個人的帽子|The other two's hats
 a|happy|他們的帽子！他一定有想過。不過他瞄的，是第一支箭的尾巴。|Their hats! I'm sure he thought about it. But he was aiming at the tail of the first arrow.
+a|surprised|一支插著一支，慢慢往回長，就會長到他這一邊。|If each one sticks in the last, the line grows back, bit by bit, till it reaches him.
 q|end
+r
 @nadir
 g|surprised|箭的尾巴那麼小！還隔著一條河！誤差要小到看不見！|The tail of an arrow's tiny! And it's across a river! He'd have to be off by nothing at all!
 g|happy|這個最難！難度完全不一樣！|This is the hardest one! It's on another level!
@@ -219,7 +228,6 @@ g|happy|抓頭了！他抓頭了！好可愛！我又改投這一個！|He scrat
 a|happy|你一共投了三個。|That makes three of them.
 g|happy|對，三個都是我的！|Yes, and they're all mine!
 @then
-r
 a|idle|他一支接一支，射到太陽下山，手都抬不起來了。|He shot arrow after arrow, till the sun went down, and he could hardly lift his arms.
 a|surprised|河上出現了一座箭做的橋。|And there, over the river, was a bridge made of arrows.
 
@@ -234,8 +242,10 @@ a|idle|用布的說：「那就請婆婆來說吧。」他們一起回頭看河�
 q|老婆婆在哪裡？|Where was the old woman?
 o|還坐在對岸|Still sitting on the other side
 a|happy|還在對岸？她本來在的。可是他們吵得太大聲，她也想過來聽。|Still over there? She had been. But they were so loud that she wanted to come and listen.
+a|surprised|你看，她已經站在他們後面了，魚籃也帶過來了。|Look, there she was, right behind them. And she'd brought her fish.
 o|回家了|Gone home
 a|happy|回家了！吵成這樣，我也會想回家。不過她今天，還有魚要賣。|Gone home! I would, with that noise. But she had her fish to sell.
+a|surprised|你看，她已經站在他們後面了，魚籃也帶過來了。|Look, there she was, right behind them. And she'd brought her fish.
 o|已經站在他們後面|Right behind them
 a|surprised|就在後面，對了！魚籃也帶過來了。|Right behind them! And she'd brought her fish.
 q|end

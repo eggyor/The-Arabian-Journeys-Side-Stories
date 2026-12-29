@@ -79,10 +79,12 @@ a|happy|鹿說：「上來吧，坐在我背上！」|"Get on my back!" said the
 q|鹿要怎麼讓他變有錢？|How's the deer going to make him rich?
 o|帶他去挖金子|Take him to dig for gold
 a|happy|挖金子！他也以為是這樣，坐在鹿背上，一路都在笑。|Gold! That's what he thought, too. He smiled all the way.
+a|nervous|牠是要載他到很遠的地方，然後丟下來。為什麼，要最後才知道。|She was going to take him far away, and drop him. We won't find out why till the end.
 o|載他到遠遠的地方，丟下來|Carry him far away, and drop him
 a|surprised|丟下來……對了。你怎麼會想到這麼壞的？|Drop him… That's right. How did you think of something so mean?
 o|送他一對鹿角|Give him her antlers
 a|happy|鹿角可以賣錢！可惜，鹿想的不是這個。|You can sell antlers! But that wasn't what she had in mind.
+a|nervous|牠是要載他到很遠的地方，然後丟下來。為什麼，要最後才知道。|She was going to take him far away, and drop him. We won't find out why till the end.
 q|end
 r
 a|idle|鹿跑了一整天，到了一座大城外面。|She ran all day, till they came to a great city.
@@ -118,8 +120,10 @@ a|sad|如果是我寫，會先寫那塊地。本來什麼都沒有，後來養�
 q|負鼠晚上去做什麼了？|What did the possum do that night?
 o|幫他澆水|It watered his plants
 a|happy|幫他澆水！好貼心。可是負鼠覺得，這樣太慢了。|Watered them! How kind. But the possum thought that'd take too long.
+a|surprised|牠是去偷可樂果的。那在那裡，跟錢一樣好用。|It went to steal kola nuts. You can spend those like money there.
 o|去跟國王說他的好話|It told the king how nice he was
 a|happy|去見國王！沒有錯，牠真的去了王宮。只是沒有去說話。|To the king! It did go to the palace. But not to talk.
+a|surprised|牠是去偷可樂果的。那在那裡，跟錢一樣好用。|It went to steal kola nuts. You can spend those like money there.
 o|去王宮偷東西給他|It stole things for him from the palace
 a|surprised|去偷，對了！國王有好多可樂果。那在那裡，跟錢一樣好用。|Stealing is right! The king's storeroom was full of kola nuts. You can spend those like money there.
 q|end
@@ -194,13 +198,15 @@ a|sad|我總會想到那個孩子。他什麼都沒有做，只是在睡覺。|I
 q|蛇帶了什麼來？|What did the snake bring?
 o|牢房的鑰匙|The key to his cell
 a|happy|鑰匙！打開門就能跑了。可是跑掉的人，一輩子都是小偷。|The key! He could've run away. But then he'd have been a thief for the rest of his life.
+a|surprised|牠帶的是能治好王子的藥草。他救了王子，國王才會放他走。|She'd brought a herb to cure the prince. If the man saved him, the king would let him go.
 o|能治好王子的藥草|A herb to cure the prince
 a|surprised|藥草，對了！蛇說：「跟他們說，你會治。」|A herb is right! "Tell them that you can cure him," said the snake.
 o|兩隻老鼠，還給他|Two rats, to pay him back
 a|happy|還他老鼠！好有禮貌。可是這次，牠帶的是更有用的。|Two rats! How polite. But this time she'd brought something more useful.
+a|surprised|牠帶的是能治好王子的藥草。他救了王子，國王才會放他走。|She'd brought a herb to cure the prince. If the man saved him, the king would let him go.
 q|end
 @nadir
-g|surprised|等一下，牠先咬人，再送藥？！那是牠自己做出來的問題！|Wait, she bit him, and then she brought the cure?! She made the problem herself!
+g|surprised|等一下，牠先咬人，再回來幫忙？！那是牠自己做出來的問題！|Wait, first she bites somebody, and then she comes to help?! She made that problem herself!
 g|angry|這個不能算報恩！……可以算嗎？|That can't count as a thank-you! …Can it?
 @ahd
 g|angry|咬小孩。不可以。|She bit a child. That's not allowed.
