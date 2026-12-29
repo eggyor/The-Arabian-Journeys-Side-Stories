@@ -126,7 +126,7 @@ s|cave-dusk
 a|idle|你走進第三個門。門關上了。|You go in by the third door. It closes behind you.
 g|idle|先不動。等眼睛習慣，聽聲音。|I don't move. I let my eyes get used to it, and I listen.
 a|surprised|……你好有經驗。|…You've done this before.
-g|idle|晚上工作都是這樣。|You always do that when you work at night.
+g|idle|半夜起來倒水，都是這樣。|I do it whenever I get up in the night for some water.
 a|idle|等了好久，還是什麼都看不到。你伸出手。|You wait for a good while, and you still can't see a thing. You put out your hand.
 a|idle|你摸到一根硬硬的東西。好滑。|You feel something hard. It's very smooth.
 g|idle|直的嗎？|Is it straight?
