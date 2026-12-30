@@ -9,7 +9,7 @@ TEA.stories.push({
   heading: '小小的怪事（{a}／{b}）|Small odd things ({a} of {b})',
   title: '越來越小的島|The Shrinking Island',
   blurb: '有一座島，一天比一天小。最強壯的人划船找了好多天，什麼都沒有找到。可是島上有六個人，各看到一件小小的怪事。|There\'s an island that gets smaller every day. The strongest men have been out in their canoes for days, and they\'ve found nothing. But six people on the island have each noticed some small, odd thing.',
-  region: 'other', place: '關島|Guam',
+  region: 'pacific', place: '關島|Guam',
   veil: {
     origin: '關島查莫洛人的老故事，說明這座島的中間為什麼那麼細。一九五一年已經寫進書裡，現在島上的小孩也都聽過。|An old story of the CHamoru people of Guam. It tells why the island\'s so narrow in the middle. It was in a book by 1951, and children on the island still grow up with it.',
     history: '每一本書寫的都不太一樣，連水果都不同，有的寫檸檬，有的寫橘子。半夜會跳的碗、會動的泉水，是 Ariadne 加的。島是怎麼得救的，要等有人聽完結局，才會寫在這裡。|No two books tell it the same way. They can\'t even agree on the fruit. Some say lemons, and some say oranges. The bowls that jump at night and the spring that moves are Ariadne\'s. How the island was saved will be written here once somebody has heard the ending.'

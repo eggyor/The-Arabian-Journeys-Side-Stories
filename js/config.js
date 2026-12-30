@@ -14,7 +14,8 @@ window.TEA = {
   /* 故事的地區,順序就是故事集裡的順序。要加新的地區就加在這裡。 */
   regions: {
     arab: '阿拉伯與波斯|Arabia and Persia', southasia: '南亞|South Asia', eastasia: '東亞|East Asia', europe: '歐洲|Europe',
-    africa: '非洲|Africa', other: '更遠的地方|Farther away', world: '世界各地|All over the world'
+    africa: '非洲|Africa', america: '美洲|The Americas', pacific: '太平洋群島|The Pacific Islands',
+    other: '更遠的地方|Farther away', world: '世界各地|All over the world'
   },
   /* tall = 身高,從頭頂量到鞋底,以 Ariadne 為 1 */
   cast: {

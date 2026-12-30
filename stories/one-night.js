@@ -7,7 +7,7 @@ TEA.stories.push({
   id: 'one-night',
   title: '一個晚上的工人|The Workers of a Single Night',
   blurb: '島上有一群小小的工人，什麼都蓋得出來。他們只做一個晚上，而且不可以看。工錢呢？一人一隻蝦。|There are some very small workers on the island, and they can build anything. They\'ll only work for one night, and nobody\'s allowed to look. And their wages? One shrimp each.',
-  region: 'other', place: '夏威夷|Hawaii',
+  region: 'pacific', place: '夏威夷|Hawaii',
   origin: '夏威夷考艾島的傳說。島上真的有一個大魚池，牆有八百多公尺長，還有一條用石頭砌得很整齊的水溝。大家都說，那是梅內胡內人一個晚上蓋好的。十九世紀的報紙寫過他們，一九〇七年又收進一本英文的故事集。|Legends of the island of Kauai, in Hawaii. There really is a great fishpond there, with a wall over 800 metres long, and a watercourse of neatly cut stone. People say that the Menehune built them in a night. They were in the newspapers in the nineteenth century, and in a book of tales in 1907.',
   history: '樹自己站起來、石頭手傳手、一人一隻蝦，本來是三個不同的故事，Ariadne 把它們接成一個。有人認為，梅內胡內人是更早來到島上的人，後來被趕進山裡，在故事裡越說越小，最後變成了小矮人。|The tree that stands up again, the stones passed from hand to hand, and the shrimp come from three different stories. Ariadne has joined them together. Some think that the Menehune were an earlier people of the islands, who were pushed back into the mountains. In the stories they grew smaller and smaller, till they were elves.',
   parts: ['海邊的牆', '站起來的樹', '三個條件', '石頭的隊伍', '門縫'],

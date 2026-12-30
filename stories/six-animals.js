@@ -10,7 +10,7 @@ TEA.stories.push({
   heading: '遇見的動物（{a}／{b}）|Animals met ({a} of {b})',
   title: '路上的六隻動物|Six Animals on the Road',
   blurb: '一位神穿著金色的衣服，從山上一路跑到海邊。他在找一個人。路上每遇到一隻動物，他都問：「她離我近不近？」|A god in golden clothes is running from the mountains to the sea. He\'s looking for someone. He asks every animal he meets the same thing. "Is she near?"',
-  region: 'other', place: '秘魯|Peru',
+  region: 'america', place: '秘魯|Peru',
   veil: {
     origin: '出自秘魯山區瓦羅奇里的一本古書，大約四百年前，用當地的克丘亞語寫成。那是少數用安地斯人自己的語言，把老故事記下來的書。|From an old book made in Huarochiri, in the mountains of Peru, about four hundred years ago. It\'s in Quechua. Very few books tell the old stories of the Andes in a language of the Andes.',
     history: '動物的順序，還有牠們得到什麼，都照書上寫的。當地人用這個故事說明，為什麼每種動物會是現在的樣子。Ariadne 拿掉了一段情節，也加了幾樣小東西。那位神在找誰，要等有人聽完結局，才會寫在這裡。|The animals come in the same order as in the book, and are given the same things. The story explains how each came to be as it is. Ariadne has left one part out, and put a few small things in. Who the god was looking for will be written here once somebody has heard the ending.'

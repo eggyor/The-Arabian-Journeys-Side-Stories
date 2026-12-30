@@ -5,7 +5,7 @@ TEA.stories.push({
   id: 'raven-light',
   title: '烏鴉偷光|Raven Steals the Light',
   blurb: '世界還是一片黑的時候，光都收在一個老人的盒子裡。烏鴉想出一個辦法：先當他的孫子。|When the world was still dark, an old man kept all the light in boxes. Raven thought of a way to get at it. First, he\'d have to become the old man\'s grandson.',
-  region: 'other', place: '北美洲西北岸|The Northwest Coast of America',
+  region: 'america', place: '北美洲西北岸|The Northwest Coast of America',
   origin: '北美洲西北岸許多民族都說的故事，特林吉特、海達、欽西安的人各有自己的版本。這裡主要依照特林吉特人的說法，一九〇四年在阿拉斯加的錫特卡和蘭格爾，由當地的長者講述，人類學家斯旺頓記下來。|Many peoples of the Northwest Coast tell this story. The Tlingit, the Haida and the Tsimshian each have their own versions. This one mostly follows the Tlingit, as told by elders at Sitka and Wrangell in Alaska in 1904, and written down by John Swanton.',
   history: '烏鴉在那裡不只是一隻鳥，他很聰明，愛惡作劇，也改變了世界。直到今天，族人還會說他的故事，把他刻在木柱和盒子上。烏鴉變黑的那一段，在老的記錄裡，是他另一次偷水時發生的，後來有人把兩件事說在一起。往北到育空河，光的主人換成一個鏟雪的人。|There, Raven isn\'t only a bird. He\'s clever, he loves a trick, and he changed the world. People still tell his stories, and carve him on poles and boxes. In the old records he turns black on a different day, when he was stealing water. Later tellers put the two together. Farther north, on the Yukon, the light belongs to a man who\'s shovelling snow.',
   parts: ['黑漆漆的世界', '青苔', '第一個盒子', '最後一個盒子', '屋頂的洞'],

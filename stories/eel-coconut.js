@@ -5,7 +5,7 @@ TEA.stories.push({
   id: 'eel-coconut',
   title: '鰻魚和椰子|The Eel and the Coconut',
   blurb: '女孩撿到一條小鰻魚，養著養著，牠長得比她還大。她害怕了，跑到哪裡，牠就跟到哪裡。牠到底想說什麼？|A girl finds a baby eel, and looks after it until it\'s bigger than she is. She\'s frightened, and she runs. Wherever she goes, it follows. What does it want to say?',
-  region: 'other', place: '玻里尼西亞|Polynesia',
+  region: 'pacific', place: '玻里尼西亞|Polynesia',
   origin: '南太平洋許多島嶼都有的故事，用來說明第一棵椰子樹是怎麼來的。女孩的名字每座島不太一樣，薩摩亞叫西娜，大溪地叫希娜，曼加伊亞叫伊娜。薩摩亞的薩瓦伊島上，還有一個水池，據說就是她和鰻魚的水池。|People tell this on many islands of the South Pacific, to explain where the first coconut tree came from. The girl\'s name changes a little from island to island. She\'s Sina in Samoa, Hina in Tahiti, and Ina on Mangaia. On Savai\'i in Samoa there\'s still a pool that\'s said to be theirs.',
   history: '十九世紀，曼加伊亞的說法由一位傳教士記成文字，在那裡鰻魚是女孩喜歡的人。到了別的島，牠變成追著她跑的國王，或是她不想嫁的未婚夫。剝開椰子，會看到三個圓點，像一張小小的臉，每座島都用這張臉當故事的證據。|A missionary wrote down the Mangaian version in the nineteenth century. There, the eel is somebody the girl loves. On other islands he\'s a king who follows her about, or the bridegroom she doesn\'t want. If you husk a coconut you\'ll find three round marks, like a little face. Every island points to that face as proof.',
   parts: ['碗裡的小鰻魚', '水池', '逃跑', '別的島', '兩個長老中間'],

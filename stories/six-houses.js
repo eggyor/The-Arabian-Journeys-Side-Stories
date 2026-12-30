@@ -8,7 +8,7 @@ TEA.stories.push({
   heading: '闖過的屋子（{a}／{b}）|Houses survived ({a} of {b})',
   title: '六間屋子|The Six Houses',
   blurb: '一對雙胞胎被叫到地底下，跟死神比賽。每天晚上，他們要在一間可怕的屋子裡過夜。黑的，利的，冷的，有牙齒的，會燒的，會飛的。|Twin brothers are called down under the earth, to play against the lords of death. Every night they must sleep in a terrible house. One\'s dark, one\'s sharp, one\'s cold, one\'s got teeth, one burns, and one flies.',
-  region: 'other', place: '瓜地馬拉|Guatemala',
+  region: 'america', place: '瓜地馬拉|Guatemala',
   veil: {
     origin: '出自馬雅基切人的古書《波波爾．烏》。基切人住在現在的瓜地馬拉，十六世紀時，他們用字母把祖先的故事寫了下來，後來由一位神父抄寫，才留到今天。|From the Popol Vuh, the old book of the K\'iche\' Maya, who live in what\'s now Guatemala. In the sixteenth century they wrote down the stories of their ancestors in the alphabet. A priest copied it out later, and that\'s how it has come down to us.',
     history: '書裡的雙胞胎兄弟叫烏納普和斯巴蘭克，最會打球，也最會想辦法。屋子的順序和過關的方法都照書上寫的，比較可怕的地方，Ariadne 說得輕一點。他們為什麼要去那裡，要等有人聽完結局，才會寫在這裡。|The twins in the book are called Hunahpu and Xbalanque. They\'re very good at ball games, and even better at finding a way out. The houses, and how they got through them, are as the book has them. Ariadne has softened the frightening parts. Why they went there will be written here once somebody has heard the ending.'
