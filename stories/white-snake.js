@@ -45,7 +45,7 @@ a|idle|為什麼？|Why?
 g|happy|因為一定要再見一次面啊！|Because you have to meet again to give it back!
 
 # recap
-a|idle|前面你還記得吧。我說快一點。|You remember the first part, I think. I'll be quick.
+a|idle|前面我挑幾句重要的說。|I'll just give you the parts that matter.
 s|shoreline|rain
 a|idle|白蛇和青蛇變成兩個女孩，到湖邊來玩。許仙借了一把傘給她們。|A white snake and a green one became two girls and came to the lake. Xu Xian lent them his umbrella.
 s|market-stall

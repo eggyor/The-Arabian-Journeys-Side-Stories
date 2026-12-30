@@ -46,7 +46,7 @@ a|nervous|書、書上沒有寫。|The b-book doesn't say.
 g|happy|那就是有！我決定了！|Then they do! I've decided!
 
 # recap
-a|idle|前面我說快一點。|I'll go quickly over the first part.
+a|idle|你聽過前面了，我說短一點。|You've heard the first part, so I'll keep it short.
 s|shoreline-dusk|ocean
 a|idle|島上的人吃不飽，一對姊弟想在海邊蓋一個大魚池。|The people on an island were hungry. A sister and brother wanted to build a big fishpond by the sea.
 a|happy|他們在山上找到一群小小人，什麼都會蓋。|Up in the mountains they found the little people, who can build anything.
@@ -56,7 +56,7 @@ a|nervous|現在天快亮了。牆只差一點點。姊姊的手，已經放在�
 g|happy|我幫他們算過了！一個人一塊石頭，隊伍排到山上，來得及！|I've worked it out! One stone each, and a line right up the mountain. They can do it!
 g|nervous|只要沒有人開門。|As long as nobody opens that door.
 @ahd
-g|idle|我記得。說好不看的。|I remember. They promised not to look.
+g|idle|說好不看的。|They promised not to look.
 g|idle|門後面的那個手，我想了好幾天。|I've been thinking about that hand for days.
 @vellamo
 g|happy|一人一隻蝦！我回去跟夥計說，他們都說不幹！|One shrimp each! I told my crew about it, and they said no thank you!
@@ -368,15 +368,15 @@ g|happy|站在浪上面。|Standing on a wave.
 a|happy|嗯，用一塊木板。|Mm. On a board.
 g|idle|浪只會來一次。下一個就不一樣了。他想留住的，是留不住的東西。|A wave only comes once. The next one's different. He wanted to keep something that you can't keep.
 a|idle|可是他留住了那個海灣。|But he did keep the bay.
-g|happy|嗯。留一個洞，讓它一直來。那個缺口不是沒做完。|Mm. He left a hole, so that they'd go on coming. That gap isn't unfinished.
-g|happy|是門。|It's a door.
+g|happy|嗯。留一個洞，讓它一直來。那個缺口已經做好了。|Mm. He left a hole, so that they'd go on coming. That gap's finished already.
+g|happy|它是門。|It's a door.
 @chandani
 g|happy|我也會學公雞！！咕咕咕！！|I can do a rooster, too!! Cock-a-doodle-doo!!
 a|happy|好像喔。|That's very good.
 g|happy|不過我棚子裡的公雞會生氣！牠覺得那是牠的工作！|The rooster in my shed gets cross, though! He thinks that's his job!
 g|idle|小小人跑回家，發現天還是黑的，會不會很好笑？「咦？」|When the little people got home, and it was still dark, wasn't that funny? "Huh?"
 a|happy|好幾千個一起「咦？」|Thousands of them, all going, "Huh?"
-g|happy|哈哈哈！然後就可以睡覺了！早一點下班，也很好！|Wakakaka! And then they could go to bed! It's nice to finish early!
+g|laughing|哇嘎嘎！然後就可以睡覺了！早一點下班，也很好！|Wakakaka! And then they could go to bed! It's nice to finish early!
 @shirin
 g|happy|哈哈哈哈！！我還在緊張門！！結果是一個大人在學公雞！！|Ha ha ha!! There I was, worrying about the door!! And it was a grown man doing a rooster!!
 g|idle|不過我懂他。他是說不出口。「我不想要那道牆」，很難說。|I understand him, though. He couldn't bring himself to say it. "I don't want that wall." It's hard to say.
@@ -394,16 +394,16 @@ a|surprised|牆蓋好了。從海灣的這一邊，到那一邊，一塊石頭�
 a|idle|他們閉著眼睛走出去，手上捧著蝦。一隻一隻的小手伸過來，拿走一隻，再換下一個。|They went outside with their eyes shut, holding out the shrimps. One after another, small hands reached up, and took one, and made way for the next.
 a|nervous|最後，籃子空了。可是還有一隻小手，放在姊姊的手心裡，沒有拿到。|And then the basket was empty. But there was still one small hand, lying in the sister's palm. It hadn't had one.
 a|happy|弟弟跑回屋子裡，把自己早餐的那一隻拿來。小手拿了，還捏了他一下。|The brother ran indoors, and fetched the one that he'd been saving for his breakfast. The small hand took it, and gave his a squeeze.
-a|happy|那天早上，小小人在山上又笑又唱。書上說，連隔壁島的鳥，都被吵到飛起來。|That morning the little people sang and laughed on their mountain. The book says that they startled the birds on the next island.
+a|happy|那天早上，小小人在山上又笑又唱。書上說連隔壁島的鳥，都被吵到飛起來。|That morning the little people sang and laughed on their mountain. The book says that they startled the birds on the next island.
 a|idle|閉著眼睛，還有少一隻的那一段，是我自己加的。工錢一人一隻，是書上寫的。|The part with their eyes shut is mine, and so's the missing shrimp. But the wages, one shrimp each, are in the book.
 @after
-a|sad|有人說，小小人以前跟大家一樣高。他們先住在島上，後來的人把他們趕進山裡，再把他們越說越小。|Some people say that they used to be as tall as anyone else. They were on the island first. The people who came later drove them into the mountains, and made them smaller every time they told the story.
+a|sad|有人說小小人以前跟大家一樣高。他們先住在島上，後來的人把他們趕進山裡，再把他們越說越小。|Some people say that they used to be as tall as anyone else. They were on the island first. The people who came later drove them into the mountains, and made them smaller every time they told the story.
 a|idle|所以我想讓他們每一個，都有拿到自己的蝦。|That's why I wanted every one of them to get a shrimp.
 @nadir
 g|happy|他們忍住了！！我好佩服！！|They held out!! I'm so impressed!!
 g|surprised|等一下，你剛才說，他們本來跟大家一樣高？|Wait. You said that they used to be the same size as everyone else?
 a|sad|有人這樣說。|Some people say so.
-g|idle|那「不可以看」就不一樣了。不是害羞。是以前被看的時候，發生過不好的事。|Then "don't look" means something different. They aren't shy. Something bad happened when people looked at them before.
+g|idle|那「不可以看」就不一樣了。他們以前被看的時候，發生過不好的事。|Then "don't look" means something different. Something bad happened when people looked at them before.
 a|sad|……嗯。我也是這樣想。|…Mm. That's what I think, too.
 g|idle|歷史課都只教後來的人。我要去查，先來的人叫什麼名字。|In history they only teach us about the ones who came later. I'm going to look up what the first ones were called.
 @ahd

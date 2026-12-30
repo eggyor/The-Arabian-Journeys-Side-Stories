@@ -43,7 +43,7 @@ a|happy|這個就是。|This is one of those.
 g|happy|太好了！我請好假了！|Hooray! I've got the day off!
 
 # recap
-a|idle|前面你還記得吧。我說快一點。|You remember the first part, I think. I'll be quick.
+a|idle|前面的事，我先排好給你。|Let me set out the first part for you.
 s|shoreline|ocean
 a|idle|漁夫撈到一個黃銅瓶。他打開來，煙變成了一個魔鬼。|A fisherman caught a brass jar. He opened it, and the smoke turned into a jinni.
 a|idle|魔鬼等了好幾百年沒有人來，發誓誰救他，他就殺誰。|He'd waited hundreds of years, and nobody had come. So he'd sworn to kill whoever set him free.
@@ -52,22 +52,21 @@ a|idle|他說了一個國王的故事。那個國王，殺了治好他的醫生�
 a|idle|魔鬼在瓶子裡說：「放我出去，我不會害你。」|"Let me out," said the jinni in the jar. "I won't hurt you."
 @nadir
 g|happy|我試過了！把煙裝進瓶子，蓋子一定要快！|I've tried it! If you want smoke in a jar, you've got to be quick with the lid!
-g|nervous|姊，你的瓶子洗好了。說吧。|I've washed your jar. Go on.
+g|nervous|姊，你的瓶子洗好了。|I've washed your jar.
 @ahd
 g|idle|上次之後，我都會想，他等到第幾年，才開始生氣。|I keep wondering what year it was when he began to get angry.
-g|idle|說吧。|Go on.
 @vellamo
 g|happy|這次我中午睡過了！我可以聽到最後！|I had a nap at noon! I can make it to the end this time!
 g|happy|快說！趁我醒著！|Quick, while I'm awake!
 @mizan
 g|idle|我畫了瓶子的裡面。整張紙都是黑的，只有一個小圓。|I drew the inside of the jar. It's black all over, with one little circle.
-g|happy|是蓋子。說吧。|That's the lid. Go on.
+g|happy|是蓋子。|That's the lid.
 @chandani
 g|nervous|我回去把家裡的瓶子全部打開看過了！|I went home and looked in every jar we've got!
 g|happy|只有醃蘿蔔！可以說了！|It's only pickled turnip! You can go on!
 @shirin
 g|happy|我把國王那段說給同事聽，停在醫生被抓的地方！|I told them the bit about the king at work, and stopped where the doctor's arrested!
-g|happy|他們差點不讓我下班！快說！|They nearly didn't let me go home! Go on!
+g|happy|他們差點不讓我下班！|They nearly didn't let me go home!
 
 # 1
 s|shoreline|ocean

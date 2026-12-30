@@ -44,7 +44,7 @@ a|surprised|……你怎麼每次都聽得出來。|…How do you always know?
 g|happy|天分！|It's a gift!
 
 # recap
-a|idle|前面你還記得吧。我說快一點。|You remember the first part, I think. I'll be quick.
+a|idle|茶還熱。我先把前面說一遍。|The tea's still hot. I'll run through the first part.
 s|farmland
 a|idle|天上有十個太陽，后羿射下了九個，救了大家。|There were ten suns in the sky. Hou Yi shot down nine of them, and saved everyone.
 a|idle|西王母給他一包藥。兩個人分就不會死，一個人全吃會飛上天。|He was given some medicine. Shared by two, it stops you dying. Taken by one, it sends you up to the sky.
@@ -54,19 +54,19 @@ a|sad|他追到院子裡，看著她越飛越高，飛到了月亮上。|He ran 
 a|idle|大家都看到了。可是沒有人知道為什麼。|Everybody saw it. But nobody knew why.
 @nadir
 g|idle|我把理由列出來了。目前有十四個。|I've made a list of reasons. I've got fourteen so far.
-g|nervous|第九個是「手滑」。我想刪掉。說吧。|Number nine's "it slipped". I think I'll cross that out. Go on.
+g|nervous|第九個是「手滑」。我想刪掉。|Number nine's "it slipped". I think I'll cross that out.
 @ahd
 g|idle|我每天晚上都會看一下月亮。|I've been taking a look at the moon every night.
-g|headache|還是沒有答案。說吧。|It still won't tell me. Go on.
+g|headache|還是沒有答案。|It still won't tell me.
 @vellamo
 g|happy|我跟別人打賭了！賭她是有苦衷的！|I've made a bet! I said she had her reasons!
-g|nervous|賭了一箱茶。你快說！|I've got a crate of tea on it. Go on!
+g|nervous|賭了一箱茶。|I've got a crate of tea on it.
 @mizan
 g|idle|這幾天月亮變胖了。|The moon's been getting fatter.
-g|happy|再兩天就圓了。說吧。|Two more days, and it'll be round. Go on.
+g|happy|再兩天就圓了。|Two more days, and it'll be round.
 @chandani
 g|happy|我對月亮揮手了！每天晚上！|I've been waving at the moon! Every night!
-g|idle|阿芒也有抬頭。說吧！|Amang looks up, too. Go on!
+g|idle|阿芒也有抬頭。|Amang looks up, too.
 @shirin
 g|angry|我還是覺得，先生回家太晚了！|I still say he came home too late!
 g|happy|不過你說說看，我聽！|But go on, I'm listening!
@@ -396,8 +396,8 @@ g|happy|嗯。那就有人了。我站旁邊。|Mm. Then there's someone. I'll s
 @vellamo
 g|surprised|英雄變成大壞蛋？！你前面都不講！|The hero's turned into the villain?! And you never said a word!
 a|nervous|前面他真的是英雄。|He really was a hero, before.
-g|idle|這個動機最好。不為錢，也不為愛，是「夠了」。九十七分。|This is the best motive. It's not for money, and it's not for love. It's "enough". Ninety-seven.
-a|idle|三分呢？|And the other three?
+g|idle|這個動機最好。不為錢，也不為愛，是「夠了」。|This is the best motive. It's not for money, and it's not for love. It's "enough".
+a|idle|有沒有哪裡不夠？|Was there anything you wanted more of?
 g|sad|她一個人坐在那裡抱盒子，那段太短了。她一定想了整個晚上。|The bit where she sits with the box is too short. She must have been thinking all night.
 g|happy|你說要每天晚上去跟他說故事？第一天我陪你去。我負責鼓掌。|So you'd tell him stories every night? I'll come with you the first time. I'll do the clapping.
 @mizan

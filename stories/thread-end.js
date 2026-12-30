@@ -43,7 +43,7 @@ a|nervous|……你先喝茶。|…Drink your tea.
 g|happy|你臉紅了！快說快說！|You're blushing! Go on, go on!
 
 # recap
-a|idle|前面你還記得吧。我說快一點。|You remember the first part, I think. I'll be quick.
+a|idle|先想一下，這個故事是怎麼開始的。|Let me think how this one began.
 s|cave
 a|idle|國王把長著牛頭的孩子關進迷宮，每九年送十四個年輕人進去。|A king shut a boy with a bull's head in a maze. Every nine years, fourteen young people were sent in.
 a|idle|公主喜歡上一個要進去的王子，就給了他一團線。|The princess fell in love with a prince who was going in. She gave him a ball of thread.
@@ -53,16 +53,16 @@ a|idle|公主跟王子一起坐船離開，在一座島上睡著了。|She saile
 a|idle|她醒來的時候，船已經不見了。|When she woke, the ship was gone.
 @nadir
 g|idle|上次我回去，也拿了一條線。從房間走到廚房。|Last time, I took some thread home. I went from my room to the kitchen.
-g|happy|我沒有迷路。可是絆倒了三個人。說吧！|I didn't get lost. But three people tripped over it. Go on!
+g|happy|我沒有迷路。可是絆倒了三個人。|I didn't get lost. But three people tripped over it.
 @ahd
 g|idle|我記得。她站在門口。|I remember. She was standing at the door.
-g|idle|後來換她在等船。說吧。|Then it was her turn to wait, for a ship. Go on.
+g|idle|後來換她在等船。|Then it was her turn to wait, for a ship.
 @vellamo
 g|angry|船不見了！我氣了好幾天！|The ship was gone! I was cross for days!
 g|happy|今天給我一個交代！|I want some answers today!
 @mizan
 g|happy|我把迷宮畫完了。只有一條線，沒有斷。|I finished drawing the maze. It's all one line. It never breaks.
-g|idle|走進去跟走出來，是同一條。說吧。|It's the same line going in and coming out. Go on.
+g|idle|走進去跟走出來，是同一條。|It's the same line going in and coming out.
 @chandani
 g|sad|我後來一直在想那個弟弟……|I keep thinking about her brother…
 g|happy|今天我帶了兩份點心！一份給他！說吧！|I've brought two lots of sweets today! One's for him! Go on!

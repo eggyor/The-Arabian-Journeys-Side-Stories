@@ -42,10 +42,10 @@ g|happy|好聰明！我不會說破！|How clever! I won't give it away!
 @shirin
 g|happy|今天心情好像很好耶！不是會哭的那種對不對！|You're in a good mood! It isn't one that makes you cry, is it?!
 a|happy|不是。今天是好笑的。|No. Today's a funny one.
-g|happy|太好了！我只帶了一條手帕！|Oh good! I've only brought one handkerchief!
+g|happy|太好了！我今天的眼睛要放假！|Oh good! My eyes are having the day off!
 
 # recap
-a|idle|前面我說快一點。|I'll go quickly over the first part.
+a|idle|你聽過前面了，我說短一點。|You've heard the first part, so I'll keep it short.
 s|mosque-courtyard
 a|happy|廟裡買了一個舊茶壺，一放到火上，就長出腳和尾巴，滿屋子跑。|A temple bought an old kettle. On the fire it grew feet and a tail, and ran all round the room.
 a|idle|和尚把它賣給一個收破爛的窮人。原來它是一隻狸貓變的。|The abbot sold it to a poor junk man. It was really a tanuki, who'd changed his shape.
@@ -62,7 +62,7 @@ g|happy|我去問了！全城沒有一個茶壺願意跟我簽約！|I asked aro
 g|happy|快說，牠後來還有沒有演出！|Tell me, does it ever perform again?!
 @mizan
 g|happy|圓圓的，走在直直的上面。我畫了好多張。|Something round, walking on something straight. I've drawn it over and over.
-g|idle|牠睡著的時候，是不是又變圓了？說吧。|When it's asleep, does it go round again? Go on.
+g|idle|牠睡著的時候，是不是又變圓了？|When it's asleep, does it go round again?
 @chandani
 g|happy|牠睡著了嗎？！小小聲！不要吵牠！|Is it asleep?! Shh! Don't wake it!
 g|happy|你小聲說，我小聲聽！|You tell it quietly, and I'll listen quietly!
@@ -296,7 +296,7 @@ g|idle|（把自己的餅乾，放了一塊在桌上的茶壺前面）|(putting 
 @ahd
 g|happy|他把三個條件，又說了一次。|He told them the three conditions all over again.
 a|happy|嗯。怕他們忘記。|Mm. In case they didn't know.
-g|idle|他不是把牠送走。是找一個會照做的地方。|He wasn't giving it away. He was finding a place that would keep the promise.
+g|idle|他去找了一個會照做的地方。|He went and found a place that would keep the promise.
 g|headache|可是第三個，「吃飯要一起吃」。他自己就不能一起吃了。|But there's the third one. "We eat together." He can't, now.
 a|sad|……他可以來廟裡吃。|…He could come and eat at the temple.
 g|happy|好。那就算有做到。|Good. Then it still counts.
@@ -331,7 +331,7 @@ g|happy|所以我決定了！我要改行去走鋼索！|So I've made up my mind
 
 # end escape
 s|forest
-a|surprised|山裡面的人說，前面少說了一段。茶壺還沒有去廟裡以前，他們早就認識了。|Up in the hills, they say that we've left out a bit. Those two had met before the kettle ever got to the temple.
+a|surprised|山裡面的人說前面少說了一段。茶壺還沒有去廟裡以前，他們早就認識了。|Up in the hills, they say that we've left out a bit. Those two had met before the kettle ever got to the temple.
 a|idle|那個窮人在山上，從陷阱裡救了一隻狸貓。狸貓說：「我要報答你。」|The poor man had once let a tanuki out of a trap, up on the mountain. "I'm going to repay you," it said.
 a|happy|牠頭上放一片葉子，翻一個跟斗，變成茶壺。牠說：「拿我去廟裡賣，不要說是我。」|It put a leaf on its head, and turned a somersault, and there was a kettle. "Sell me to the temple," it said. "And don't tell them who I am."
 a|happy|老和尚好喜歡，付了三兩金子。窮人一輩子都沒有看過那麼多錢。|The abbot loved it, and paid three pieces of gold. The poor man had never seen so much money in his life.
@@ -400,7 +400,7 @@ a|sad|書上沒有寫，是誰第一個看到尾巴的。我想，他一定好�
 a|idle|如果他幫他把被子拉好，就好了。|If only he'd just pulled the blanket over it.
 @nadir
 g|happy|倒不完的水！！那個壺裡面一定有連到別的地方！！|Water that never runs out!! That kettle must've been connected to somewhere else!!
-a|happy|守鶴說，是因為有分給別人。|Shukaku said that it was because he shared it.
+a|happy|守鶴說是因為有分給別人。|Shukaku said that it was because he shared it.
 g|idle|……這個沒有辦法做實驗。|…You can't test that.
 g|happy|啊，可以！我以前去問你字，你教了我，你也沒有變少！|Oh, yes, you can! When I used to ask you what a word meant, you told me, and you didn't have any less!
 a|surprised|……Nadir。|…Nadir.
@@ -435,7 +435,7 @@ a|sad|那他就不用走了。|Then he needn't have gone.
 g|idle|嗯。大家都嚇一跳，所以他也嚇一跳。只要有一個人沒有嚇到就好了。|Mm. They all got a fright, and so he did, too. It only needs one person who isn't frightened.
 g|happy|那個人就讓我來當！|I'll be the one!
 @shirin
-g|sad|「謝謝你們的照顧」……不行，我只帶了一條手帕……|"Thank you for having me…" Oh no, I've only got the one handkerchief…
+g|sad|「謝謝你們的照顧」……等一下，不是說好今天是好笑的嗎……|"Thank you for having me…" Wait, you said today's was a funny one…
 a|nervous|對不起，我以為這個不會哭……|I'm sorry, I didn't think that this one would make you cry…
 g|sad|我們錢莊有一位倒茶的伯伯。做了三十年，大家只叫他「倒茶的」。|There was an old man who made the tea at our bank. He'd been there for thirty years, and everyone just called him "Tea".
 g|idle|他最後一天，我才問他叫什麼名字。|I didn't ask him his name till his very last day.

@@ -274,9 +274,9 @@ g|happy|（坐到最靠近的位子）|(taking the nearest seat)
 
 # notes
 @chandani
-a|idle|Chandani 帶我找到他。她說，要想他喜歡什麼。|Chandani helped me find him. Think about what he likes, she told me.
+a|idle|Chandani 帶我找到他。她說要想他喜歡什麼。|Chandani helped me find him. Think about what he likes, she told me.
 @mizan
-a|idle|Mizan 看著骨頭拼起來。他說，歪的地方，才是他。|Mizan watched the bones go together. The part that's off, he said, is the part that's him.
+a|idle|Mizan 看著骨頭拼起來。他說歪的地方，才是他。|Mizan watched the bones go together. The part that's off, he said, is the part that's him.
 @vellamo
 a|idle|Vellamo 說他太新了。要有用過的樣子，才是一個人。|Vellamo said he looked too new. A person ought to look lived in.
 @shirin
@@ -284,11 +284,11 @@ a|idle|Shirin 說只有血不夠，要暖才行。她用掉三條手帕。|Shiri
 @nadir
 a|idle|Nadir 發現，人要做什麼以前，才會自己吸一口氣。|Nadir worked out that people breathe in when there's something they're about to do.
 @ahd
-a|idle|Ahd 說，叫他沒有用，要給他一個起來的理由。|Ahd said that it's no use shouting at him. You have to give him a reason to get up.
+a|idle|Ahd 說叫他沒有用，要給他一個起來的理由。|Ahd said that it's no use shouting at him. You have to give him a reason to get up.
 
 # yours
 @chandani
-g|happy|我是大哥那一段！我說，要想他喜歡什麼，才找得到！|I had the eldest! I said that to find him, you've got to think about what he likes!
+g|happy|我是大哥那一段！我說要想他喜歡什麼，才找得到！|I had the eldest! I said that to find him, you've got to think about what he likes!
 @mizan
 g|idle|我是骨頭。歪的地方，才是他。|I had the bones. The part that's off is the part that's him.
 @vellamo
@@ -348,7 +348,7 @@ g|idle|六個人拼他，用六種東西。第七種沒有形狀。|Six people p
 a|idle|是什麼？|What is it?
 g|idle|想起來。|Remembering.
 a|surprised|……嗯。六個人都是先想起來，才做得到的。|…Mm. They each had to remember, before they could do it.
-g|happy|所以每一塊裡面都有。它不是第七塊，是接起來的線。|So it's in all the pieces. It isn't a seventh piece. It's what joins them.
+g|happy|所以每一塊裡面都有。它把六塊接起來。|So it's in all the pieces. It's what joins them.
 g|idle|我那張畫，後來把普利也畫上去了。站在他旁邊，好小。|I've put Puli in my drawing. He's standing beside him. He's very small.
 @vellamo
 g|sad|「只有他問我在哪裡」……我的手帕呢……|"He was the one who asked where I was…" Where's my handkerchief…
@@ -369,8 +369,8 @@ g|happy|現在我覺得，那就是在說：「我沒有忘記你在哪裡。」
 @nadir
 g|surprised|啊！原來六個問題都不是最前面的！最前面的是普利那個！|Oh! None of those six questions was the first one! Puli's was!
 a|happy|嗯。沒有他問，後面都不會開始。|Mm. If he hadn't asked, nothing would've begun.
-g|happy|做研究也是！最難的不是算出來，是先有人問！|It's the same with research! The hard part isn't working it out, it's that somebody has to ask first!
-g|idle|不過六個哥哥也很厲害。我覺得他們不是不想爸爸，是不敢先說。|The brothers were amazing, too. I don't think they'd stopped missing him. They just didn't dare to say so.
+g|happy|做研究也是！最難的，就是要先有人問！|It's the same with research! The hardest part is that somebody has to ask first!
+g|idle|不過六個哥哥也很厲害。我覺得他們都很想爸爸，只是不敢先說。|The brothers were amazing, too. I think they all missed him. They just didn't dare to say so.
 a|surprised|……我也這樣想。|…I think so, too.
 g|happy|那五哥可以跟普利借拂塵！借一天！|Then the fifth one can borrow the switch! For a day!
 @ahd

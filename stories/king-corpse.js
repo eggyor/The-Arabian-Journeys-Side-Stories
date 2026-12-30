@@ -42,7 +42,7 @@ a|nervous|答對了，要再走一趟。|If you win, you have to walk all the wa
 g|angry|那算什麼獎品！|What sort of prize is that!
 
 # recap
-a|idle|前面你還記得吧。我說快一點。|You remember the first part, I think. I'll be quick.
+a|idle|先走一小段回頭路。很快。|We'll go back over the road a little way. It won't take long.
 s|forest-dusk|wind
 a|idle|有個修行的人送了國王十年的果子，請他半夜去揹一具屍體。|A holy man brought a king fruit for ten years, and then asked him to fetch a corpse by night.
 a|idle|屍體裡住著一個愛說故事的鬼。每說完一個，就問一個問題。|A spirit lived in the corpse, and it loved telling stories. After each one, it asked a question.
@@ -54,19 +54,19 @@ g|idle|最後那一題，我做了一張表。兩個孩子有四種叫法。|I m
 g|happy|我現在知道答案了。所以不可以由我去揹！|Now I know the answer. So I'd better not be the one to carry it!
 @ahd
 g|idle|頭接反的那一題，我還是選頭。|The one with the heads. I still say it's the head.
-g|happy|國王也這樣說。說吧。|So did the king. Go on.
+g|happy|國王也這樣說。|So did the king.
 @vellamo
 g|happy|我把那三個人的故事，拿去問我們全商會！|I tried the one about the three men on our whole guild!
-g|nervous|吵到晚上都沒有人吃飯。你快說！|They argued so long that nobody had any dinner. Do go on!
+g|nervous|吵到晚上都沒有人吃飯。|They argued so long that nobody had any dinner.
 @mizan
 g|happy|我也倒過來掛了一下。看到的字都是反的。|I tried hanging upside down for a bit. All the writing was the wrong way up.
 g|nervous|後來下不來了。說吧。|Then I couldn't get down. Go on.
 @chandani
 g|nervous|我今天還是坐門邊……|I'm still sitting by the door…
-g|happy|可是我有把耳朵打開！說吧！|But my ears are open! Go on!
+g|happy|可是我有把耳朵打開！|But my ears are open!
 @shirin
 g|idle|那個送果子的人，我後來越想越不對勁。|The more I think about that man with the fruit, the less I like him.
-g|angry|送十年的禮，一定不是只要一具屍體！快說！|Nobody gives presents for ten years just to get a corpse! Go on!
+g|angry|送十年的禮，一定不是只要一具屍體！|Nobody gives presents for ten years just to get a corpse!
 
 # 1
 s|palace-court

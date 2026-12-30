@@ -46,7 +46,7 @@ a|nervous|是「請吃」的意思。|It means "help yourself".
 g|happy|不管！今天的故事一定很浪漫！|I don't care! I can tell that today's going to be romantic!
 
 # recap
-a|idle|前面我說快一點。|I'll go quickly over the first part.
+a|idle|我先把前面收一收，再接著說。|Let me gather up the first part, and then I'll go on.
 s|watchtower
 a|idle|公主躲在山上的城堡，出了好難的關卡。有一個穿紅衣服的人，全部過了。|A princess shut herself up in a mountain castle, behind some very hard tests. A man dressed in red passed them all.
 s|palace-hall
@@ -70,8 +70,8 @@ g|idle|今天會拉開嗎？|Does it open today?
 g|happy|我跟小黑試過了！我放一根蘿蔔，牠放一隻腳！|I tried it with Blackie! I put down a carrot, and he put down a hoof!
 g|happy|意思是「再一根」！我一看就懂！|It meant "another one"! I understood right away!
 @shirin
-g|lovestruck|公主笑了！！我記得停在公主笑了！！|The princess laughed!! That's where we stopped!! She laughed!!
-g|happy|今天結婚對不對！快說！|They get married today, don't they?! Go on!
+g|happy|公主笑了！！我記得停在公主笑了！！|The princess laughed!! That's where we stopped!! She laughed!!
+g|happy|今天結婚對不對！|They get married today, don't they?!
 
 # 1
 s|palace-court
@@ -192,7 +192,7 @@ g|happy|牛奶！！我也會用牛奶！！|Milk!! I'd have used milk, too!!
 g|happy|小驢子不肯吃藥，加到牛奶裡牠就喝光光！|When a little donkey won't take its medicine, I put it in milk, and it drinks the lot!
 @shirin
 g|nervous|公主喝掉了……她喝他給的東西了……|She drank it… She drank something that he gave her…
-g|lovestruck|我們錢莊的人說，肯喝你倒的茶，就有一半機會！|At the bank they say that if she'll drink the tea you pour, you're halfway there!
+g|happy|我們錢莊的人說肯喝你倒的茶，就有一半機會！|At the bank they say that if she'll drink the tea you pour, you're halfway there!
 
 # 4
 s|palace-hall
@@ -211,7 +211,7 @@ o|「還給你」|"You can have it back"
 a|happy|還給他！那她送一顆就好了，不用找那麼久，還多送一顆。|Have it back! Then she'd only have sent the one. She needn't have searched for so long, and put in another.
 a|surprised|她說的是：「有。另外一個，就是你。」|What she said was, "There is another. It's you."
 o|「有。另外一個就是你」|"There is another. It's you"
-a|surprised|……對了。他說世界上只有一個。她說，有兩個，另外一個是你。|…That's right. He'd said that there was only one in the world. There are two, she said, and you're the other.
+a|surprised|……對了。他說世界上只有一個。她說有兩個，另外一個是你。|…That's right. He'd said that there was only one in the world. There are two, she said, and you're the other.
 q|end
 r
 @nadir
@@ -343,7 +343,7 @@ a|happy|（把那條手帕推回去）|(pushing the handkerchief back)
 
 # end name
 s|palace-hall
-a|surprised|歐洲人說，她一點都不高興。她站起來說：「不算！我不嫁！」|In Europe they say that she wasn't pleased at all. She stood up. "It doesn't count!" she said. "I won't marry him!"
+a|surprised|歐洲人說她一點都不高興。她站起來說：「不算！我不嫁！」|In Europe they say that she wasn't pleased at all. She stood up. "It doesn't count!" she said. "I won't marry him!"
 a|idle|國王說：「你自己說過的話，要算數啊。」公主的臉都白了。|"You gave your word," said the king. The princess went quite pale.
 a|idle|那個人看著她，看了一下。他說：「那我也出一題。你猜對了，就不用嫁。」|The man looked at her for a moment. "Then I'll set you one, too," he said. "If you get it right, you needn't marry me."
 a|surprised|他說：「我叫什麼名字？明天天亮以前，告訴我。」|"What's my name?" he said. "Tell me before the sun comes up."

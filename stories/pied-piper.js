@@ -38,7 +38,7 @@ a|nervous|他……不太一樣。|He's… not quite that sort.
 g|happy|沒關係，會樂器的，我都先聽聽看。|That's all right. If he can play, I'll hear him out.
 
 # recap
-a|idle|前面你還記得吧。我說快一點。|You remember the first part, I think. I'll be quick.
+a|idle|前面的事，我先排好給你。|Let me set out the first part for you.
 s|twin-rivers-granary-window
 a|idle|有個小鎮鬧老鼠。來了一個穿花衣的人，說他能把老鼠帶走。|A town was overrun with rats. A man in a coat of many colours said he could take them away.
 a|idle|鎮長答應給一千枚金幣。他吹起笛子，老鼠全跟著他跳進河裡。|The mayor promised a thousand gold pieces. He played his pipe, and the rats followed him into the river.

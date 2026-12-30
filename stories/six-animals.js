@@ -295,7 +295,7 @@ a|idle|Ahd 記得，山獅問：「她在等你嗎？」神沒有回答。|Ahd r
 @shirin
 a|idle|Shirin 記得，狐狸的脖子上，綁著一條藍色的線。|Shirin remembers that the fox had a blue thread tied round its neck.
 @mizan
-a|idle|Mizan 記得，神一喊，她就走得更快。他說，她知道自己要去哪裡。|Mizan remembers that when the god shouted, she walked faster. She knew where she was going, he says.
+a|idle|Mizan 記得，神一喊，她就走得更快。他說她知道自己要去哪裡。|Mizan remembers that when the god shouted, she walked faster. She knew where she was going, he says.
 @vellamo
 a|sad|Vellamo 記得，鸚鵡學的那句話：「我說過不要了。」|Vellamo remembers what the parrots had learned to say. "I've already said no."
 

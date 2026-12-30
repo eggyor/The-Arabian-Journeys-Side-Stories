@@ -44,7 +44,7 @@ a|happy|你也要一起答喔。|You've got to answer, too.
 g|nervous|……可以看隔壁的嗎？|…Can I copy from my neighbour?
 
 # recap
-a|idle|前面我說快一點。|I'll go quickly over the first part.
+a|idle|我翻回前面，唸幾行就好。|I'll turn back a few pages, and read you a line or two.
 s|palace-hall
 a|idle|有個孩子叫大藥，才七歲。國王聽說他很聰明，一直出題考他。|There was a boy called Osadha, only seven. The king heard how clever he was, and kept setting him puzzles.
 a|happy|木棍放進水裡，就知道哪一頭是根。寶石的洞太彎，就請螞蟻穿線。|He found the root end of a stick by floating it. He got an ant to thread a gem with a crooked hole.
@@ -52,7 +52,7 @@ a|happy|國王叫公牛生小牛，他就派人去哭：「我爸爸要生了！
 a|idle|大臣賽那迦每次都說：「再等等。」最後國王不等了，把他接進宮。|Every time, a minister called Senaka said, "Let's wait." In the end the king stopped waiting, and sent for him.
 @nadir
 g|happy|我把「我爸爸要生了」用在講師身上了！|I tried "My father's having a baby" on my teacher!
-g|nervous|他說我爸爸不在這裡，叫我把題目寫完。說吧。|He told me to finish my homework. Go on.
+g|nervous|他說我爸爸不在這裡，叫我把題目寫完。|He told me to finish my homework.
 @ahd
 g|idle|我記得。那個一直叫人等的大臣。|I remember. The minister who kept saying wait.
 g|idle|說吧。他後來怎麼了。|Go on. What happened to him?
@@ -61,10 +61,10 @@ g|happy|我學了一招！客人要不可能的東西，我就請他先給樣品
 g|happy|快說！還有沒有別的招！|Go on! Have you got any more?
 @mizan
 g|happy|我找到一顆有彎洞的珠子。可是螞蟻不理我。|I found a bead with a crooked hole. But the ants won't listen to me.
-g|idle|可能是蜂蜜不夠甜。說吧。|Perhaps the honey isn't sweet enough. Go on.
+g|idle|可能是蜂蜜不夠甜。|Perhaps the honey isn't sweet enough.
 @chandani
 g|happy|公牛那題我記得！公牛不會生小牛！|I remember the one about the bull! Bulls don't have calves!
-g|happy|我回去跟大家說了，牠們都知道！說吧！|I told all the donkeys, and they knew already! Go on!
+g|happy|我回去跟大家說了，牠們都知道！|I told all the donkeys, and they knew already!
 @shirin
 g|idle|現在有人叫我「再等等」，我都會多看他一眼。|When somebody tells me, "Let's wait," I take a second look at them now.
 g|happy|快說！不可以叫我再等等！|Go on! And don't you tell me to wait!
@@ -259,7 +259,7 @@ a|happy|國王把自己的珍珠項鍊拿下來，戴在大藥脖子上。|The k
 g|happy|倒影！我也猜到了！水平的，所以要往上找！|A reflection! I got it, too! It's in the water, so you look up!
 g|idle|大家都在低頭挖，只有他抬頭。看星星的人都會抬頭。|Everybody was looking down and digging. He looked up. People who like stars always look up.
 @ahd
-g|headache|挖了一整天的人，不是賽那迦，是別人。|It wasn't Senaka who dug all day. It was other people.
+g|headache|挖了一整天的是大家。賽那迦只有動嘴巴。|It was everyone else who dug all day. Senaka only talked.
 g|happy|烏鴉沒有做錯。牠只是喜歡亮的東西。|The crow did nothing wrong. It just likes shiny things.
 @vellamo
 g|happy|哈哈！湖都挖空了！這就是不肯問人的代價！|Ha! He emptied a whole lake! That's what it costs when you won't ask anyone!
@@ -296,7 +296,7 @@ r
 a|idle|所以她叫阿摩羅，意思就是「不會死」。|So she was Amara. In her language it means "never dies".
 a|idle|大藥問：「你爸爸在做什麼？」阿摩羅說：「他把一個變成兩個。」|"What does your father do?" he asked. "He makes two out of one," she said.
 a|happy|大藥笑了：「他在犁田。」犁走過去，一塊地就分成兩邊。|He laughed. "He's ploughing." When the plough goes by, one bit of earth falls to either side.
-a|happy|他們就這樣一路走，一路猜。大藥想，這條路怎麼這麼短。|They walked along like that, asking and guessing. And he thought, why is this road so short?
+a|happy|他們就這樣一路走，一路猜。大藥心想：「這條路怎麼這麼短？」|They walked along like that, asking and guessing. And he thought, why is this road so short?
 @after
 a|angry|書上還寫，他故意對她兇，試她會不會生氣。我不喜歡，跳過了。|The book says that he was unkind to her next, on purpose, as a test. I don't like that bit, so I leave it out.
 a|sad|從小被人考到大的人，應該最知道被考的感覺。|He'd been tested ever since he was little. He of all people should know what it feels like.
@@ -452,7 +452,7 @@ a|happy|反正要挖，就挖漂亮一點。|If you've got to dig one, you might
 g|idle|還劍那一段，我不敢出聲。|When he gave back the sword, I didn't dare to breathe.
 a|idle|你真的沒有出聲。|You really didn't make a sound.
 g|happy|談生意最後一步也是這樣！手上的牌全部攤開，說：「你決定吧。」|The last step of a deal's like that, too! You lay all your cards on the table, and say, "It's up to you."
-g|happy|對方如果是好人，就會變成一輩子的客人！九十七！|And if they're decent, you've got a customer for life! Ninety-seven!
+g|happy|對方如果是好人，就會變成一輩子的客人！|And if they're decent, you've got a customer for life!
 @mizan
 g|happy|地道是反過來的塔。往下，不是往上。|A tunnel's a tower turned over. It goes down, and not up.
 a|surprised|真的。|So it is.

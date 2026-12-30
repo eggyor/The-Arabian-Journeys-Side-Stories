@@ -282,7 +282,7 @@ a|happy|我也喜歡那一段。|I like that part, too.
 s|cave-dusk|wind
 a|idle|他一直在等一個聲音。一點點就好。|He'd been waiting for a sound. Any little sound would do.
 a|nervous|越走越安靜。他心想：「國王會不會騙我？她是不是沒有來？」|It only got quieter. "What if the king lied?" he thought. "What if she was never there?"
-a|idle|他想，如果走到外面，後面沒有人，他就再也進不來了。|If he got outside and there was nobody behind him, he'd never be able to get back in.
+a|idle|他心想：「如果走到外面，後面沒有人，我就再也進不來了。」|If he got outside and there was nobody behind him, he'd never be able to get back in.
 a|sad|所以他回頭了，在還來得及的地方。|So he looked back, while he thought there was still time.
 s|cave|wind
 a|sad|她就在後面，只差一步。她的手已經伸出來了。|She was there. She was one step behind him, with her hand held out.
@@ -314,7 +314,7 @@ g|sad|手都伸出來了……只差一步……|She'd got her hand out… One s
 g|idle|帶商隊走夜路，最怕的就是後面沒有聲音。|When you lead a caravan at night, silence behind you is the worst thing there is.
 a|idle|那你們怎麼辦？|What do you do?
 g|happy|所以駱駝都要掛鈴鐺啊！|That's why camels wear bells!
-g|sad|……早知道他帶的不是琴，是鈴鐺就好了。|…If only he'd brought a bell down there, and not a lyre.
+g|sad|……他如果多帶一個鈴鐺就好了。|…If only he'd brought a bell down there as well.
 a|surprised|這句可以借我寫在旁邊嗎？|Can I borrow that, for the margin?
 g|idle|拿去吧。今天不收錢。|It's yours. No charge today.
 @mizan
@@ -336,7 +336,7 @@ a|nervous|……也對。|…That's true.
 g|sad|我懂他。完全沒有消息的時候，什麼都會想。|I know how he felt. When there isn't any word at all, you think of everything.
 a|sad|嗯。|Mm.
 g|idle|等信的人都這樣。第一天笑笑的，第十天就問我是不是弄丟了。|People waiting for letters are like that. They smile on the first day. By the tenth, they ask if I've lost it.
-g|idle|他們不是不相信那個人。是太安靜了。|It isn't that they don't trust the person. It's just too quiet.
+g|idle|他們都相信那個人。只是太安靜了。|They do trust the person. It's just too quiet.
 a|idle|你都怎麼跟他們說？|What do you say to them?
 g|happy|我說：「信在路上走得很用力，只是你聽不到。」|I say, "Your letter's on its way, walking as hard as it can. You just can't hear it."
 a|surprised|……跟尤麗狄絲一樣。|…Just like Eurydice.

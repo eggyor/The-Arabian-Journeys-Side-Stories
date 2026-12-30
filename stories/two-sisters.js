@@ -51,13 +51,13 @@ a|idle|有個彈琴的人用她的頭髮做了弦，帶著豎琴走進國王的�
 a|idle|那天是姊姊和騎士的婚禮。琴放在地上，弦自己發起抖來。|It was the elder sister's wedding to the knight. On the floor, the strings began to tremble.
 @nadir
 g|idle|我後來拿自己的頭髮試過。太短了，只有「嘣」一聲。|I tried it with my own hair. It's too short. All I got was "ping".
-g|happy|所以一定要很長的。好，換你說。|So it has to be really long. All right, your turn.
+g|happy|所以一定要很長的。|So it has to be really long.
 @ahd
 g|idle|那條項鍊，我還記著。|I haven't forgotten that necklace.
 g|idle|今天會有人問嗎？|Will anyone ask about it today?
 @vellamo
 g|nervous|我現在聽人彈琴，都先看他的弦是什麼顏色！|Whenever I hear a harp now, I check the colour of the strings first!
-g|happy|上次是羊腸做的！我好安心！快說！|Last time they were sheep gut! Such a relief! Go on!
+g|happy|上次是羊腸做的！我好安心！|Last time they were sheep gut! Such a relief!
 @mizan
 g|idle|我做了一個小的。三根線，綁在木框上。|I made a little one. Three threads, tied to a wooden frame.
 g|happy|風來就會響。它沒有要說什麼，只是響。|It sounds when the wind comes. It isn't telling me anything. It just sounds.

@@ -43,7 +43,7 @@ a|happy|那裡的人也都這樣說。|They all say so there, too.
 g|happy|好！我今天要坐最前面！|Right! I'm sitting at the front today!
 
 # recap
-a|idle|前面你還記得吧。我說快一點。|You remember the first part, I think. I'll be quick.
+a|idle|我翻回前面，唸幾行就好。|I'll turn back a few pages, and read you a line or two.
 s|watchtower|ocean
 a|idle|日本有一對老夫婦，在河上撿到一顆大桃子，裡面有個小男孩。|An old couple in Japan found a huge peach in the river, with a little boy inside.
 a|idle|他叫桃太郎，力氣很大。有一天，他說要去鬼島打鬼。|They called him Momotaro, and he grew very strong. One day he said he'd go and fight the oni on their island.
@@ -58,13 +58,13 @@ g|idle|門裡面的人，有沒有先說話？|Did the people behind the gate ge
 g|idle|今天我想聽他們說。|I'd like to hear from them today.
 @vellamo
 g|nervous|那件小衣服，我回去以後想了好幾天。|I've been thinking about those little clothes for days.
-g|angry|都是你！快說！|It's your fault! Go on!
+g|nervous|我現在連人家晾的衣服都不敢看！|I can't even look at people's washing now!
 @mizan
 g|happy|我吃了一顆桃子。中間真的有一條線。|I ate a peach. There really is a line down the middle.
 g|idle|我從那裡打開。裡面沒有人。|I opened it there. Nobody was in.
 @chandani
 g|happy|我做了團子！給小黑吃了一個！|I made dumplings! I gave one to Blackie!
-g|nervous|牠黏住了，嘴巴打不開，好生氣。你快說！|He got stuck, and couldn't open his mouth, and he was furious. Go on!
+g|nervous|牠黏住了，嘴巴打不開，好生氣。|He got stuck, and couldn't open his mouth, and he was furious.
 @shirin
 g|idle|門口站著三隻動物、一個帥哥。裡面在煮早飯。|Three animals and a handsome boy at the gate. Breakfast cooking inside.
 g|nervous|我還是不知道要替誰加油。你說吧。|I still don't know who to cheer for. Go on.

@@ -66,7 +66,7 @@ g|sad|魚……|The fish…
 g|angry|我沒有忘記喔。我每次看到池子，都會跟裡面的魚說要小心。|I haven't forgotten. Every time I see a pond, I tell the fish to be careful.
 @shirin
 g|happy|我把去年節日的鞋穿來了！陪她一起等！|I wore last year's feast-day shoes! To keep her company!
-g|nervous|……有一點磨腳。快說。|…They pinch a bit. Do hurry.
+g|nervous|……有一點磨腳。|…They pinch a bit.
 
 # 1
 s|inn-dining-hall-dusk

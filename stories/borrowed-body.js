@@ -42,7 +42,7 @@ a|nervous|有是有……|Well, there is…
 g|happy|那就好！其他的等一下再說！|Then that's all right! We'll deal with the rest later!
 
 # recap
-a|idle|前面你還記得吧。我說快一點。|You remember the first part, I think. I'll be quick.
+a|idle|前面我挑幾句重要的說。|I'll just give you the parts that matter.
 s|cave-dusk
 a|idle|阿菲翁只肯嫁給全國最好看的人。這件事傳到了靈界。|Afiong would only marry the handsomest man in the land. Word of it reached the spirit world.
 a|idle|有一顆骷髏頭，向四個朋友借了臉、身體、手臂和腿，去娶了她。|A skull borrowed a face, a body, arms and legs from four friends, and went and married her.
@@ -51,22 +51,22 @@ a|idle|她想回家，他說不行。她天天照顧他的老媽媽，老媽媽�
 a|nervous|靈界的人會吃活人。今天晚上，已經有人來敲過門了。|The spirits eat living people. And tonight, someone's come knocking.
 @nadir
 g|idle|我量過了。我左手比右手短一點點。|I measured. My left arm's a tiny bit shorter than my right.
-g|happy|所以就算是自己的，也不一定剛好！好，你說！|So even your own don't always match! All right, go on!
+g|happy|所以就算是自己的，也不一定剛好！|So even your own don't always match!
 @ahd
 g|idle|她說要回家。那句話我還記得。|She said she wanted to go home. I haven't forgotten.
 g|idle|今天要讓她回去。|She's to get there today.
 @vellamo
 g|nervous|我現在看到太好看的人，都會先看他的脖子有沒有接縫！|Whenever I see someone too good-looking now, I check his neck for a seam!
-g|happy|目前都沒有！快說！|None so far! Go on!
+g|happy|目前都沒有！|None so far!
 @mizan
 g|happy|我畫了一顆頭。圓的，兩個洞。|I drew a head. Round, with two holes.
 g|idle|大家都說可怕。我覺得剛剛好。|Everybody says it's frightening. I think it's just right.
 @chandani
 g|nervous|老媽媽的水缸，現在有沒有水？|Is there water in the old mother's jar?
-g|happy|我今天早上幫隔壁婆婆裝滿了！好，你說！|I filled up the old lady's next door this morning! All right, go on!
+g|happy|我今天早上幫隔壁婆婆裝滿了！|I filled up the old lady's next door this morning!
 @shirin
 g|idle|我把我的三個條件抄下來，貼在抽屜裡了。|I've copied out my three conditions and stuck them in my drawer.
-g|nervous|後面加了一行：「不可以是借的。」你快說！|I've added a line: "Must not be borrowed." Go on!
+g|nervous|後面加了一行：「不可以是借的。」|I've added a line: "Must not be borrowed."
 
 # 1
 s|private-courtyard

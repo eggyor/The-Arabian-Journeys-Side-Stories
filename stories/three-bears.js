@@ -43,7 +43,7 @@ a|nervous|對不起……|I'm sorry…
 g|happy|今天我要一直笑！說吧！|Today I'm going to laugh the whole time! Go on!
 
 # recap
-a|idle|前面你還記得吧。我說快一點。|You remember the first part, I think. I'll be quick.
+a|idle|前面我說快一點。|I'll go quickly over the first part.
 s|forest
 a|idle|三隻熊煮好粥，太燙了，就出去散步。|Three bears made some porridge. It was too hot, so they went for a walk.
 s|inn-dining-hall
@@ -53,22 +53,22 @@ a|idle|三隻熊回來，一間一間找。最後走進了睡覺的房間。|The
 a|surprised|小小熊說：「有人睡在我的床上，還在這裡！」|"Somebody's been sleeping in my bed," said the little bear, "and they're still here!"
 @nadir
 g|happy|我試過了！同一鍋粥，小碗會先涼！|I've tried it! It's the same porridge, but the small bowl cools first!
-g|surprised|所以小小熊那碗剛剛好，不是運氣！說吧！|So it wasn't luck that the little bear's was just right! Go on!
+g|surprised|所以小小熊那碗剛剛好，不是運氣！|So it wasn't luck that the little bear's was just right!
 @ahd
 g|idle|我修好了我家的門閂。|I've mended the bolt on my door.
 g|idle|熊也應該修。說吧。|The bears should, too. Go on.
 @vellamo
 g|happy|我把每一個可能的犯人都列出來了！|I've made a list of all the suspects!
-g|happy|管家還在上面！快說！|The butler's still on it! Go on!
+g|happy|管家還在上面！|The butler's still on it!
 @mizan
 g|idle|那三顆棗子，我一直沒有吃。|I never did eat those three dates.
-g|happy|現在大的變小了，中的變皺了。說吧。|The big one's shrunk now, and the middling one's gone wrinkly. Go on.
+g|happy|現在大的變小了，中的變皺了。|The big one's shrunk now, and the middling one's gone wrinkly.
 @chandani
 g|happy|我幫小小熊想好了！椅子壞掉，可以坐在驢子上！|I've worked it out for the little bear! If your chair's broken, you can sit on a donkey!
 g|happy|快說！|Go on!
 @shirin
 g|happy|我回去跟同事演過了！我演小小熊！|We acted it out at work! I was the little bear!
-g|idle|主管演大熊。他不用演。快說！|My boss was the big one. He didn't have to act. Go on!
+g|idle|主管演大熊。他不用演。|My boss was the big one. He didn't have to act.
 
 # 1
 s|forest

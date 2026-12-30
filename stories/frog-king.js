@@ -25,7 +25,7 @@ g|nervous|……那要小心一點試。|…I'd better be careful, then.
 @ahd
 g|idle|誰下的魔法？|Who put it on him?
 a|idle|一個壞女巫。書上只寫了一句。|A wicked witch. She only gets one line.
-g|headache|那應該去找女巫。|Then somebody should go and see the witch.
+g|idle|那應該去找女巫。|Then somebody should go and see the witch.
 @vellamo
 g|happy|這個我會！我在好多客棧都聽過！|I know this one! I've heard it at lots of inns!
 a|happy|每一間說的都一樣嗎？|Was it the same at every inn?
@@ -44,7 +44,7 @@ a|nervous|書名都寫出來了……|It does say so in the title…
 g|happy|對吧！我就知道！|See! I knew it!
 
 # recap
-a|idle|前面你還記得吧。我說快一點。|You remember the first part, I think. I'll be quick.
+a|idle|我先把前面的線拉一遍。|Let me run the first part of the thread through my fingers.
 s|forest
 a|idle|公主的金球掉進井裡。青蛙幫她撈上來，她答應當他的朋友。|A princess dropped her golden ball down a well. A frog fetched it, and she promised to be his friend.
 a|nervous|她拿了球就跑掉了。|She took the ball, and ran.
@@ -54,19 +54,19 @@ a|idle|青蛙坐在桌上，吃了她盤子裡的東西，又要睡她的枕頭�
 a|idle|他說自己中了魔法。可是要怎麼解，他不肯先說。|He said he was under a spell. But he wouldn't tell her how to break it.
 @nadir
 g|happy|我去問了一隻青蛙。牠跳走了。|I went and asked a frog. It hopped away.
-g|idle|所以還不能下結論。說吧！|So I haven't got a result yet. Go on!
+g|idle|所以還不能下結論。|So I haven't got a result yet.
 @ahd
 g|idle|我這幾天答應別人以前，都會先想三次。|I've been thinking three times before I promise anything.
-g|headache|買菜變得好慢。說吧。|Shopping takes for ever now. Go on.
+g|idle|買菜變得好慢。說吧。|Shopping takes for ever now. Go on.
 @vellamo
 g|happy|我去那幾間客棧對過答案了！|I went back to those inns, and compared answers!
 g|angry|他們吵起來了！你快說，我要去公布！|They had a row about it! Go on, I've got to tell them who's right!
 @mizan
 g|idle|我畫了那隻青蛙。畫到一半，覺得裡面有別的東西。|I drew the frog. Halfway through, I felt there was something else inside.
-g|happy|我先停在那裡。說吧。|I've stopped there for now. Go on.
+g|happy|我先停在那裡。|I've stopped there for now.
 @chandani
 g|happy|我找到一隻青蛙！我跟牠說了早安！|I found a frog! I said good morning to it!
-g|idle|牠沒有變。不過牠也沒有跑！快說！|It didn't change. But it didn't run away, either! Go on!
+g|idle|牠沒有變。不過牠也沒有跑！|It didn't change. But it didn't run away, either!
 @shirin
 g|happy|我把錢莊後面那口井看過了！|I had a look in the well behind the bank!
 g|sad|只有一隻鞋子，還不成對。快說！|There was only a shoe. It didn't even have a partner. Go on!
@@ -85,7 +85,7 @@ g|idle|金子好重。他要用力踢水，才拿得上來。|Gold's so heavy. H
 @ahd
 g|idle|球掉了，再買一顆就好。|She's lost a ball. She can buy another.
 a|idle|是金的。|It was gold.
-g|headache|……那是我會去撈。|…Then I'd go in after it.
+g|idle|……那是我會去撈。|…Then I'd go in after it.
 @vellamo
 g|happy|「石頭都要難過了」！這隻青蛙會講話！|"You'd make a stone feel sorry"! This frog's got a way with words!
 g|idle|當過王子的，就是不一樣……啊，我先不能說。|You can tell he's been a pr… Oh. I'm not supposed to say yet.
@@ -338,7 +338,7 @@ g|happy|蘇格蘭人在想什麼！我要去！我要去看那口井！|What are
 a|happy|在世界盡頭喔。|It's at the end of the world, you know.
 g|happy|那更要去！我去過的地方，大家本來也都說是盡頭！|All the more reason! Everywhere I've been, people said it was the end of the world!
 g|idle|而且每次到了，都有人在那裡打水。|And whenever I get there, somebody's fetching water.
-g|happy|九十分！扣十分，因為篩子沒有帶走！|Ninety! Ten off for leaving the sieve behind!
+g|happy|只有一件事我不能接受。那個篩子，怎麼沒有帶走！|There's only one thing I can't forgive. How could they leave the sieve behind?!
 @mizan
 g|happy|篩子全部都是洞。青苔把洞變成不是洞。|A sieve's all holes. The moss turns them into not-holes.
 a|happy|你也喜歡那個篩子。|You like the sieve, too.

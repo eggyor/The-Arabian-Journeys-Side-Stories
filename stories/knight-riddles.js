@@ -24,7 +24,7 @@ g|happy|五題！還有一題大的！那就是六題！|Five! And a big one! Th
 a|happy|你還沒有聽就開始算了。|You're counting before you've heard any.
 g|happy|我把紙帶來了！要記錄答對率！|I've brought paper! I'm keeping score!
 @ahd
-g|headache|謎題。我不太會。|Riddles. I'm not much good at them.
+g|idle|謎題。我不太會。|Riddles. I'm not much good at them.
 a|idle|沒關係。答錯了也不會怎麼樣。|It doesn't matter. Nothing happens if you're wrong.
 g|idle|故事裡的人呢？|What about the one in the story?
 a|nervous|……她答錯的話，就有關係了。|…It matters if she's wrong.
@@ -55,16 +55,16 @@ a|idle|沒有核的櫻桃，是櫻桃花。比海還深的，是地獄。|A cher
 a|nervous|五題都過了。騎士站起來，說還有最後一題。|She'd got through all five. The knight stood up, and said there was one more.
 @nadir
 g|happy|我回去考了全班！餓那一題，只有兩個人答對！|I tried them on the whole class! Only two people got the one about hunger!
-g|idle|那兩個人剛好沒吃早餐。說吧！|They'd both missed breakfast. Go on!
+g|idle|那兩個人剛好沒吃早餐。|They'd both missed breakfast.
 @ahd
 g|idle|我走路的時候，自己想了一題。|I made one up while I was walking.
-g|headache|可是我忘了答案。說吧。|But I've forgotten the answer. Go on.
+g|headache|可是我忘了答案。|But I've forgotten the answer.
 @vellamo
 g|happy|我拿去考客人，答對的打九折！|I tried them on my customers! Ten per cent off if they got it right!
 g|sad|結果大家都好聰明。你快說！|They turned out to be terribly clever. Go on!
 @mizan
 g|idle|我一直在想那朵櫻桃花。|I keep thinking about that cherry flower.
-g|happy|它還不知道自己會有核。說吧。|It doesn't know yet that it'll have a stone. Go on.
+g|happy|它還不知道自己會有核。|It doesn't know yet that it'll have a stone.
 @chandani
 g|happy|我考了驢子！打雷那題，小黑答對了！|I tried them on the donkeys! Blackie got the one about thunder!
 g|idle|牠叫得好大聲，剛好那時候打雷。快說！|He brayed really loudly, and just then it thundered. Go on!
@@ -175,7 +175,7 @@ q|end
 g|happy|影子！傍晚的時候，影子比路還長！|A shadow! In the evening, it's longer than the road!
 g|idle|而且太陽下山的那一下，會變成沒有盡頭。|And just as the sun goes down, there's no end to it.
 @ahd
-g|headache|路就是路。走完了，就是那麼長。|A road's a road. When you've walked it, that's how long it is.
+g|idle|路就是路。走完了，就是那麼長。|A road's a road. When you've walked it, that's how long it is.
 a|happy|那有沒有走完了，還沒有完的？|Is there anything that isn't over when you've got to the end?
 g|surprised|……有。等人的時候。|…Yes. Waiting for someone.
 @vellamo

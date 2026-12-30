@@ -46,18 +46,18 @@ a|nervous|可、可能跟你們錢莊有一點不一樣。|It m-might not be qui
 g|happy|我準備好了！哪裡不對，我會舉手！|I'm ready! If there's anything wrong with it, I'll put up my hand!
 
 # recap
-a|idle|前面我說快一點。|I'll go quickly over the first part.
+a|idle|我翻回前面，唸幾行就好。|I'll turn back a few pages, and read you a line or two.
 s|shoreline|ocean
 a|happy|島上的錢是大大的石頭圓盤，搬不動，所以都放在原地。大家記得是誰的，就可以了。|The island's money was made of great round stones. You couldn't lift them, so they stayed where they were. People just remembered whose they were.
 s|shoreline-dusk|ocean
 a|idle|有一位船長，挖了最大最美的一塊。回來的路上遇到暴風雨，他把繩子砍斷，石頭沉到海底了。|One captain cut the biggest and most beautiful of all. On the way home there was a storm. He cut the rope, and the stone sank.
-a|surprised|可是全島都說，那塊錢還是他的。過了好多年，他們家都是最有錢的。|But the whole island said that it was still his. Years and years went by, and they were still the richest family there.
+a|surprised|可是全島都說那塊錢還是他的。過了好多年，他們家都是最有錢的。|But the whole island said that it was still his. Years and years went by, and they were still the richest family there.
 a|nervous|船長的曾孫子想知道，石頭到底在不在。他划船出去了。|The captain's great-grandson wanted to know if it was really there. So he paddled out to look.
 @nadir
 g|nervous|我懂他！我也會去看！不看會睡不著！|I understand him! I'd have gone, too! I couldn't have slept!
 g|happy|所以在不在？在不在？|So is it there? Is it?
 @ahd
-g|idle|我記得。船長砍了繩子。|I remember. The captain cut the rope.
+g|idle|船長砍了繩子。|The captain cut the rope.
 g|idle|說吧，那個小孩看到什麼。|Go on. What did the boy see?
 @vellamo
 g|happy|我跟夥計說了這個故事，他們說：「那我們的薪水可以沉在海底嗎？」|I told my crew this one. They said, "Can you pay us at the bottom of the sea?"
@@ -108,7 +108,7 @@ g|idle|中間的洞也是圓的。圓的裡面，還有一個圓的。|And the h
 g|happy|石頭魚也很可愛啊！怎麼不要！|I'd have liked the stone fish! Why didn't they want it?!
 g|happy|給我！我放在水桶裡，驢子喝水的時候就會看到！|I'll have it! I'd put it in the bucket, and the donkeys would see it when they drink!
 @shirin
-g|idle|所以一開始不是錢，是「好漂亮，我想帶回家」。|So it wasn't money at first. It was, "How pretty, I want to take it home."
+g|idle|所以一開始只是「好漂亮，我想帶回家」。|So at first it was only, "How pretty, I want to take it home."
 g|lovestruck|那跟喜歡一個人一樣嘛……看到了，就想帶回家……|That's just like falling for somebody… You take one look, and you want to take him home…
 
 # 2
@@ -135,7 +135,7 @@ g|surprised|什麼都沒有動！！可是有人變有錢，有人買到地！�
 g|idle|那變的東西在哪裡？……在大家的腦袋裡。哇。|So where's the thing that changed? …In everybody's head. Wow.
 @ahd
 g|idle|錢放在路邊，沒有人拿。|Money by the roadside, and nobody takes it.
-g|idle|不是因為搬不動。是因為大家都記得。|It isn't because it's too heavy. It's because everyone remembers.
+g|idle|大家都記得那是誰的。所以沒有人會去動。|Everyone remembers whose it is. So nobody touches it.
 g|happy|這樣的地方，晚上可以睡得很好。|You could sleep well in a place like that.
 @vellamo
 g|happy|不用搬貨！！說一聲就好！！我要搬去那裡做生意！！|You needn't carry a thing!! You just say so!! I'm moving there!!
@@ -193,7 +193,7 @@ g|idle|我看過很多人抱著錢不放。會放手的，好少。|I've seen a 
 
 # 4
 s|shoreline|ocean
-a|idle|船回來了。全島的人都跑到海邊，因為大家都聽說，船長要帶最大的石頭回家。|The canoe came in. Everybody ran down to the beach. They'd all heard that the captain was bringing home the biggest stone ever.
+a|idle|船回來了。全島的人都跑到海邊，因為大家都聽說船長要帶最大的石頭回家。|The canoe came in. Everybody ran down to the beach. They'd all heard that the captain was bringing home the biggest stone ever.
 a|sad|船後面什麼都沒有，只有一段斷掉的繩子。|There was nothing behind the canoe, only the end of a rope.
 a|nervous|船長站在沙灘上，說：「有一塊石頭，好大，好白。它在海底。」大家都安靜了。|The captain stood on the sand. "There was a stone," he said. "It was very big, and very white. It's at the bottom of the sea." Nobody said a word.
 a|idle|有一位老人走出來，問：「我們怎麼知道，真的有那塊石頭？」|An old man stepped forward. "How do we know," he said, "that there really was a stone?"
@@ -237,12 +237,12 @@ a|idle|船長老了，走了。看過那塊石頭的人，也一個一個走了�
 q|那塊石頭，還能買東西嗎？|Could you still buy things with it?
 o|不能了|Not any more
 a|idle|不能了。這樣想很合理。看過的人都不在了，誰還會相信呢？|Not any more. That makes sense. If nobody's left who saw it, who'd believe in it?
-a|surprised|可是在那個島上，可以。跟別的石頭完全一樣。全島都說，他們家最有錢。|But on that island, you could. It was just as good as any other. The whole island said that they were the richest family there.
+a|surprised|可是在那個島上，可以。跟別的石頭完全一樣。全島都說他們家最有錢。|But on that island, you could. It was just as good as any other. The whole island said that they were the richest family there.
 o|只能算一半|It only counted for half
 a|happy|算一半！聽起來像在殺價。他們沒有殺價。|Half! That sounds like haggling. They didn't haggle.
-a|surprised|它完全算數，跟別的石頭一樣。全島都說，他們家最有錢。|It counted for all of it, just like any other. The whole island said that they were the richest family there.
+a|surprised|它完全算數，跟別的石頭一樣。全島都說他們家最有錢。|It counted for all of it, just like any other. The whole island said that they were the richest family there.
 o|可以，跟別的石頭一樣|Yes, just like any other stone
-a|surprised|可以，對了！跟靠在牆邊的石頭完全一樣。全島都說，他們家最有錢。|Yes is right! It was just as good as if it was leaning on the wall. The whole island said that they were the richest family there.
+a|surprised|可以，對了！跟靠在牆邊的石頭完全一樣。全島都說他們家最有錢。|Yes is right! It was just as good as if it was leaning on the wall. The whole island said that they were the richest family there.
 q|end
 r
 a|nervous|船長的曾孫子，每天都看著牆邊的空位。有一天他問奶奶：「如果石頭早就不在了呢？」|The captain's great-grandson used to look at that empty space every day. And one day he said to his grandmother, "What if it isn't there any more?"
@@ -295,7 +295,7 @@ g|happy|嘿嘿。其實我會偷看一眼。|Hee hee. I'd have had a little peek
 g|idle|奶奶也去過。|She'd been there, too.
 a|happy|嗯。我猜她年輕的時候也問過「如果」。|Mm. I think that she used to ask, "What if?" when she was young.
 g|idle|她沒有跟他說。讓他自己去，自己回來。|She didn't tell him that. She let him go, and she let him come back.
-g|happy|這樣他就不是聽來的了。是他自己決定要信的。|So now he hasn't just been told. He's made up his own mind to believe it.
+g|happy|這樣，就是他自己決定要信的。|So he's made up his own mind to believe it.
 a|idle|你有這種東西嗎？沒有看到，可是你信。|Have you got anything like that? Something that you believe in, and can't see?
 g|idle|（想了一下）你說你會在。我沒有每天來看。|(thinking about it) You said that you'd be here. I don't come and check every day.
 @vellamo

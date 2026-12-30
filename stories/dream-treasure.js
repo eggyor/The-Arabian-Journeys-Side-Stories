@@ -43,7 +43,7 @@ a|surprised|你有去找過嗎？|Have you ever looked?
 g|nervous|那是老闆的錢箱。|That's my boss's money box.
 
 # recap
-a|idle|前面你還記得吧。我說快一點。|You remember the first part, I think. I'll be quick.
+a|idle|同一個開頭，這次說短一點。|It's the same beginning, only shorter this time.
 s|diwan-governors-office-dusk
 a|idle|巴格達有個人，錢都沒有了，只剩一棟房子，院子裡有噴水池。|A man in Baghdad had lost all his money. He had only his house left, with a fountain in the courtyard.
 a|idle|夢裡有人說：「你的財寶在開羅。」他就走了好遠的路去找。|"Your fortune is in Cairo," said a voice in a dream. So he walked all that way to find it.
@@ -56,7 +56,7 @@ g|idle|我在床邊放了紙筆。夢到什麼，馬上寫下來。|I've put pen
 g|nervous|寫了三天，每一張都是「餓」。|I've done it for three days. Every page says "hungry".
 @ahd
 g|idle|我去看過我們住的那間旅店的井。什麼都沒有。|I had a look in the well at my inn. There's nothing down there.
-g|happy|可是水很好喝。說吧。|The water's good, though. Go on.
+g|happy|可是水很好喝。|The water's good, though.
 @vellamo
 g|happy|我現在碰到人就問：「你最近有沒有做夢？」|I ask everyone I meet, "Had any dreams lately?"
 g|nervous|有個人夢到我欠他錢。你快說！|One man said he'd dreamt I owed him money. Do go on!
@@ -68,7 +68,7 @@ g|happy|我在棚子裡挖了一個洞！|I dug a hole in our shed!
 g|nervous|被罵了。還要自己填回去。|I got told off. And I had to fill it in again.
 @shirin
 g|idle|我問了櫃檯每個人，最近夢到什麼。|I asked everyone at the counter what they've been dreaming about.
-g|happy|全部都夢到放假！好，你說！|Holidays! All of them! Right, go on!
+g|happy|全部都夢到放假！|Holidays! All of them!
 
 # 1
 s|private-courtyard
@@ -241,7 +241,7 @@ g|happy|快挖快挖！我也來幫忙！|Dig, dig! I'll help!
 g|idle|小黑也會挖。牠每次都把我種的豆子挖出來。|Blackie can dig, too. He always digs up my beans.
 @shirin
 g|nervous|挖之前先關門！窗戶也要關！|Shut the door before you dig! And the windows!
-g|idle|挖到東西的客人，都是鄰居比我們還早知道。|Whenever a customer digs something up, the neighbours know before we do.
+g|nervous|他一個人挖，會不會閃到腰啊……先吃一點東西再挖嘛。|He'll hurt his back, digging all by himself… He should have something to eat first.
 a|happy|他會記得關的。|He'll remember.
 
 # fork

@@ -143,7 +143,7 @@ g|surprised|室內下冰雹？！雲在哪裡？！|Hail, indoors?! Where's the 
 a|happy|書上沒有寫雲。|The book doesn't mention a cloud.
 a|nervous|弟弟的牙齒一直響。喀喀喀喀。哥哥的眉毛都白了。|The younger one's teeth were chattering. The elder one's eyebrows had gone white.
 g|nervous|喀喀喀……你不要學得那麼像，我也開始冷了。|Ch-ch-ch… Don't do it so well. Now I'm getting cold, too.
-a|idle|死神在外面等。他們想，明天早上打開門，就會看到兩根冰柱。|The lords were waiting outside. In the morning, they thought, we'll open the door, and find two icicles.
+a|idle|死神在外面等，心想：「明天早上打開門，就會看到兩根冰柱。」|The lords were waiting outside. In the morning, they thought, we'll open the door, and find two icicles.
 a|idle|兄弟倆看了看四周。角落裡有冰，有石頭，還有幾塊好舊的木頭。|The brothers looked round. In the corners there was ice, and stone, and some very old bits of wood.
 q|要怎麼撐到早上？|How will they last till morning?
 o|一直跑，一直跳|Keep running and jumping
@@ -203,7 +203,7 @@ a|happy|唱歌！小驢子可能會睡。肚子餓的話，唱什麼都睡不著
 a|surprised|他們把帶來的骨頭拿出來，一隻分一根。豹咬住骨頭，就誰都不想理了。|They took out the bones that they'd brought, one for each. Once the jaguars had those, they weren't interested in anybody.
 q|end
 r
-g|happy|對！！不是壞，是餓！！先吃飯！！|Yes!! They weren't bad, they were hungry!! Dinner first!!
+g|happy|對！！牠們是餓了！！先吃飯！！|Yes!! They were hungry!! Dinner first!!
 a|happy|整間屋子都是喀啦喀啦的聲音。死神在外面聽到，高興得跳起來。|All you could hear was crunching. Outside, the lords heard it, and jumped for joy.
 a|happy|死神說：「聽！在咬他們的骨頭了！」|"Listen!" they said. "They're crunching up their bones!"
 g|happy|哈哈哈！是在吃點心！|Wakakaka! They're having a snack!
@@ -342,11 +342,11 @@ g|idle|（把椅子往前拉了一點）|(pulling the chair a little closer)
 @vellamo
 a|idle|Vellamo 在黑屋子記得的，是牆角兩支燒完的火把。|What Vellamo remembers from the Dark House is two burned-out torches in the corner.
 @ahd
-a|idle|Ahd 記得，死神說過「上次那兩個」。她還說，他們是自己想來的。|Ahd remembers "the last two". And she says that the brothers wanted to come.
+a|idle|Ahd 記得，死神說過「上次那兩個」。她還說他們是自己想來的。|Ahd remembers "the last two". And she says that the brothers wanted to come.
 @nadir
 a|idle|Nadir 記得，弟弟在火旁邊問：「他們那時候，有沒有火？」|Nadir remembers what the younger one asked, by the fire. "Did they have a fire, back then?"
 @chandani
-a|idle|Chandani 記得，哥哥每一根骨頭都先看過。她說，他們在找人。|Chandani remembers him looking at every bone. They were looking for someone, she says.
+a|idle|Chandani 記得，哥哥每一根骨頭都先看過。她說他們在找人。|Chandani remembers him looking at every bone. They were looking for someone, she says.
 @mizan
 a|idle|Mizan 記得那張地圖。哥哥的手指，停在球場的角落。|Mizan remembers the map, and the finger that stopped in a corner of the ball court.
 @shirin

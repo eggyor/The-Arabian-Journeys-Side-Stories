@@ -73,7 +73,7 @@ a|idle|隊長看到一個商人在打他，就把商人抓了，今天就要處�
 a|idle|商人喊：「等一下！我打他以前，他就站在牆邊了！」|"Wait!" shouted the merchant. "He was already standing by that wall when I got there!"
 g|idle|站在牆邊。一條直的線，靠著另一條直的線。|Standing by the wall. One straight line, leaning on another.
 s|market-stall-dusk
-a|idle|商人說，那天晚上他去朋友家喝酒，喝到半夜。|The merchant said that he'd been drinking at a friend's house till the middle of the night.
+a|idle|商人說那天晚上他去朋友家喝酒，喝到半夜。|The merchant said that he'd been drinking at a friend's house till the middle of the night.
 a|nervous|回家的路上，有人從後面抽走他的頭巾，跑掉了。那是他最貴的一條。|On his way home, somebody pulled the turban off his head from behind, and ran. It was his best one.
 a|idle|他氣得不得了，換了一條舊的，再出門去找。|He was very cross. He put on an old one, and went out again to look for it.
 a|idle|街上好黑。他走到一家店門口，看到牆邊站著一個人，不說話。|The street was very dark. By a shop he saw a man standing against the wall. He wasn't saying anything.
@@ -96,7 +96,7 @@ q|end
 r
 g|idle|會站的東西，自己會調整。被放著的東西，碰一下就倒。|Something that's standing keeps its own balance. Something that's been put there falls if you touch it.
 g|idle|他是被放著的。可是手為什麼會勾住？|He'd been put there. But then why did his hand catch?
-a|surprised|……商人說，大概是剛好勾到。|…The merchant said that it must have been by chance.
+a|surprised|……商人說大概是剛好勾到。|…The merchant said that it must have been by chance.
 s|palace-court
 a|idle|商人說完了，低著頭：「可是我打了他。這是真的。」|When the merchant had finished, he hung his head. "But I did hit him," he said. "That's true."
 a|surprised|這時候，人群裡有人推開大家，跑到台子前面。|And just then somebody came pushing through the crowd, right up to the platform.
@@ -112,7 +112,7 @@ g|happy|聽說你有一個故事，要分給大家聽？我是第幾個？|I hea
 a|happy|第三個。管家的說法，我想給你。你最懂倉庫。|You're third. You're getting the steward. You know all about storerooms.
 g|happy|管家！倉庫！終於有我的專業！前面先跟我說！|A steward! A storeroom! My speciality at last! Tell me what I've missed!
 a|idle|國王的說笑話的人，天快亮時倒在街上。隊長抓了打他的商人。|The king's jester was found in the street before dawn. The captain arrested the merchant who was hitting him.
-a|idle|商人說，那個人本來就靠在牆邊，是他自己倒過來的。|The merchant says that the man was already leaning on the wall, and fell on him.
+a|idle|商人說那個人本來就靠在牆邊，是他自己倒過來的。|The merchant says that the man was already leaning on the wall, and fell on him.
 a|surprised|正要處死商人的時候，國王的管家跑出來喊：「是我！」|They were about to put the merchant to death when the king's steward ran out. "It was me!" he shouted.
 g|surprised|自己跑出來？！躲起來就沒事了耶！|He came out by himself?! He'd have been safe if he'd kept quiet!
 s|inn-dining-hall-dusk
@@ -156,7 +156,7 @@ g|happy|姊！大家都聽過了，只有我還沒有！|Everybody's heard some 
 a|happy|還有兩個人也沒有。醫生的部分，我特別留給你。|There are two others who haven't. I've been saving the doctor for you.
 g|happy|好！我帶了紙筆！案情是什麼？|Good! I've brought paper! What are the facts?
 a|idle|國王的說笑話的人倒在街上。商人打過他。可是商人說他本來就靠在牆邊。|The king's jester was found in the street. A merchant had hit him, but says he was already leaning on the wall.
-a|idle|管家說，牆邊是他放的。他在自己家的煙囪下面打了那個人一棍。|The steward says that he put him there. He'd hit him with a stick, under his own chimney.
+a|idle|管家說牆邊是他放的。他在自己家的煙囪下面打了那個人一棍。|The steward says that he put him there. He'd hit him with a stick, under his own chimney.
 a|surprised|現在又有一個醫生跑出來喊：「是我！」|And now a doctor's come running out. "It was me!" he says.
 g|idle|所以線索是倒著走的。街上，煙囪，再來是醫生。|So it goes backwards. The street, the chimney, and then the doctor.
 s|library-scriptorium-dusk
@@ -247,7 +247,7 @@ g|happy|終於輪到我！大家都不肯跟我說！Vellamo 只說了「呃」�
 a|happy|因為你的這一段在最前面。所有的事，都是從你這裡開始的。|That's because yours comes first. Everything starts with your part.
 g|surprised|真的嗎？！我坐好了！|Really?! I'm sitting up straight!
 a|idle|我快快說。國王的說笑話的人不會動了。商人和管家都打過他。|Quickly, then. The king's jester has stopped moving. A merchant hit him, and so did a steward.
-a|idle|醫生把他踢下樓梯。女僕說，是一對夫妻用毯子包著他，抱來的。|A doctor kicked him downstairs. And a maid says that a husband and wife brought him, wrapped in a blanket.
+a|idle|醫生把他踢下樓梯。女僕說是一對夫妻用毯子包著他，抱來的。|A doctor kicked him downstairs. And a maid says that a husband and wife brought him, wrapped in a blanket.
 a|idle|現在那個先生站出來了。他是喀什噶爾的裁縫。|Now the husband's come forward. He's a tailor, in Kashgar.
 g|surprised|喀什噶爾！我家！！是哪一條街的裁縫？！|Kashgar! That's home!! Which street's he on?!
 a|nervous|……書上沒有寫。|…The book doesn't say.

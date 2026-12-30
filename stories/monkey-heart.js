@@ -42,7 +42,7 @@ a|happy|後來有找回來嗎？|Did you get it back?
 g|happy|有啊！又忘在別的攤子了！|Oh, yes! And then I left it at another stall!
 
 # recap
-a|idle|前面你還記得吧。我說快一點。|You remember the first part, I think. I'll be quick.
+a|idle|同一個開頭，這次說短一點。|It's the same beginning, only shorter this time.
 s|shoreline-dusk|ocean
 a|idle|猴子住在海邊的果樹上。牠天天請鱷魚吃果子，變成了好朋友。|A monkey lived in a fruit tree by the sea. Every day he gave a crocodile fruit, and they became friends.
 a|idle|鱷魚的太太說她病了，要吃猴子的心才會好。|The crocodile's wife said she was ill, and only a monkey's heart would cure her.
@@ -51,10 +51,10 @@ a|idle|猴子說：「我的心掛在樹上，沒有帶出來。」|"My heart's 
 a|idle|鱷魚相信了，揹著牠往回游。現在快要靠岸了。|The crocodile believed him, and turned back. Now they've nearly reached the shore.
 @nadir
 g|idle|我後來把手放在胸口數過。一天大概跳十萬下。|I put my hand on my chest and counted. It beats about a hundred thousand times a day.
-g|happy|所以絕對不能掛在樹上！好，換你說！|So you definitely can't hang it in a tree! All right, your turn!
+g|happy|所以絕對不能掛在樹上！|So you definitely can't hang it in a tree!
 @ahd
 g|idle|猴子上岸以後，先不要回頭。|When the monkey gets ashore, he shouldn't look back.
-g|idle|說吧。我想知道牠有沒有回頭。|Go on. I want to know if he does.
+g|idle|我想知道，後來誰先開口。|I want to know which of them spoke first.
 @vellamo
 g|happy|前幾天有人催我付錢，我說：「錢掛在樹上了。」|Someone was pressing me to pay up the other day. "My money's hanging in a tree," I said.
 g|nervous|他沒有像鱷魚那麼好騙。你快說。|He wasn't as easy to fool as the crocodile. Do go on.
@@ -66,7 +66,7 @@ g|nervous|快一點快一點！猴子還坐在鱷魚背上！|Hurry, hurry! He's
 g|happy|我有幫牠留一塊烤餅！|I've saved him some flatbread!
 @shirin
 g|happy|我現在下班的時候，都說：「心已經先回家了。」|When it's time to go home now, I say, "My heart's already left."
-g|nervous|老闆說那人留下來就好。快說！|My boss said the rest of me could stay, then. Go on!
+g|nervous|老闆說那人留下來就好。|My boss said the rest of me could stay, then.
 
 # 1
 s|shoreline|ocean

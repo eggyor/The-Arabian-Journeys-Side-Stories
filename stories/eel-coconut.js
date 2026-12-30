@@ -44,7 +44,7 @@ a|idle|是一個有一點奇怪的故事。|It's a rather odd story.
 g|happy|你哪一個故事不奇怪！快說！|They're all odd! Go on!
 
 # recap
-a|idle|前面我說快一點。|I'll go quickly over the first part.
+a|idle|先想一下，這個故事是怎麼開始的。|Let me think how this one began.
 s|shoreline|ocean
 a|idle|女孩西娜撿到一條小鰻魚，養在碗裡。牠長大了，搬到村子的水池。|Sina found a baby eel, and kept it in a bowl. It grew, and it moved to the village pool.
 a|nervous|牠長得比她還長，一直看著她。她嚇得跑掉了。|It grew longer than she was. It kept staring at her. She was frightened, and ran.
@@ -54,7 +54,7 @@ a|surprised|最後，她坐在兩個長老中間。鰻魚從水裡爬出來，�
 g|happy|牠要說話了！我等了好幾天！魚的嘴巴要怎麼發出聲音！|It's going to talk! I've been waiting for days! How does a fish make sounds?!
 g|idle|你先說牠說了什麼。怎麼說的，我自己研究。|You tell me what it says. I'll work out how.
 @ahd
-g|idle|我記得。她叫牠不要跟，牠還是跟。|I remember. She told it not to follow her, and it did.
+g|idle|她叫牠不要跟，牠還是跟。|She told it not to follow her, and it did.
 g|idle|看牠怎麼解釋。|Let's hear its excuse.
 @vellamo
 g|happy|鰻魚上岸！全場安靜！我記得停在這裡！|The eel's on land! The whole crowd's gone quiet! That's where we stopped!
@@ -195,7 +195,7 @@ a|idle|這一天，她走進一個村子。村子的廣場上，大家正在開�
 a|happy|島上開會的時候，長老坐成一圈。誰有什麼難事，都可以坐進來說。|On the islands, the elders sit in a ring. If you're in trouble, you can come and sit down, and tell them.
 a|sad|西娜一句話也沒有說，就坐到兩個長老中間。長老往旁邊挪了一點，讓她坐好。|Sina didn't say a word. She sat down between two of the elders. They moved up a little, to make room.
 a|nervous|他們看到她一直往水邊看，就懂了。有人站起來，拿了一根棍子。|They saw how she kept glancing at the water, and they understood. Somebody stood up, and picked up a stick.
-a|idle|廣場中間是乾的。大家都想，這次牠過不來了。|The ground in the middle was dry. It can't come here, they all thought.
+a|idle|廣場中間是乾的。大家心想：「這次牠過不來了。」|The ground in the middle was dry. It can't come here, they all thought.
 q|你覺得，鰻魚為什麼一直跟著她？|Why do you think it keeps following her?
 o|牠想她|It misses her
 a|sad|想她。碗裡那麼小的時候，牠就只認識她一個人。|It misses her. When it was tiny, in that bowl, she was the only person it knew.
@@ -264,7 +264,7 @@ g|idle|好。大家都在。可以聽了。|All right. Everybody's here. We can 
 
 # fork
 a|idle|牠說了什麼，每一座島都不一樣。|What it said depends on which island you're on.
-a|surprised|連西娜的心情，都不一樣。有一座島說，她害怕。有一座島說，她討厭牠。|Even Sina's feelings are different. On one island, she's frightened. On another, she can't stand it.
+a|surprised|連西娜的心情，都不一樣。有一座島說她害怕。有一座島說她討厭牠。|Even Sina's feelings are different. On one island, she's frightened. On another, she can't stand it.
 a|idle|還有一座島說……你選一個，我再告訴你。|And on another… No, you choose one, and then I'll tell you.
 
 # end king
@@ -310,7 +310,7 @@ a|happy|西娜可以自己走過去。|And Sina can go to it when she wants to.
 @chandani
 g|surprised|椰子的臉！！我知道！！我每次剖椰子，它都在看我！！|The coconut's face!! I know it!! It always looks at me when I open one!!
 a|happy|你們那裡的椰子也有臉？|Do yours have faces, too?
-g|happy|有！三個洞！隔壁的伯伯說，要從嘴巴那個洞打開！|Yes! Three holes! The old man next door says that you've got to open it at the mouth!
+g|happy|有！三個洞！隔壁的伯伯說要從嘴巴那個洞打開！|Yes! Three holes! The old man next door says that you've got to open it at the mouth!
 g|sad|我以後不敢大力敲了……|I won't dare whack them any more…
 a|idle|那你要怎麼開？|Then how will you open them?
 g|happy|先說「打擾一下」，再敲！|I'll say, "Excuse me," and then I'll whack!
@@ -324,7 +324,7 @@ g|happy|我會請他喝茶！好好的那種茶葉！|They get a cup of tea! The
 
 # end parcel
 s|palace-court
-a|surprised|大溪地島上的人說，她從一開始就討厭牠。她叫希娜，牠是湖裡的國王。|In Tahiti they say that she couldn't stand it from the start. She's called Hina there, and the eel's the king of a lake.
+a|surprised|大溪地島上的人說她從一開始就討厭牠。她叫希娜，牠是湖裡的國王。|In Tahiti they say that she couldn't stand it from the start. She's called Hina there, and the eel's the king of a lake.
 a|nervous|爸爸媽媽替她訂了婚。她去見新郎，一看，是一條好大好大的鰻魚。|Her parents had promised her in marriage. She went to meet the bridegroom, and he was an enormous eel.
 a|idle|她馬上就跑，跑去找一位叫毛伊的大英雄。毛伊用大魚鉤，抓住了鰻魚。|She ran straight to Maui, the great hero. And Maui caught the eel on his big fish hook.
 a|angry|鰻魚說：「你現在討厭我。可是有一天，你會親我，還會很喜歡。」|"You hate me now," said the eel. "But one day you'll kiss me, and like it."
@@ -390,7 +390,7 @@ g|happy|我是講道理！|It's only the truth!
 
 # end rain
 s|cave
-a|surprised|曼加伊亞島上的人說，前面全錯了。她叫伊娜。她從來沒有逃跑過。|On Mangaia they say that we've got it all wrong. Her name's Ina there. And she never ran away.
+a|surprised|曼加伊亞島上的人說前面全錯了。她叫伊娜。她從來沒有逃跑過。|On Mangaia they say that we've got it all wrong. Her name's Ina there. And she never ran away.
 a|happy|她在河裡洗澡，遇見一條鰻魚。鰻魚上了岸，變成一個年輕人。他們喜歡上對方了。|She was bathing in the stream when she met an eel. It came ashore, and turned into a young man. And they fell in love.
 a|idle|他每天晚上來找她，天亮就變回鰻魚。這件事，只有他們兩個人知道。|He came to her every night. At dawn he turned back into an eel. Nobody knew but the two of them.
 s|inn-room-dusk|rain
@@ -405,7 +405,7 @@ a|sad|水退的那天，大家都在唱歌。沒有人知道，伊娜為什麼�
 a|idle|後來全島的人都有椰子可以喝。她還是沒有說。|In time the whole island had coconuts to drink. She still didn't tell anyone.
 @nadir
 g|surprised|兩根芽？！一個頭種下去，長出兩棵？！|Two shoots?! She planted one head, and two trees came up?!
-a|idle|那裡的人說，所以椰子有兩種。|They say that that's why there are two kinds of coconut.
+a|idle|所以那裡的人說椰子有兩種。|They say that that's why there are two kinds of coconut.
 g|idle|……兩棵。那它們就不是一個人了。|…Two. Then neither of them's alone.
 a|surprised|Nadir。|Nadir.
 g|happy|怎麼了？兩棵的話授粉比較容易啊！|What? It's easier to pollinate if there are two!

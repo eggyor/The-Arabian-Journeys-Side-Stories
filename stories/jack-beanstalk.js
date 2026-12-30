@@ -41,7 +41,7 @@ a|nervous|書上沒有寫。|The book doesn't say.
 g|angry|每次都不寫！|They never do!
 
 # recap
-a|idle|前面你還記得吧。我說快一點。|You remember the first part, I think. I'll be quick.
+a|idle|你聽過前面了，我說短一點。|You've heard the first part, so I'll keep it short.
 s|sky
 a|idle|傑克用一頭牛換了五顆豆子。一夜之間，豆莖長到了雲上。|Jack swapped a cow for five beans. Overnight, a beanstalk grew up into the clouds.
 a|idle|雲上住著會吃小孩的巨人。他太太給傑克早餐，還把他藏起來。|A giant who ate children lived up there. His wife gave Jack breakfast, and hid him.
@@ -53,19 +53,19 @@ g|happy|我種了五顆豆子！最高的那一棵，已經到我的膝蓋了！
 g|idle|到雲上還要一陣子。你先說。|It'll be a while before it reaches the clouds. You go on.
 @ahd
 g|idle|那頓早餐，我想了幾天。|I've been thinking about that breakfast.
-g|headache|還沒有想通。說吧。|I haven't worked it out yet. Go on.
+g|headache|還沒有想通。|I haven't worked it out yet.
 @vellamo
 g|happy|我現在看到廚房，都會多看一眼誰在煮飯！|Now, whenever I pass a kitchen, I look to see who's cooking!
-g|happy|都是你害的！快說！|It's all your fault! Go on!
+g|happy|客棧的廚師以為我要偷吃！|The cook at the inn thought I was after the food!
 @mizan
 g|idle|我畫了那根豆莖。紙不夠長，接了三張。|I drew the beanstalk. The paper wasn't long enough, so I joined up three sheets.
-g|happy|上面那張還是空的。說吧。|The top one's still empty. Go on.
+g|happy|上面那張還是空的。|The top one's still empty.
 @chandani
 g|happy|我回去告訴豆子，有人用五顆豆子換一頭牛！|I told Bean that somebody gave five beans for a cow!
-g|nervous|牠好像在想自己值多少。你快說！|I think she's wondering what she's worth. Go on!
+g|nervous|牠好像在想自己值多少。|I think she's wondering what she's worth.
 @shirin
 g|idle|我問過我們錢莊，雞可不可以拿來抵押。|I asked at the bank whether we'd take a hen as security.
-g|happy|主管說要先看牠下蛋。好，你說！|My boss said he'd have to watch it lay first. Right, go on!
+g|happy|主管說要先看牠下蛋。|My boss said he'd have to watch it lay first.
 
 # 1
 s|farmland

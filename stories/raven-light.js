@@ -17,7 +17,7 @@ TEA.stories.push({
   script: `
 # open
 a|idle|今天的故事好遠好遠，要過兩個大海。那裡的人最喜歡說烏鴉。|Today's story comes from very far away, across two great seas. The people there love to tell about Raven.
-a|happy|他們說，天上的光，是烏鴉偷來的。|They say that he stole the light in the sky.
+a|happy|他們說天上的光，是烏鴉偷來的。|They say that he stole the light in the sky.
 @nadir
 g|surprised|偷光？！光要怎麼拿？！它又沒有重量！|He stole light?! How do you pick it up?! It doesn't weigh anything!
 a|happy|裝在盒子裡。|It was in a box.
@@ -44,7 +44,7 @@ a|nervous|是一隻鳥。|He's a bird.
 g|happy|會變成人的那種，對不對！你的故事都會變！|The sort that turns into a man, I bet! They always do, in your stories!
 
 # recap
-a|idle|前面我說快一點。|I'll go quickly over the first part.
+a|idle|前面你還記得吧。我說快一點。|You remember the first part, I think. I'll be quick.
 s|forest-dusk
 a|idle|從前世界是黑的。光都放在三個盒子裡，盒子是一個老人的。|Once the world was dark. All the light was in three boxes, and the boxes belonged to an old man.
 a|happy|烏鴉變成一根針葉，讓老人的女兒喝下去，再生出來，變成他的孫子。|Raven turned himself into a pine needle. The old man's daughter drank it, and he was born as her baby.
@@ -54,7 +54,7 @@ a|surprised|拿到最後一個盒子，他變回烏鴉，從屋頂的洞飛走�
 g|happy|我昨天抬頭看星星，一直在想，哪一顆是第一個掉出來的！|I was looking at the stars last night, and wondering which one fell out first!
 g|idle|他現在在外面，盒子還沒有打開。對嗎？|He's outside now, and the box is still shut. Is that right?
 @ahd
-g|idle|我記得。外公給他的時候，好難過。|I remember. His grandfather was so sad when he gave it to him.
+g|idle|外公給他的時候，好難過。|His grandfather was so sad when he gave it to him.
 g|idle|說吧。今天換哪一種。|Go on. Which one is it today?
 @vellamo
 g|happy|我學會那個哭聲了！「嗚嘎——！」商會的人都嚇死了！|I've learned the cry! "Waa-kraa!" I scared the whole guild!
@@ -71,10 +71,10 @@ g|happy|今天給我一個不酸的！拜託！|Give me one today that won't mak
 
 # 1
 s|forest-dusk
-a|idle|那裡的人說，世界剛開始的時候，沒有太陽，沒有月亮，也沒有星星。|The people there say that in the beginning there was no sun. There was no moon, and there were no stars.
+a|idle|那裡的人說世界剛開始的時候，沒有太陽，沒有月亮，也沒有星星。|The people there say that in the beginning there was no sun. There was no moon, and there were no stars.
 a|happy|大家走路都會撞到樹。我沒看過那麼暗的地方，先借一片晚上的樹林。|Everyone walked into trees. I've never been anywhere so dark. I've borrowed a wood at night.
 a|idle|那時候有一隻烏鴉，全身都是白的。他好聰明，也好愛惡作劇。|There was a raven in those days, and he was white all over. He was very clever, and he loved playing tricks.
-a|idle|他聽說，大河上游住著一個有錢的老人。光都在他家裡，裝在三個盒子裡。|He heard of a rich old man who lived far up the great river. All the light was in his house, in three boxes.
+a|idle|他聽說大河上游住著一個有錢的老人。光都在他家裡，裝在三個盒子裡。|He heard of a rich old man who lived far up the great river. All the light was in his house, in three boxes.
 a|nervous|可是老人的門關得好緊。誰都進不去。|But the old man kept his door shut tight. Nobody could get in.
 a|sad|老人有一個女兒。我總會想，她住在有光的屋子裡，可是沒有人給她看過。|The old man had a daughter. I always think of her, living in the house with the light. Nobody had ever shown it to her.
 q|烏鴉要怎麼進去？|How does Raven get in?
@@ -206,7 +206,7 @@ o|「這個孩子的眼睛，好奇怪」|"There's something odd about his eyes"
 a|surprised|眼睛好奇怪……你也有看到？先不要說出去。|His eyes… You've noticed, too? Don't tell anyone yet.
 q|end
 r
-a|sad|外公把盒子交給他。那裡的人說，他給的時候，心裡很難過。|He handed him the box. They say that he was very sad when he did it.
+a|sad|外公把盒子交給他。那裡的人說他給的時候，心裡很難過。|He handed him the box. They say that he was very sad when he did it.
 @nadir
 g|idle|……外公那麼難過，為什麼還要給？|…If he was so sad, why did he give it to him?
 g|idle|他可以說不行。盒子是他的。可是他給了。這個算不出來。|He could've said no. It's his box. But he didn't. I can't make it add up.
@@ -284,7 +284,7 @@ a|nervous|河邊的人從來沒有看過光。他們嚇得到處跑，有的跳�
 a|surprised|穿海豹皮的，變成了海豹。穿熊皮的，變成了熊。再也沒有變回來。|The ones in sealskin turned into seals. The ones in bearskin turned into bears. And they never turned back.
 @after
 a|sad|他們本來在黑暗裡抓魚，聊天，過得好好的。|They'd been getting along quite well in the dark, fishing and talking.
-a|idle|我們都說，光是烏鴉送給大家的禮物。那天在河邊，沒有人說謝謝。|We say that the light was Raven's present to everybody. Nobody by the river said thank you.
+a|idle|我們都說光是烏鴉送給大家的禮物。那天在河邊，沒有人說謝謝。|We say that the light was Raven's present to everybody. Nobody by the river said thank you.
 @nadir
 g|surprised|等一下，所以海豹本來是人？！那牠們聽得懂我們說話嗎？！|Wait, so seals used to be people?! Can they understand us?!
 a|happy|說不定喔。|They might.
@@ -332,8 +332,8 @@ g|idle|烏鴉至少可以飛走。我還要在那裡站到下班。|At least Rav
 
 # end shovel
 s|farmland-dusk
-a|surprised|更北邊的人說，前面全錯了。沒有外公，也沒有盒子。|Farther north, they say that we've had it all wrong. There was no grandfather, and there weren't any boxes.
-a|idle|他們說，烏鴉本來是一個沒有爸媽的男孩。他有一件烏鴉衣，穿上就會飛。|They say that Raven was a boy with no mother and father. He had a raven coat. When he put it on, he could fly.
+a|surprised|更北邊的人說前面全錯了。沒有外公，也沒有盒子。|Farther north, they say that we've had it all wrong. There was no grandfather, and there weren't any boxes.
+a|idle|他們說烏鴉本來是一個沒有爸媽的男孩。他有一件烏鴉衣，穿上就會飛。|They say that Raven was a boy with no mother and father. He had a raven coat. When he put it on, he could fly.
 a|idle|他往南邊走了好遠，看到前面一亮一暗，一亮一暗。|He went a very long way south. And he saw the sky ahead of him go bright, and dark, and bright, and dark.
 a|happy|原來是一個人在鏟雪。鏟子一舉高，就把光擋住了。|It was a man shovelling snow. Every time he lifted his shovel, it got in the way of the light.
 a|surprised|光就放在他家門口，是一顆好大的火球。男孩抱起來就跑。|The light was just sitting outside his house. It was a great ball of fire. The boy picked it up, and ran.
@@ -376,9 +376,9 @@ g|happy|嗯。我最喜歡停一下。|Mm. The waiting's my favourite.
 g|sad|用手鏟雪會好冷！！手會裂開！！|His hands'll freeze!! They'll crack!!
 a|sad|嗯。他也沒有手套。|Mm. And he hasn't any gloves.
 g|angry|烏鴉快把鏟子還人家！！現在就去！！|Raven, take that shovel back!! Right now!!
-g|happy|我寫一張紙條，綁在棚子那隻烏鴉的腳上，叫牠去說！|I'll write a note, and tie it to the leg of the one at the shed! He can tell him!
+g|happy|我畫一張圖，綁在棚子那隻烏鴉的腳上，叫牠去說！|I'll draw a picture, and tie it to the leg of the one at the shed! He can tell him!
 a|happy|牠會送到嗎？|Will he deliver it?
-g|nervous|牠可能會吃掉。那我寫在餅上好了。|He might eat it. I'll write it on a cake, then.
+g|nervous|牠可能會吃掉。那我畫在餅上好了。|He might eat it. I'll draw it on a cake, then.
 @shirin
 g|happy|這個不酸！這個好！我喜歡鏟雪的！|This one doesn't make me cry! I like the man with the shovel!
 a|happy|為什麼？|Why?
@@ -391,7 +391,7 @@ g|happy|他說：「錢在你們那裡，湯在鍋子裡啊！」|"You've got my
 s|inn-dining-hall-dusk
 a|idle|有一位老人家是這樣說的。那個外公，本來就在等這一天。|One old man told it like this. The grandfather had been waiting for that day all along.
 a|idle|外公知道光要放出去。我猜他是捨不得，自己打不開。|He knew that the light had to go out into the world. I think he just couldn't bear to do it himself.
-a|idle|所以他一直想要一個孫子。他想，孩子會幫他打開。|So he'd always wished for a grandchild. A child, he thought, would open it for him.
+a|idle|所以他一直想要一個孫子。他心想：「孩子會幫我打開。」|So he'd always wished for a grandchild. A child, he thought, would open it for him.
 a|nervous|孩子哭的那天，外公問旁邊的人：「你看，他的眼睛像誰？」|The day the boy was crying, he asked the man beside him, "Look at his eyes. Who does he remind you of?"
 a|surprised|那個人小聲說：「像烏鴉。」|"Raven," said the man, very quietly.
 a|sad|外公點點頭。他還是說：「把我的孫子抱過來。」|The old man nodded. And he still said, "Bring me my grandson."
@@ -414,7 +414,7 @@ g|surprised|……他知道，還是叫他孫子。|…He knew, and he still cal
 a|sad|嗯。|Mm.
 g|headache|我剛才氣了好久。現在不知道要氣誰了。|I've been angry all this time. Now I don't know who to be angry with.
 a|happy|可以不用氣。|You needn't be angry with anyone.
-g|idle|他不是被偷的。是他給的。|He wasn't robbed. He gave it.
+g|idle|是外公自己給他的。|He gave it to him himself.
 g|happy|這樣好。這樣烏鴉也不算小偷了。|That's better. Then Raven isn't a thief, either.
 @vellamo
 g|sad|「這是我最後一樣東西了」……|"This is the last thing I have…"

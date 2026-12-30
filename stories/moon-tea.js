@@ -46,22 +46,22 @@ a|nervous|不、不是那種。是一種比較寬的喜歡。|N-not that sort. I
 g|happy|寬的也可以！我不挑！|I'll take wide! I'm not fussy!
 
 # recap
-a|idle|前面我說快一點。|I'll go quickly over the first part.
+a|idle|先想一下，這個故事是怎麼開始的。|Let me think how this one began.
 s|forest
 a|idle|月亮和雲扮成兩個女孩，在白天的森林裡玩，遇到一隻大貓。一位老人救了她們。|The moon and a cloud came down as two girls, to see the forest by day. They met a very big cat, and an old man saved them.
 s|farmland
 a|happy|老人跟太太、女兒住在好遠的地方。他們把最後一塊餅給了客人，說自己吃過了。|He lived with his wife and daughter, a long way from anyone. They gave their guests the last cake, and said that they'd already eaten.
-a|happy|第二天，門口長出了茶樹。月亮說，這種茶要大家圍在一起，輪流喝同一杯。|The next day there were tea trees by the door. You drink this tea sitting in a ring, said the moon, and you share the one cup.
+a|happy|第二天，門口長出了茶樹。月亮說這種茶要大家圍在一起，輪流喝同一杯。|The next day there were tea trees by the door. You drink this tea sitting in a ring, said the moon, and you share the one cup.
 a|idle|女兒看了看爸爸，看了看媽媽，說：「可是我們只有三個人。」|The daughter looked at her father, and she looked at her mother. "But there are only three of us," she said.
 @nadir
 g|happy|我們有七個人！我數過了！可以借他們幾個！|There are seven of us! I've counted! We could lend them a few!
 g|idle|後來呢？他們去找人了嗎？|What happened? Did they go and find somebody?
 @ahd
-g|idle|我記得。「我們吃過了。」|I remember. "We've already eaten."
+g|idle|「我們吃過了。」|"We've already eaten."
 g|happy|（把杯子推過來）說吧。|(pushing the cup over) Go on.
 @vellamo
 g|happy|我去問過所有賣茶的人！沒有一個聽過這種茶！|I've asked every tea seller I know! None of them has heard of it!
-g|happy|所以我只能聽故事了！快說！|So I'll have to make do with the story! Go on!
+g|happy|所以我只能聽故事了！|So I'll have to make do with the story!
 @mizan
 g|idle|三個人，圍不太成一個圓。|You can't make much of a ring with three.
 g|happy|上次的月亮，後來晚上我有看她一眼。|I had a look at the moon, after last time.
@@ -71,7 +71,7 @@ a|happy|有，牠抓到一條魚。|It did. It caught a fish.
 g|happy|好！那我可以聽了！|Good! Then I'm ready!
 @shirin
 g|sad|「我們吃過了」……我那天回去，抱著媽媽的信哭……|"We've already eaten…" I went home, and cried all over my mother's letters…
-g|happy|好了，擦乾了！快說！|There, all dry! Go on!
+g|happy|好了，擦乾了！|There, all dry!
 
 # 1
 s|sky-dusk
@@ -227,7 +227,7 @@ g|happy|一點屑屑都沒有剩。月亮也很會說話。|She ate it to the la
 g|sad|我也會說「我吃飽了」。小黑看我的時候。|I say, "I'm full," too. When Blackie's looking at me.
 g|happy|可是牠每次都會留一口給我！牠不會說謊，牠會推過來！|But he always leaves me a bite! He can't tell lies, so he pushes it over!
 @shirin
-g|sad|不行……第一條手帕……我媽媽也都說「媽媽不愛吃這個」……|Oh no… There goes the first handkerchief… My mother always says, "I don't care for it, you have it…"
+g|sad|不行……我媽媽也都說「媽媽不愛吃這個」……|Oh no… My mother always says, "I don't care for it, you have it…"
 g|sad|我去年才發現，她最愛吃的就是那個……|I only found out last year that it's her favourite thing in the world…
 
 # 5
@@ -280,10 +280,10 @@ a|surprised|女兒想了想，說：「如果我在這裡，會有人來嗎？�
 a|happy|女兒說好。從那天起，她就不會老了，心也一直是軟的。|So the girl said yes. And from that day on she never grew old, and her heart stayed soft.
 a|idle|茶樹越長越多，多到變成一座森林。真的有人來了，一個，兩個，後來是好幾百個。|There were more and more trees, till they'd turned into a forest. And people did come. First there was one, and then two, and in the end there were hundreds.
 s|forest
-a|happy|採茶的人都說，樹中間有時候會看到一個女孩。你好好對茶樹，下午背的葉子就會變得比較輕。|The tea pickers say that sometimes you'll see a girl among the trees. If you're good to them, then in the afternoon your load of leaves feels lighter.
+a|happy|採茶的人都說樹中間有時候會看到一個女孩。你好好對茶樹，下午背的葉子就會變得比較輕。|The tea pickers say that sometimes you'll see a girl among the trees. If you're good to them, then in the afternoon your load of leaves feels lighter.
 a|idle|「會有人來嗎？」那一句，是我自己加的。書裡沒有人問她，月亮就直接給了。|"Will people come?" is mine. In the book nobody asks her. The moon just gives it to her.
 @after
-a|sad|後來爸爸媽媽老了，走了。書上說，她把他們好好地埋在茶樹下面，才不見的。|In time her parents grew old, and died. The book says that she buried them under the trees, and only then did she disappear.
+a|sad|後來爸爸媽媽老了，走了。書上說她把他們好好地埋在茶樹下面，才不見的。|In time her parents grew old, and died. The book says that she buried them under the trees, and only then did she disappear.
 a|idle|「永遠」是一個好大的禮物。我想了好久，不知道收到的人會不會累。|"For ever" is a very big present. I've wondered and wondered if it makes you tired.
 @nadir
 g|idle|永遠耶。她會認識好多人，然後好多人會走掉。|For ever. She'll get to know so many people, and so many of them will go.

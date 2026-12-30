@@ -53,11 +53,11 @@ a|happy|她說了真心話，神讓她看見線索。花會枯的那一個，才
 g|happy|我教同學玩這個！五個人裡面，誰沒有影子！|I taught my friends to play it! Which of the five hasn't got a shadow!
 g|idle|結果太陽下山，大家都沒有。說吧。|Then the sun went down, and none of us had. Go on.
 @ahd
-g|idle|我記得。會流汗的是真的。|I remember. The real one sweats.
-g|happy|這樣我每天都是真的。說吧。|Then I'm real every day. Go on.
+g|idle|會流汗的是真的。|The real one sweats.
+g|happy|這樣我每天都是真的。|Then I'm real every day.
 @vellamo
 g|happy|我現在驗貨，第一句就問：「會不會枯？」|When I check goods now, the first thing I ask is, "Does it fade?"
-g|happy|不會枯的都是假花！快說！|If it doesn't, it's a fake flower! Go on!
+g|happy|不會枯的都是假花！|If it doesn't, it's a fake flower!
 @mizan
 g|idle|五個那羅，我畫過了。四個很好畫，一個很難。|I've drawn the five Nalas. Four were easy, and one was hard.
 g|happy|難的那個就是他。說吧。|The hard one was him. Go on.
@@ -66,7 +66,7 @@ g|happy|天鵝！我記得天鵝！牠好會講話！|The swan! I remember the s
 g|happy|後面還有天鵝嗎？快說！|Is there any more of the swan? Go on!
 @shirin
 g|happy|我每天睡覺以前都想一次，她拿著花走過去！|Every night before I go to sleep, I think of her walking over with those flowers!
-g|lovestruck|然後呢！再說一種！|And then! Tell me another one!
+g|happy|然後呢！再說一種！|And then! Tell me another one!
 
 # 1
 s|private-courtyard
@@ -195,7 +195,7 @@ a|idle|選丈夫的日子到了。大廳裡坐滿了國王，每個人都戴著�
 a|idle|公主拿著花環走進來。她一個一個看過去，然後停住了。|The princess came in, holding the garland. She looked at them one by one. And then she stood still.
 a|surprised|最後一排坐著那羅。旁邊也是那羅。再旁邊，還是那羅。|There sat Nala, in the last row. Next to him sat Nala. And next to him was Nala, too.
 a|surprised|一共五個。一樣的臉，一樣的衣服，一樣的花。|There were five of them. They had the same face, and the same clothes, and the same flowers.
-a|nervous|四位神想，反正她分不出來，說不定就會選到我們。|If she can't tell, thought the four gods, then she might choose one of us.
+a|nervous|四位神心想：「反正她分不出來，說不定就會選到我們。」|If she can't tell, thought the four gods, then she might choose one of us.
 a|idle|老人說過，神跟人有地方不一樣。可是她一個都看不到。|Old people had told her how gods are different from us. But she couldn't see any of it now.
 q|如果是你，你會怎麼找？|How would you find him?
 o|問只有他知道的事|Ask something only he knows
@@ -315,7 +315,7 @@ a|happy|他是國王。|He's a king.
 g|happy|國王也可以開餐館！我第一天就去排隊！|Kings can have restaurants! I'd be queuing on the very first day!
 g|idle|不過那一串不會枯的花，我不要。|I wouldn't want the flowers that don't fade, though.
 a|idle|為什麼？|Why not?
-g|idle|不會枯，就不用照顧了。那樣好無聊。……九十四分！|If they don't fade, you don't have to look after them. How dull. …Ninety-four!
+g|idle|不會枯，就不用照顧了。那樣好無聊。|If they don't fade, you don't have to look after them. How dull.
 @mizan
 g|idle|她選了會枯的。|She chose the one that fades.
 a|idle|嗯。明明可以選不會老的。|Mm. She could've had one who never gets old.
@@ -363,7 +363,7 @@ a|sad|她吃一口就哭了。她叫孩子過去，馬車夫抱著他們，也�
 @after
 a|sad|第一次有五個人像他，第二次沒有人像他。她都認出來了。|The first time, five men looked like him. The second time, nobody did. She knew him both times.
 a|sad|我總會想到那天早上，她在森林裡醒來，旁邊沒有人。|I always think of that morning. She woke up in the forest, and there was nobody there.
-a|idle|詩裡說，後來他變回原來的樣子，跟她說了對不起。|The poem says that he got his own shape back, and told her he was sorry.
+a|idle|詩裡說後來他變回原來的樣子，跟她說了對不起。|The poem says that he got his own shape back, and told her he was sorry.
 @nadir
 g|surprised|火跟水！是結婚那天神送的！|The fire and the water! They're from the wedding!
 a|happy|嗯。還有做菜。|Mm. And the cooking.
@@ -383,7 +383,7 @@ a|happy|好。我會說不可以。|I will. And I'll say no.
 @vellamo
 g|sad|賭骰子……我認識這種人。前一天還好好的。|Dice… I've known people like that. They're fine the day before.
 a|sad|嗯。|Mm.
-g|idle|而且最難的不是輸光。是輸光以後，還有沒有臉回來。|And losing it all isn't the hardest part. It's whether you can face coming back.
+g|idle|輸光還不算難。難的是輸光以後，還有沒有臉回來。|And losing it all isn't the hardest part. It's whether you can face coming back.
 a|idle|他繞了好大一圈，才回來。|He took a very long way round.
 g|happy|可是人家一口菜就認出來了！變成什麼樣子都沒有用！|And she knew him from one mouthful! It didn't matter what he looked like!
 g|happy|這個給九十八！我差一點哭，扣兩分！|Ninety-eight for this one! I nearly cried, so I'm taking off two!

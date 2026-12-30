@@ -42,7 +42,7 @@ a|nervous|沒有。他自己住。|No. He lives alone.
 g|happy|好，我坐好了。請說！|Right, I'm sitting comfortably. Go on!
 
 # recap
-a|idle|前面你還記得吧。我說快一點。|You remember the first part, I think. I'll be quick.
+a|idle|我先把前面收一收，再接著說。|Let me gather up the first part, and then I'll go on.
 s|palace-hall
 a|idle|國王把磨坊主人的女兒關起來。稻草不紡成金子，就要她的命。|A king locked up a miller's daughter. She had to spin straw into gold, or die.
 a|idle|有個小矮人來幫她，紡了三個晚上。她給了項鍊，又給了戒指。|A little man came and did it for her, three nights running. She gave him her necklace, and then her ring.
@@ -58,7 +58,7 @@ g|idle|上次之後，我都會先問別人叫什麼。|Since last time, I've be
 g|happy|賣水的叫阿里。賣鹽的也叫阿里。說吧。|The water seller's called Ali. So's the salt seller. Go on.
 @vellamo
 g|angry|我這幾天做夢，一直有人在火旁邊唱歌！|I've been dreaming about somebody singing by a fire, night after night!
-g|happy|而且還很好聽！快說！|And he's rather good! Go on!
+g|happy|而且還很好聽！|And he's rather good!
 @mizan
 g|idle|我把稻草放在窗邊。早上有一段時間，它是金色的。|I put some straw by the window. For a little while each morning, it's gold.
 g|happy|不用紡。|You don't have to spin it.
@@ -67,7 +67,7 @@ g|happy|我想到了！他叫小豆子！|I've got it! His name's Little Bean!
 g|nervous|……不對嗎？好，你說。|…No? All right, you tell me.
 @shirin
 g|idle|現在有人來抵押東西，我都先問：「不是小孩吧？」|When people come to pawn something now, I ask, "It isn't a child, is it?"
-g|happy|確定不是，我才蓋章！好，你說！|I won't stamp it till they say no! Right, go on!
+g|happy|確定不是，我才蓋章！|I won't stamp it till they say no!
 
 # 1
 s|farmland

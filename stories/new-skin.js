@@ -58,14 +58,14 @@ g|idle|我記得。我那天回家，看了自己的手好久。|I remember. I w
 @ahd
 g|idle|她手上拿著。後來呢。|It's in her hands. And then?
 @vellamo
-g|idle|（先把鈴鐺拿下來，放好）這次我記得了。說吧。|(taking off her bells first, and putting them by) I remembered this time. Go on.
+g|idle|（先把鈴鐺拿下來，放好）這次我記得了。|(taking off her bells first, and putting them by) I remembered this time.
 @mizan
 g|idle|水在流。她站著。我一直記得這一張。|The water's moving, and she's standing still. I keep seeing it.
 @chandani
 g|sad|（小聲）那個孩子還在哭嗎？|(softly) Is he still crying?
 a|idle|嗯。她聽得到。|Mm. She can hear him.
 @shirin
-g|sad|我準備好了。五條。說吧。|I'm ready. There are five of them. Go on.
+g|sad|我準備好了。五條。|I'm ready. There are five of them.
 
 # 1
 s|shoreline|ocean
@@ -97,7 +97,7 @@ g|sad|那會不會一直都沒有說？|Then what if you never got round to it?
 # 2
 s|farmland
 a|idle|島上有一位媽媽，帶著一個小小的孩子。她很晚才有這個孩子，生他的時候，頭髮已經有一點白了。|There was a mother on the island who had one small child. He'd come late. Her hair was already a little grey when he was born.
-a|happy|孩子每天睡覺以前，都要摸媽媽的臉。他說，媽媽的臉上有好多小河。|Every night, before he went to sleep, he had to touch his mother's face. It was full of little rivers, he said.
+a|happy|孩子每天睡覺以前，都要摸媽媽的臉。他說媽媽的臉上有好多小河。|Every night, before he went to sleep, he had to touch his mother's face. It was full of little rivers, he said.
 a|happy|他給每一條都取了名字。眼睛旁邊的叫「哈哈」，因為她一笑，那裡就會跑出來。|He'd given each of them a name. The ones beside her eyes were called Ha Ha, because they came out when she laughed.
 a|idle|額頭上的叫「等一下」。那是她每次說「等一下，我在忙」的時候，皺出來的。|The one on her forehead was called In A Minute. It came when she said, "In a minute, I'm busy."
 a|happy|嘴巴旁邊的叫「吃飯了」。她每天站在門口喊他，喊了好幾年。|The ones beside her mouth were called Dinner's Ready. She'd stood at the door and called him, every day, for years.
@@ -186,7 +186,7 @@ s|farmland-dusk
 a|idle|天黑了，孩子還坐在門口。他不肯進去。他說：「媽媽回來的時候，會找不到我。」|It grew dark, and the boy was still sitting in the doorway. He wouldn't go in. "If she comes home," he said, "she won't be able to find me."
 a|sad|她站在他後面，不知道要說什麼。她明明就在這裡。|She stood behind him, and didn't know what to say. She was right there.
 s|forest-dusk|wind
-a|idle|她走回河邊。她想，舊的皮大概已經漂到海裡了。|She went back to the river. The old skin must be out at sea by now, she thought.
+a|idle|她走回河邊，心想：「舊的皮大概已經漂到海裡了。」|She went back to the river. The old skin must be out at sea by now, she thought.
 a|surprised|可是沒有。它漂了一小段，勾在一根蘆葦上，在水裡輕輕地動，好像在等她。|But it wasn't. It had only drifted a little way, and caught on a reed. It was stirring in the water, as if it was waiting for her.
 a|idle|她把它拿起來。濕濕的，重重的，比她記得的還要舊。|She picked it up. It was wet, and it was heavy. It was older than she remembered.
 a|idle|她用手指頭，從第一條小河，走到最後一條。「哈哈。」「等一下。」「吃飯了。」|She walked one finger from the first little river to the last. Ha Ha. In A Minute. Dinner's Ready.
@@ -217,16 +217,16 @@ a|idle|她怎麼做，又是為什麼，有三種說法。你選。|There are th
 
 # end child
 s|forest-dusk|wind
-a|idle|島上的人說，她把舊的皮穿回去了。先是腳，再來是手，最後才是臉。|On the islands they say that she put the old skin back on. First the feet, and then the hands. She left the face till last.
+a|idle|島上的人說她把舊的皮穿回去了。先是腳，再來是手，最後才是臉。|On the islands they say that she put the old skin back on. First the feet, and then the hands. She left the face till last.
 a|idle|背又痛了，膝蓋又響了。她慢慢走回家，走了好久。|Her back ached again, and her knees creaked. She walked home slowly. It took her a long while.
 s|farmland-dusk
 a|surprised|孩子坐在門口，抬起頭。他沒有問「你是誰」。他跑過來，撞在她肚子上，差一點把她撞倒。|The boy was in the doorway. He looked up. He didn't say, "Who are you?" He came running, and ran right into her, and nearly knocked her over.
 a|sad|他說：「剛才有一個奇怪的人，說她是你！」她說：「嗯。她走了。」|"There was a strange lady here," he said, "and she said that she was you!" "Yes," said his mother. "She's gone now."
 a|idle|那天晚上，他用手指頭，把每一條小河都走了一遍，才睡著。|That night, before he slept, he walked his finger along every one of the rivers.
-a|idle|島上的人說，從那一天起，大家就再也不能換皮了。人會老，然後會離開。|And from that day on, they say, nobody's been able to change their skin. People grow old, and then they go.
+a|idle|島上的人說從那一天起，大家就再也不能換皮了。人會老，然後會離開。|And from that day on, they say, nobody's been able to change their skin. People grow old, and then they go.
 a|happy|最後這一段是我自己加的：第二天早上，她眼睛旁邊，多了一條新的「哈哈」。|I made up this last bit: in the morning, there was a new Ha Ha beside her eyes.
 @after
-a|idle|有的書說，是那個孩子不好，因為他哭了，大家才會死。我不喜歡這樣說。|There are books that blame the child. He cried, they say, and so we die. I don't like that.
+a|idle|有的書說是那個孩子不好，因為他哭了，大家才會死。我不喜歡這樣說。|There are books that blame the child. He cried, they say, and so we die. I don't like that.
 a|sad|他那麼小。他只是認得她，認得很清楚。|He was so small. He only knew her, and knew her very well.
 @nadir
 g|sad|所以我們會老，是因為有一個人不想讓她的小孩哭。|So we grow old because somebody didn't want her little boy to cry.
@@ -242,7 +242,7 @@ a|sad|嗯。|Mm.
 g|idle|她沒有說「那就是我」。她知道，說了他會難過。|She didn't say, "That was me." She knew that it would hurt him.
 g|idle|他長大以後，會不會知道？|When he's grown, do you think he'll know?
 a|idle|我不知道。你覺得要讓他知道嗎？|I don't know. Do you think that he should?
-g|idle|……要。等他夠大。不是要他還。是他應該知道，有人這樣做過。|…Yes. When he's old enough. Not so that he'll pay it back. He just ought to know that somebody did that.
+g|idle|……要。等他夠大。他不用還。可是他應該知道，有人這樣做過。|…Yes. When he's old enough. He needn't pay it back. But he ought to know that somebody did that.
 @vellamo
 g|sad|她在年輕的那天，只跑了一段路。從河邊到家門口。|On the day that she was young, she only ran once. From the river to her own front door.
 a|sad|嗯。|Mm.
@@ -282,7 +282,7 @@ a|idle|他跟死神說：「你躺著就好，不會痛的。我們只是想練�
 a|surprised|大家圍著他坐下來，哭了一哭，把他的東西分給年輕的人，一起吃了一頓飯。到了第五天，蓋子打開，他已經走了。|They all sat down round him, and wept a little, and shared out his things among the young, and had a meal together. On the fifth day they lifted the cover, and he was gone.
 a|idle|大家就學會了。後來有一天，島上最老的奶奶把田分給孫子，揮揮手，第一個走上了那條路。|And so they learned how it's done. And one day the very oldest grandmother on the island shared out her land among her grandchildren, and waved, and was the first to go down that road.
 @after
-a|happy|書上說，他們還派了一個人去看死神走哪一條路，好叫大家不要走。那個人很糊塗，指錯了。|The book says that they sent somebody to watch which road Death took, so that everyone could keep off it. He was rather a muddler, and he pointed out the wrong one.
+a|happy|書上說他們還派了一個人去看死神走哪一條路，好叫大家不要走。那個人很糊塗，指錯了。|The book says that they sent somebody to watch which road Death took, so that everyone could keep off it. He was rather a muddler, and he pointed out the wrong one.
 a|idle|奶奶揮手是我自己加的。我想要第一個走的人，是笑著的。|The wave's mine. I wanted the first to go to be smiling.
 @nadir
 g|surprised|他們真的去算了！！如果沒有人走，後面的人就沒有地方了！！|They actually worked it out!! If nobody ever leaves, there's no room for the ones who come after!!
@@ -299,7 +299,7 @@ g|idle|有的人走的時候，沒有這些。|Some people go without any of tha
 a|sad|……嗯。|…Yes.
 g|happy|所以要先會。會了，才能幫別人做。|So you've got to know how. Then you can do it for somebody.
 @vellamo
-g|surprised|他們騙死神來當模特兒？！「你躺著就好」？！|They tricked Death into being the model?! "You only have to lie down?!"
+g|surprised|他們騙死神來排演？！「你躺著就好」？！|They tricked Death into a rehearsal?! "You only have to lie down"?!
 a|happy|他真的躺了。|He did lie down.
 g|happy|哈！這個夸特，嘴巴比我厲害！|Ha! That Qat's got a better tongue than I have!
 g|idle|……不過，等兩百年都分不到一棵椰子樹，我也會去請。老闆不退休，學徒永遠是學徒。|…But if I'd waited two hundred years, and hadn't got one palm tree, I'd have sent for him, too. If the boss never retires, you're an apprentice for ever.

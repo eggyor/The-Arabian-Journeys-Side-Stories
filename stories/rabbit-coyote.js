@@ -44,7 +44,7 @@ a|happy|那你幫我看看兔子用了哪幾招。|Then you can tell me which tr
 g|happy|（拿出筆）來！|(getting out her pen) Ready!
 
 # recap
-a|idle|前面我說快一點。|I'll go quickly over the first part.
+a|idle|先走一小段回頭路。很快。|We'll go back over the road a little way. It won't take long.
 s|farmland
 a|happy|兔子偷辣椒，被黏住了，眼看要變成湯。牠騙郊狼來代替，說要娶新娘。|The rabbit was caught stealing chillies, and was about to be soup. He got a coyote to take his place. It was a wedding, he said.
 a|happy|郊狼每次追到牠，牠就有新的一招。硬果子，撐石頭，說一放手世界就會垮掉。|Every time the coyote caught him, he'd got a new trick. There was the hard fruit. And there was the rock, and if you let go the world would fall in.
@@ -58,7 +58,7 @@ g|nervous|現在換我不敢去圖書館了。快說兔子怎麼辦！|Now I don
 g|happy|沒有路了。我一直在等這一段。|Nowhere left to run. I've been waiting for this.
 @vellamo
 g|happy|那一招「撐住世界」，我笑到從駱駝上掉下來！|When I thought of "holding up the world", I laughed so much that I fell off my camel!
-g|happy|駱駝沒有扶我！快說！|The camel didn't help! Go on!
+g|happy|駱駝沒有扶我！|The camel didn't help!
 @mizan
 g|idle|郊狼肚子裡有一個月亮。我這幾天一直在想。|There's a moon inside the coyote. I've been thinking about it for days.
 @chandani
@@ -100,7 +100,7 @@ g|idle|我跟一根柱子道過歉。天很黑，我撞到它。我說了好久�
 g|happy|只剩耳朵會動。那個很好看。|Only his ears could move. I like that.
 g|idle|月亮很圓，一個人，一隻兔子，黏在一起。遠遠看，像在跳舞。|A round moon, and a man, and a rabbit, all stuck together. From a long way off, it'd look like dancing.
 @chandani
-g|happy|哈哈哈！！耳朵！！耳朵還在動！！|Wakakaka!! His ears!! They're still going!!
+g|laughing|哇嘎嘎！！耳朵！！耳朵還在動！！|Wakakaka!! His ears!! They're still going!!
 g|happy|小黑有一次把頭卡在水桶裡！牠也很生氣！牠一直打水桶！|Blackie got his head stuck in a bucket, once! He was so cross! He kept on hitting it!
 @shirin
 g|happy|（寫）第一條：對方不說話的時候，不要一直加碼。|(writing) Number one. When the other side goes quiet, don't keep raising your offer.
@@ -135,7 +135,7 @@ g|happy|太好的事，要先看看鍋子。|When it's as good as that, take a l
 g|happy|「唉，我不想要，可是他們硬要給我」！！天啊，教科書！！|"Oh dear, I don't want it, but they will insist!!" Goodness, that's textbook!!
 g|happy|賣東西最高的境界，就是裝作捨不得賣！|It's the highest art there is! You've got to look as if you can't bear to sell!
 @mizan
-g|idle|他想要的，不是新娘。是有人請他進去。|I don't think it was the bride that he wanted. Somebody was asking him in.
+g|idle|我覺得，他最想要的，是有人請他進去。|I think that what he wanted most was somebody asking him in.
 g|happy|不過頭髮梳得很好看，可惜濕了。|He'd done his hair so nicely, though. It's a pity that it got wet.
 @chandani
 g|surprised|他變成落湯狼了！！有沒有感冒！！|He's all wet!! Did he catch cold?!
@@ -256,7 +256,7 @@ g|idle|每次都有新招，五次耶，這隻兔子有才華。可惜沒有拿�
 g|happy|他沒有抬頭。真的那一個，就在他頭上看。|He didn't look up. And the real one was right above him, watching.
 g|idle|月亮大概也沒有看過有人想吃它。|I don't suppose that anybody had ever tried to eat it before.
 @chandani
-g|happy|哈哈哈！！變成一顆球！！嘩啦！！|Wakakaka!! He's a ball!! Slosh!!
+g|laughing|哇嘎嘎！！變成一顆球！！嘩啦！！|Wakakaka!! He's a ball!! Slosh!!
 g|happy|小黑喝太多水，走路也會有聲音！我要在旁邊等牠尿完！|When Blackie drinks too much, he makes that noise, too! I have to wait till he's had a wee!
 @shirin
 g|happy|（寫）第五條：叫你先付出一大堆，才看得到好處的……|(writing) Number five. If they want you to put in a great deal first, before you see any of it…
@@ -274,7 +274,7 @@ s|sky-dusk
 a|happy|兔子坐在月亮上，把梯子收起來，拍拍手。牠往下看，說：「這裡的起司是真的！」|The rabbit sat down on the moon, and pulled up the ladder, and dusted off his paws. He looked down. "The cheese up here's real!" he called.
 s|caravan-road-dusk
 a|happy|郊狼抬起頭。這是他第一次抬頭看月亮。圓圓的，亮亮的，上面有兩隻長耳朵。|And the coyote looked up. It was the first time that he'd ever really looked at the moon. It was round, and it was bright, and it had two long ears on it.
-a|idle|從那天起，郊狼每天晚上都對著月亮叫。大家說，他是在罵兔子。|And ever since then, the coyote's howled at the moon every night. He's shouting at the rabbit, people say.
+a|idle|從那天起，郊狼每天晚上都對著月亮叫。大家說他是在罵兔子。|And ever since then, the coyote's howled at the moon every night. He's shouting at the rabbit, people say.
 a|happy|最後那句是我自己加的：牠到了月亮上，還想再騙他一次。|I made up that last bit: there he is on the moon, and he still wants to fool him one more time.
 @after
 a|happy|不只墨西哥，好多地方的人都在月亮上看到兔子。中國的那一隻，在搗藥。|It isn't only in Mexico. People see a rabbit in the moon in all sorts of places. The one in China's pounding medicine.
@@ -297,7 +297,7 @@ g|happy|兔子的耳朵都豎著。牠有在聽。|His ears are sticking up. He'
 g|happy|「這裡的起司是真的」！！哈哈哈哈！！都到月亮上了還要賣！！|"The cheese up here's real!!" Ha ha ha!! He's on the moon, and he's still selling!!
 a|happy|職業病。|He can't help it.
 g|happy|不過牠這次虧了！上面沒有客人！只有一個，還在下面！|But he's made a bad bargain this time! There aren't any customers up there! There's only one, and he's down here!
-g|idle|最好的客人不是最有錢的，是你說什麼他都會笑，會生氣，會追上來的那一個。|Your best customer isn't the richest. It's the one who laughs at what you say, and gets cross, and comes running after you.
+g|idle|最好的客人，是你說什麼他都會笑，會生氣，會追上來的那一個。|Your best customer's the one who laughs at what you say, and gets cross, and comes running after you.
 a|idle|郊狼每一次都有來。|The coyote came every time.
 g|happy|對！所以兔子每天晚上，也在看他有沒有來！|He did! So every night, the rabbit's looking to see if he's come!
 @mizan
@@ -346,7 +346,7 @@ g|happy|他學得很慢。學會了。|He's a slow learner. But he learned.
 a|happy|用了五次才會。|It took him five goes.
 g|idle|嗯。而且他沒有吃兔子。他去吃辣椒。|Mm. And he didn't eat the rabbit. He went and had chillies.
 a|idle|對耶。他明明可以在洞口等。|That's true. He could have waited outside.
-g|idle|他要的不是吃牠。是要牠知道，在裡面等是什麼感覺。|He didn't want to eat him. He wanted him to know what it's like, standing there, waiting.
+g|idle|他沒有要吃牠。他要牠知道，在裡面等是什麼感覺。|He didn't want to eat him. He wanted him to know what it's like, standing there, waiting.
 g|happy|三天。剛好。|Three days. That's about right.
 @vellamo
 g|happy|郊狼！！我看錯你了！！你才是大師！！|Coyote!! I misjudged you!! You're the real master!!
@@ -365,7 +365,7 @@ g|idle|嗯。可是就沒有故事了。|Mm. But then there wouldn't be a story.
 @chandani
 g|surprised|三天三夜！！兔子有沒有東西吃！！|Three days and three nights!! Did he have anything to eat?!
 a|nervous|洞、洞裡有草根。|There were r-roots in there.
-g|happy|那就好！哈哈哈！郊狼好聰明！我就知道！|That's all right, then! Wakakaka! The coyote's clever! I knew it!
+g|laughing|那就好！哇嘎嘎！郊狼好聰明！我就知道！|That's all right, then! Wakakaka! The coyote's clever! I knew it!
 g|idle|郊狼回去的時候，有沒有帶一根辣椒給牠？|Did he take him a chilli, when he went back?
 a|happy|……有。放在洞口。|…He did. He left it by the hole.
 g|happy|那牠們現在是朋友了！我聽完了！我告訴你了！|Then they're friends now! I've heard it all! So now I'm telling you!
@@ -427,7 +427,7 @@ a|happy|那郊狼下次可以走慢一點。兔子會等他。|Then the coyote c
 @shirin
 g|sad|我的筆記……我前面寫了五條怎麼抓騙子……|My notes… I wrote down five ways to catch a liar…
 a|happy|還是很有用啊。|They're still very useful.
-g|idle|（在最下面寫）第六條：有的人來，不是要錢，是要人跟他說話。給他一杯茶。|(writing at the bottom) Number six. Some of them haven't come for the money. They want somebody to talk to. Give them a cup of tea.
+g|idle|（在最下面寫）第六條：有的人來，只是想要有人跟他說話。給他一杯茶。|(writing at the bottom) Number six. Some of them only want somebody to talk to. Give them a cup of tea.
 a|surprised|這條你會貼在櫃臺後面嗎？|Are you going to pin that one up behind the counter?
 g|happy|會！貼最上面！主管不准我也要貼！|I am! Right at the top! Even if my manager won't let me!
 g|happy|……不過「月亮基金」那個還是要抓！那個是真的要錢！|…I'm still going after the one with the Moon Fund, though! He really was after the money!

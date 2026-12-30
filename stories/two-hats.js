@@ -44,7 +44,7 @@ a|nervous|他們會吵架喔。|They do have a quarrel.
 g|nervous|吵多大？摔杯子那種嗎？|How bad? Do they throw cups?
 
 # recap
-a|idle|前面我說快一點。|I'll go quickly over the first part.
+a|idle|先走一小段回頭路。很快。|We'll go back over the road a little way. It won't take long.
 s|farmland
 a|idle|阿德和歐拉是最好的朋友。他們的田，就在一條路的兩邊。|Ade and Ola were the best of friends. Their fields lay on either side of a road.
 a|idle|路口的神戴著帽子走過去。帽子一邊是紅的，一邊是黑的。|The god of the crossroads walked by in a hat. One side of it was red, and the other was black.
@@ -52,19 +52,18 @@ a|idle|阿德只看到紅的，歐拉只看到黑的。他們吵了起來，越�
 a|idle|大家把他們帶到大樹下，問老人誰說得對。|People took them to the old folk under the great tree, to find out which of them was right.
 @nadir
 g|happy|我做了一頂！一邊紅一邊黑！戴去上課了！|I made one! Red on one side, and black on the other! I wore it to class!
-g|happy|講師點名點了兩次！說吧！|The teacher called my name twice! Go on!
+g|happy|講師點名點了兩次！|The teacher called my name twice!
 @ahd
 g|idle|我現在跟人說話，會先看他站在哪裡。|When I talk to people now, I look at where they're standing.
-g|idle|說吧。|Go on.
 @vellamo
 g|happy|我上次回去就進了一批雙面布！一塊賣兩個人！|I went home and ordered cloth with two faces! One piece, two customers!
 g|happy|快說！搞不好還有四面的！|Go on! Maybe there's one with four!
 @mizan
 g|idle|我後來都會繞一圈再看。|I walk all the way round things now, before I decide.
-g|happy|花了好多時間。可是好看。說吧。|It takes ages. But it's lovely. Go on.
+g|happy|花了好多時間。可是好看。|It takes ages. But it's lovely.
 @chandani
 g|happy|我記得！帽子兩邊不一樣！|I remember! The hat was different on each side!
-g|happy|驢子也是！左邊跟右邊，髒的地方不一樣！說吧！|So are donkeys! They're never muddy in the same places! Go on!
+g|happy|驢子也是！左邊跟右邊，髒的地方不一樣！|So are donkeys! They're never muddy in the same places!
 @shirin
 g|idle|我昨天跟同事吵架，吵到一半忽然想到帽子。|I was arguing with somebody at work yesterday, and halfway through I thought of that hat.
 g|happy|我就說：「你先說，你看到什麼？」就沒有吵了！快說！|So I said, "You go first. What did you see?" And that was the end of it! Go on!
@@ -387,7 +386,7 @@ g|idle|不過他說得有道理。發誓的時候都是好天氣，沒有人想�
 a|idle|商隊會先說好嗎？|Do caravans settle these things first?
 g|happy|會！第一條就是：「吵架可以，晚上要回同一個火堆。」|We do! It's the very first rule! "Quarrel all you like, but you come back to the same fire at night."
 a|surprised|好好的一條規矩。|That's a lovely rule.
-g|happy|我訂的！因為我最會吵！九十三分！|I made it! Because I'm the worst! Ninety-three!
+g|happy|我訂的！因為我最會吵！|I made it! Because I'm the worst!
 @mizan
 g|idle|路口。四條線碰在一起的地方。|A crossroads. That's where four lines meet.
 a|idle|嗯。每一條都通到不一樣的地方。|Mm. And they all go somewhere different.

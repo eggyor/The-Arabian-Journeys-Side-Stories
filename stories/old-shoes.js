@@ -44,7 +44,7 @@ a|surprised|也會自己回來嗎？|Do they come back, too?
 g|nervous|沒有，是我自己從袋子裡拿回來的。|No. I take them out of the bag again.
 
 # recap
-a|idle|前面我說快一點。|I'll go quickly over the first part.
+a|idle|我先把前面的線拉一遍。|Let me run the first part of the thread through my fingers.
 s|market-stall
 a|idle|卡西姆好有錢，又好小氣。一雙破鞋子，他穿了二十年。|Kasim's very rich, and very mean. He's worn one dreadful pair of shoes for twenty years.
 a|idle|他拿錯了法官的新鞋，被罰錢。他一生氣，就想把舊鞋丟掉。|He took the judge's new shoes by mistake, and was fined. He was so cross that he threw the old ones out.
@@ -194,7 +194,7 @@ g|happy|如果是我，我會先問他：「叔叔，一雙新鞋多少錢？」
 
 # 4
 s|private-courtyard-dusk
-a|idle|卡西姆想，水會把鞋子送回來。那土總不會吧。|Water brings them back, thought Kasim. But surely earth won't.
+a|idle|卡西姆心想：「水會把鞋子送回來。那土總不會吧。」|Water brings them back, thought Kasim. But surely earth won't.
 a|idle|半夜，他拿著一盞小燈，在自己家的院子裡挖洞。|In the middle of the night he took a little lamp, and began to dig in his own yard.
 a|nervous|沙，沙，沙。他一邊挖，一邊看有沒有人在看。|Scrape, scrape, scrape. He kept looking round, to see if anyone was watching.
 a|happy|他把鞋子放進洞裡，蓋上土，還拍了兩下，拍得好小力。|He laid the shoes in the hole, covered them up and gave them two very gentle pats.
@@ -205,7 +205,7 @@ o|挖寶藏|Digging up treasure
 a|surprised|挖寶藏，對了！有一種說法就是這樣。寶藏要交給官府，不可以自己藏。|Treasure is right! They tell it that way in some places. You had to hand it in. You weren't allowed to keep it.
 o|種樹|Planting a tree
 a|happy|半夜種樹！要是鄰居心地這麼好，他今天晚上就能睡覺了。|A tree, at midnight! If the neighbour had thought so kindly of him, he'd have got some sleep.
-a|nervous|有人說，鄰居以為他在挖寶藏。有人說，以為他要挖牆偷東西。|Some say that the neighbour thought it was treasure. Some say he thought that Kasim was breaking in.
+a|nervous|有人說鄰居以為他在挖寶藏。有人說以為他要挖牆偷東西。|Some say that the neighbour thought it was treasure. Some say he thought that Kasim was breaking in.
 o|挖他家的牆，要偷東西|Digging through the wall, to rob him
 a|surprised|挖牆偷東西，對了！最老的書就是這樣寫的。鄰居嚇得一直叫。|Digging through the wall is right! That's how the oldest book tells it. He shouted the place down.
 q|end
@@ -295,7 +295,7 @@ a|sad|玫瑰水和麵包都有人說過了。那張破網子，沒有人提起�
 a|sad|他只是好心，把別人的東西送回去。|He was only being kind, and taking somebody's things back.
 @nadir
 g|surprised|證明有用嗎？！鞋子又不識字！|Does the certificate work?! The shoes can't read!
-a|happy|不是給鞋子看的，是給大家看的。|It isn't for the shoes. It's for everybody else.
+a|happy|那是給大家看的。鞋子看不看得懂，沒有關係。|It's for everybody else. It doesn't matter if the shoes can't read it.
 g|happy|啊！所以他換掉的是「大家怎麼想」！終於找到沒有換過的那個東西了！|Oh! So what he's changed is what people think! That's the thing he'd never changed!
 g|idle|……姊，你可以也幫我寫一張嗎？「我跟那次打翻墨水沒有關係。」|…Sis, could you write me one? "I had nothing to do with the ink."
 a|nervous|那個有關係。|You had everything to do with the ink.
@@ -330,7 +330,7 @@ a|happy|他一定會很高興。|He'd be so pleased.
 g|idle|那鞋子以後住哪裡？寫了那張紙，它們就沒有家了耶。|So where will the shoes live? Now there's that bit of paper, they haven't got a home.
 g|happy|可以來我的棚子！小驢子可以抱著睡！|They can come to my shed! The little donkeys can cuddle them!
 @shirin
-g|happy|切割書！這是切割書！我寫過一模一樣的！|It's a disclaimer! I've written one just like it!
+g|happy|這是斷絕書！我寫過一模一樣的！|It's a disclaimer! I've written one just like it!
 a|surprised|你也有丟不掉的鞋子？|For your shoes?
 g|happy|不是，是一位客人的弟弟！到處用哥哥的名字借錢！|No, for a customer's brother! He kept borrowing money in his brother's name!
 g|idle|寫完那張紙，哥哥還是每個月來問：「他有沒有吃飯？」|And after he'd signed it, he still came in every month to ask, "Is he eating?"
@@ -339,7 +339,7 @@ g|happy|對啊！所以我賭卡西姆過三天，就會跑去看那雙鞋！|Th
 
 # end judge
 s|diwan-governors-office-dusk
-a|surprised|有一本書說，前面全錯了。鞋子不是商人的，是法官自己的。|One book says that we've had it all wrong. They weren't the merchant's shoes. They were the judge's own.
+a|surprised|有一本書說前面全錯了。鞋子不是商人的，是法官自己的。|One book says that we've had it all wrong. They weren't the merchant's shoes. They were the judge's own.
 a|idle|那個法官天天罰別人錢。可是他自己那雙鞋，破得不能看。|This judge fined people all day long. But his own shoes were a disgrace.
 a|nervous|玫瑰水破了，有人來告狀。法官問：「是誰的鞋子？」大家都看著他的腳。|The rose water got broken, and somebody came to complain. "Whose shoe is it?" said the judge. They all looked at his feet.
 a|happy|澡堂的水管塞住了，又是他的鞋。他只好自己罰自己。|The pipes at the baths were blocked. It was his shoe again. So he had to fine himself.
@@ -350,7 +350,7 @@ a|idle|後面是我自己加的：他是光著腳走的，鞋子留在法院門�
 a|nervous|第二天早上，看門的人打開大門，差一點被絆倒。|The next morning the porter opened up, and nearly fell over them.
 @after
 a|sad|看門的人手上拿著鞋子，站了好久。他不敢丟。丟了，會回來。|The porter stood there for ages, holding them. He didn't dare throw them out. They'd only come back.
-a|idle|新的法官要來了。他想，要不要先跟他說呢？|The new judge was on his way. Ought he to warn him?
+a|idle|新的法官要來了。他心想：「要不要先跟他說呢？」|The new judge was on his way. Ought he to warn him?
 @nadir
 g|surprised|連大河都塞住？！那要多大的鞋子啊！！|They blocked the great river?! How big were those shoes?!
 a|happy|書上沒有寫尺寸。|It doesn't give the size.

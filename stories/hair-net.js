@@ -195,7 +195,7 @@ s|shoreline|ocean
 a|idle|有一座島，一天比一天小。船隊在外面找大魚，找了好多天，都沒有找到。|There's an island that gets smaller every day. The men have been out looking for a big fish for days and days, and they haven't found it.
 s|forest
 a|happy|島的西邊有一個泉水。全島的女孩，傍晚都會來這裡洗頭髮。|On the west side there's a spring. In the evenings, the girls come from all over the island to wash their hair there.
-a|idle|她們的頭髮好長好黑，有的長到腰，有的長到膝蓋。大家都說，那裡面有一點魔法。|They had very long, very black hair. Some had it down to their waists, and some down to their knees. People said that there was a little magic in it.
+a|idle|她們的頭髮好長好黑，有的長到腰，有的長到膝蓋。大家都說那裡面有一點魔法。|They had very long, very black hair. Some had it down to their waists, and some down to their knees. People said that there was a little magic in it.
 g|lovestruck|好美……一大群人一起洗頭，一定有好多話可以說……|How lovely… All of them washing their hair together. Just think what they'd have to talk about…
 a|happy|從誰跟誰吵架，說到誰家的雞會游泳。|Everything. Who'd quarrelled with whom. Whose chicken could swim.
 g|surprised|雞會游泳？！誰家的？！|A chicken that swims?! Whose?!
@@ -217,7 +217,7 @@ g|happy|朋友就是這樣！我幫同事綁過頭髮，綁成一個大結，後
 a|nervous|剪、剪掉了？！|You c-cut it off?!
 g|happy|她說好涼快！現在都不留長了！|She said that it was lovely and cool! She's kept it short ever since!
 a|idle|那天她們也在聊大魚。一個說：「我哥哥找了六天，腳都泡皺了。」大家笑成一團。|They were talking about the big fish, too. "My brother's been out for six days," said one. "His feet have gone all wrinkly." They laughed till they had to hold on to each other.
-g|idle|這種聊天最有用了。錢莊的事，我都是在茶水間知道的，不是在開會。|That sort of talk's the most useful there is. Everything I know about the bank, I found out over the tea, and not in a meeting.
+g|idle|這種聊天最有用了。錢莊的事，我都是倒茶的時候聽到的。|That sort of talk's the most useful there is. Everything I know about the bank, I heard while I was pouring the tea.
 a|surprised|真的嗎？|Do you really?
 g|happy|開會的時候，大家都說「沒有問題」。倒茶的時候才說：「其實啊……」|In a meeting they all say, "No problems here." And then you pour them some tea, and it's, "Well, actually…"
 a|idle|有一個女孩也說了一句「其實啊」。她說：「早上來的時候，水上的檸檬皮都會少一半。」|One of the girls had a "well, actually", too. "When I come in the morning," she said, "half the lemon peel's gone."
@@ -358,11 +358,11 @@ g|happy|滿分！剪頭髮那一幕，再加五分！|Full marks! And five more 
 g|surprised|奶奶的碗是大魚在打呼！！牠在她床底下！！|It was the fish, snoring!! It was right under Grandmother's bed!!
 a|happy|而且她還請牠吃餅。|And she'd given it cake.
 g|sad|……牠後來怎麼樣了？|…What happened to it?
-a|sad|書上說，牠好大一條，每個村子都分到了。那年本來大家都要餓肚子的。|The book says that it was so big that every village had a share. They'd all have gone hungry that year.
+a|sad|書上說牠好大一條，每個村子都分到了。那年本來大家都要餓肚子的。|The book says that it was so big that every village had a share. They'd all have gone hungry that year.
 g|idle|嗯。那要跟牠說謝謝。還有，牠喜歡聽歌。|Mm. Then they ought to say thank you to it. And it liked singing.
 g|happy|以後有人說「碗會跳」，我一定會去看！我帶蘿蔔去！|If anyone tells me that their bowls are jumping, I'll go and look! And I'll take a carrot!
 @mizan
-g|idle|泉水不是在呼吸。是下面有人在呼吸。|It wasn't the spring that was breathing. There was somebody breathing underneath.
+g|idle|下面有人在呼吸。泉水只是跟著他動。|There was somebody breathing underneath. The spring only moved along with him.
 a|idle|那個小女孩看對了。|The little girl had seen it.
 g|happy|嗯。她說「在睡覺」。只差一點點，差在是誰。|Mm. She said that it was asleep. She was only wrong about who.
 a|happy|我想讓她後來也去拉網。站在最前面。|I'd like her to have helped to pull the net. Right at the front.

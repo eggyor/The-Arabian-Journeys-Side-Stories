@@ -44,7 +44,7 @@ a|nervous|書上只有寫他們多有錢。|The book only says how rich they wer
 g|idle|那就是不帥。繼續。|Then they weren't. Go on.
 
 # recap
-a|idle|前面我說快一點。|I'll go quickly over the first part.
+a|idle|前面你還記得吧。我說快一點。|You remember the first part, I think. I'll be quick.
 s|bamboo-grove
 a|idle|老爺爺在竹子裡撿到一個小女孩。她長大了，好多人想娶她。|An old man found a tiny girl in a bamboo stem. She grew up, and everyone wanted to marry her.
 a|happy|她要五個人各帶一樣寶物來。有人騙她，有人被騙，沒有一個成功。|She asked five men to bring her five treasures. Some tried to trick her, and some got tricked. They all failed.
@@ -55,14 +55,14 @@ a|sad|後來她天天看著窗戶外面哭。她說：「我不是這裡的人�
 g|idle|我記得！她是哪裡的人，還沒有說！|I remember! We don't know where she's from yet!
 g|happy|我列了七個可能！你說一個，我劃掉一個！|I've got seven theories! You tell me one, and I'll cross it out!
 @ahd
-g|idle|我記得。五個人都沒有帶回來。|I remember. None of the five managed it.
+g|idle|五個人都沒有帶回來。|None of the five managed it.
 g|idle|然後她哭了。今天說這裡。|And then she cried. That's where we are.
 @vellamo
 g|happy|那五件假貨，我每一件都還記得破綻在哪裡！|I still remember what gave away every one of those fakes!
-g|idle|不過今天不看貨。看她去哪裡。說吧。|But no fakes today. Today I want to know where she goes. Go on.
+g|idle|不過今天不看貨。看她去哪裡。|But no fakes today. Today I want to know where she goes.
 @mizan
 g|idle|窗戶外面。她在看的那個地方。|Out of the window. The place that she's looking at.
-g|happy|我想了幾天，看了好多窗戶。說吧。|I've been thinking about it, and looking out of a lot of windows. Go on.
+g|happy|我想了幾天，看了好多窗戶。|I've been thinking about it, and looking out of a lot of windows.
 @chandani
 g|sad|她還在哭嗎？！我每天都有想到她！|Is she still crying?! I think of her every day!
 g|nervous|快說，誰要來接她？是好人嗎？|Quick, who's coming for her? Are they nice?
@@ -193,7 +193,7 @@ g|idle|結婚以前要查三件事：有沒有錢，有沒有債，有沒有付�
 # 4
 s|merchant-guildhall
 a|idle|第三個人最有錢。他要找火老鼠的皮做的衣服，火燒不壞。|The third was the richest. He had to find a robe made of fire-rat skin, that no flame can burn.
-a|happy|他寫信給一個外國商人。商人說，那是從很遠的西邊買來的。西邊就是我們這裡。|He wrote to a foreign merchant, who said that it had come from far away in the west. That's us.
+a|happy|他寫信給一個外國商人。商人說那是從很遠的西邊買來的。西邊就是我們這裡。|He wrote to a foreign merchant, who said that it had come from far away in the west. That's us.
 a|idle|那件皮衣好漂亮，深藍色的，毛尖會發金光。他花了一整船的金子。|It was a beautiful robe, deep blue, with gold at the tip of every hair. He'd paid a shipload of gold for it.
 a|happy|他沒有騙人。他自己也真的相信。那天他還特別換了新衣服，準備住下來。|He wasn't lying. He believed in it himself. He'd dressed up that day, and he was planning to stay.
 a|happy|老爺爺一看就說：「這一件是真的！快請他進來坐！」|"This one's real!" said the old man, as soon as he saw it. "Quick, ask him in!"
@@ -233,7 +233,7 @@ a|idle|第四個人要去拿龍的珠子。遇到大風浪，他跪在船上說�
 
 # 5
 s|private-courtyard
-a|idle|第五個人聽說，燕子會生出貝殼。他坐在籃子裡，叫人把他拉上屋頂。|The fifth had heard that swallows lay shells. He sat in a basket, and had himself pulled up to the roof.
+a|idle|第五個人聽說燕子會生出貝殼。他坐在籃子裡，叫人把他拉上屋頂。|The fifth had heard that swallows lay shells. He sat in a basket, and had himself pulled up to the roof.
 a|sad|他抓到了！繩子斷了，他摔下來。打開手一看，只是一塊燕子的舊大便。|"I've got it!" he said. The rope broke, and he fell. He opened his hand. It was only an old swallow dropping.
 a|sad|輝夜姬寫了一封信去問他好不好。那是她第一次，覺得有一點難過。|Kaguya wrote to ask how he was. It was the first time that she'd felt a little sad.
 a|idle|後來連國王也想娶她。她不肯，可是他們寫信，寫了三年。|After that, even the king wanted to marry her. She said no. But they wrote to each other for three years.
@@ -276,7 +276,7 @@ a|happy|你選一個。|You choose.
 
 # end moon
 s|inn-room-dusk
-a|idle|最老的書說，她從月亮來。她在那裡做錯了事，要到地上住一段時間。|The oldest book says that she came from the moon. She'd done something wrong there, and had to live on earth for a time.
+a|idle|最老的書說她從月亮來。她在那裡做錯了事，要到地上住一段時間。|The oldest book says that she came from the moon. She'd done something wrong there, and had to live on earth for a time.
 a|nervous|月圓那天晚上，國王派了兩千個人守著屋子。天一亮，亮得像白天。|On the night of the full moon, the king sent two thousand men to guard the house. All at once it was as bright as day.
 s|sky-dusk
 a|idle|月亮上的人站在雲上。兩千個人，手都抬不起來，箭都射不出去。|The people of the moon were standing on a cloud. Not one of the two thousand could lift his arms, or shoot an arrow.
@@ -286,11 +286,11 @@ a|sad|她慢慢地寫完，把自己的舊衣服留給老爺爺和老婆婆。�
 a|idle|她還留下一瓶藥給國王，喝了不會死。國王叫人拿到最高的山上，和信一起燒了。|She'd left the king some medicine, too, so that he'd never die. He sent it to the top of the highest mountain, and had it burned with her letter.
 a|idle|那座山叫富士山。那時候，山頂上天天都在冒煙。|The mountain's called Fuji. In those days there was always smoke at the top.
 @after
-a|sad|老婆婆只有在最前面和最後面出現。書上說，她和老爺爺哭到生病，什麼藥都不肯吃。|The old woman's only there at the beginning and the end. The book says that they both wept till they were ill, and wouldn't take any medicine.
+a|sad|老婆婆只有在最前面和最後面出現。書上說她和老爺爺哭到生病，什麼藥都不肯吃。|The old woman's only there at the beginning and the end. The book says that they both wept till they were ill, and wouldn't take any medicine.
 a|sad|我總會想到那件舊衣服。大小還是她的。|I always think of the old robe. It was still the right size for her.
 @nadir
 g|surprised|不會死的藥，他燒掉了？！那是唯一的樣本耶！！|The medicine that stops you dying, and he burned it?! That was the only sample!!
-a|idle|他說，見不到她，不死有什麼用。|He said, what's the use, if he couldn't see her.
+a|idle|他說見不到她，不死有什麼用。|He said, what's the use, if he couldn't see her.
 g|idle|……嗯。如果是我，我會留一點點，研究看看。|…Mm. I'd have kept a little bit, to study.
 g|idle|可是我研究的時候，應該會一直想到那封信。|But I expect I'd keep thinking about the letter.
 a|sad|嗯。|Mm.
@@ -336,14 +336,14 @@ g|idle|我會給她再多一張紙。真的，我會說印章還沒有乾。|I'd
 
 # end mountain
 s|forest
-a|surprised|富士山腳下的人說，跟月亮沒有關係。她是從山上來的。|The people at the foot of Mount Fuji say that it's nothing to do with the moon. She came from the mountain.
-a|idle|他們說，沒有人來接她，也沒有雲。她自己穿好鞋子，走出門。|They say that nobody came for her, and there wasn't any cloud. She put on her own shoes, and walked out of the door.
+a|surprised|富士山腳下的人說跟月亮沒有關係。她是從山上來的。|The people at the foot of Mount Fuji say that it's nothing to do with the moon. She came from the mountain.
+a|idle|他們說沒有人來接她，也沒有雲。她自己穿好鞋子，走出門。|They say that nobody came for her, and there wasn't any cloud. She put on her own shoes, and walked out of the door.
 a|sad|上山的路有一個斜坡。她走幾步，就回頭看一次。走幾步，又回頭看一次。|There's a slope on the way up. She walked a few steps, and looked back. She walked a few more, and looked back again.
 a|happy|那個地方現在還叫「回頭坡」。|They still call it the Looking Back Slope.
 s|cave
-a|idle|她走到山頂，走進一個山洞。那裡的人說，她本來就是那座山的神。|She came to the top, and went into a cave. They say that she'd been the goddess of that mountain all along.
+a|idle|她走到山頂，走進一個山洞。那裡的人說她本來就是那座山的神。|She came to the top, and went into a cave. They say that she'd been the goddess of that mountain all along.
 a|idle|所以她沒有離開。從村子裡抬起頭，每天都看得到她。|So she didn't go away. In the village, you only had to look up, and there she was, every day.
-a|happy|村子裡有一座小廟。那裡的人說，拜的是在家裡照顧她的那個女僕。|There's a little shrine in the village. People say that it's for the maid who'd looked after her at home.
+a|happy|村子裡有一座小廟。那裡的人說拜的是在家裡照顧她的那個女僕。|There's a little shrine in the village. People say that it's for the maid who'd looked after her at home.
 @after
 a|surprised|我找了好多本書，都沒有提到那個女僕。可是山腳下的人，替她蓋了一座廟。|I looked in a great many books, and not one of them mentions the maid. But the people there built her a shrine.
 a|happy|她每天幫輝夜姬梳頭髮。我想，回頭坡上，輝夜姬也有回頭看她。|She must have combed that hair every day. I think that on the slope, Kaguya was looking back at her, too.
@@ -387,7 +387,7 @@ g|happy|沒有走遠！就在旁邊！這個結尾我可以！|She didn't go far
 a|happy|不難過嗎？|It isn't sad?
 g|idle|走幾步回頭一次，那裡有一點。不過後來每天看得到，就扯平了。|The looking back is, a bit. But then they see her every day, so it evens out.
 g|happy|那國王呢？他也可以每天看！|What about the king? He can look every day, too!
-a|happy|書上說，他也爬上去找過她。|Some say that he climbed up to look for her.
+a|happy|書上說他也爬上去找過她。|Some say that he climbed up to look for her.
 g|lovestruck|真的？！爬那麼高？！好，國王加分！五個輸給他一個！|Really?! All that way?! Right, extra marks for the king! He beats the other five put together!
 
 # end nobody
@@ -403,10 +403,10 @@ a|idle|說完，真的有好多人從天上下來，用轎子把她接走了。�
 a|idle|書的最後一句大概是這樣：她到底是誰，沒有人知道。|The book ends more or less like this: nobody ever knew who she was.
 @after
 a|sad|國王一直在問她是什麼。書上沒有寫，老爺爺有沒有問過。|The king keeps asking what she is. It doesn't say if the old man ever did.
-a|happy|這一句是我自己加的：老爺爺每次都說，她是我女兒呀。|I added this bit: "She's my daughter," the old man always said.
+a|happy|這一句是我自己加的：老爺爺每次都說：「她是我女兒呀。」|I added this bit: "She's my daughter," the old man always said.
 @nadir
 g|surprised|沒有答案？！書就這樣結束了？！|No answer?! And that's the end of the book?!
-a|happy|嗯。寫書的人老實說，不知道。|Mm. Whoever wrote it was honest. They didn't know.
+a|happy|嗯。寫書的人老實說不知道。|Mm. Whoever wrote it was honest. They didn't know.
 g|idle|……我本來要生氣。可是我想了一下，這是最科學的寫法。|…I was going to be cross. But when you think about it, that's the most scientific way to write it.
 g|happy|不知道的就寫「不知道」！講師都不肯這樣寫！|If you don't know, write "don't know"! The lecturers never will!
 g|happy|我的七個可能都還在！一個都沒有劃掉！|And I've still got all seven theories! I haven't had to cross out one!

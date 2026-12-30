@@ -43,7 +43,7 @@ a|nervous|故事沒有說。|The story doesn't say.
 g|happy|那我就當作都很帥！|Then I'll say that they all are!
 
 # recap
-a|idle|前面我說快一點。|I'll go quickly over the first part.
+a|idle|我先把前面的線拉一遍。|Let me run the first part of the thread through my fingers.
 s|shoreline
 a|idle|三個年輕人要過一條好寬的河。沒有橋，也沒有船。|Three young men wanted to cross a very wide river. There was no bridge, and no boat.
 a|happy|第一個用劍把水切開。第二個把布鋪在水上。|The first cut the water open with his sword. The second laid his cloth across it.
@@ -54,19 +54,19 @@ g|happy|我後來算過了！那座箭的橋，要射一千支以上！|I worked
 g|idle|所以他的箭筒一定有問題。說吧。|So there's something odd about his quiver. Go on.
 @ahd
 g|idle|我回去以後，有想過怎麼過河。|I did think about how I'd cross, when I got home.
-g|idle|還是等橋蓋好。說吧。|I'd still wait for a bridge. Go on.
+g|idle|還是等橋蓋好。|I'd still wait for a bridge.
 @vellamo
 g|happy|我拿一匹布去河邊試了！|I took a roll of cloth down to the river, and tried it!
-g|nervous|……布沒了。說吧。|…I haven't got it any more. Go on.
+g|nervous|……布沒了。|…I haven't got it any more.
 @mizan
 g|happy|切開，鋪上，接起來。三種我都畫了。|Cut it, cover it, join it. I've drawn all three.
 g|idle|老婆婆也畫了。說吧。|I drew the old woman, too. Go on.
 @chandani
 g|happy|我記得！三個人都好厲害！|I remember! They were all so good!
-g|idle|可是都沒有驢子厲害。說吧！|But not as good as a donkey. Go on!
+g|idle|可是都沒有驢子厲害。|But not as good as a donkey.
 @shirin
 g|happy|今天換誰當第一名？！|Who's going to win today?!
-g|happy|我手帕沒帶，因為這個不會哭！快說！|I didn't bring a handkerchief, because nobody cries in this one! Go on!
+g|happy|我手帕沒帶，因為這個不會哭！|I didn't bring a handkerchief, because nobody cries in this one!
 
 # 1
 s|shoreline
@@ -366,7 +366,7 @@ a|happy|你剛才說多少錢都買。|You said, "Name your price".
 g|idle|不買了。這種貨沒有價錢。|I take it back. You can't put a price on that sort of thing.
 g|idle|我背包裡也有一塊舊布，每次都說要丟。|I've got an old bit of cloth in my pack, too. I'm always saying I'll throw it out.
 a|idle|丟了嗎？|Did you?
-g|happy|沒有！我回去看看邊邊有沒有字！九十六分！|No! I'm going home to see if there's anything on the edge! Ninety-six!
+g|happy|沒有！我回去看看邊邊有沒有字！|No! I'm going home to see if there's anything on the edge!
 @mizan
 g|idle|白的布，上面一個一個腳印。|White cloth, with footprints on it, one after another.
 g|happy|那才是花紋。原來它一直在等花紋。|That's the pattern. It had been waiting for one all along.

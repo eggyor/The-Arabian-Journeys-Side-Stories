@@ -46,10 +46,10 @@ a|happy|信、信可能也在路上一晃一晃的。|P-perhaps it's on its way,
 g|happy|好，我原諒它！說吧！|All right, I forgive it! Go on!
 
 # recap
-a|idle|前面我說快一點。|I'll go quickly over the first part.
+a|idle|我先把前面收一收，再接著說。|Let me gather up the first part, and then I'll go on.
 s|farmland
 a|idle|島上的人在山上刻祖先的石像，要送到海邊去。石像會自己走，一晃一晃的。|The people of the island carved their ancestors out of the mountain, and sent them down to the sea. The statues walked by themselves, rocking from side to side.
-a|happy|叫它們走的，不是國王，是煮飯的奶奶。可是從來沒有人注意到她。|It wasn't a king who told them to. It was the old woman who did the cooking. But nobody ever noticed her.
+a|happy|叫它們走的，是一位煮飯的奶奶。可是從來沒有人注意到她。|The one who told them to was an old woman who did the cooking. But nobody ever noticed her.
 a|idle|石像還沒有眼睛，要走到海邊，站好了，才會放上去。|The statues had no eyes yet. Those were only put in when they'd reached the sea.
 s|shoreline|ocean
 a|nervous|有一天，大家抓到一隻好大的龍蝦，全部吃光了。奶奶回來，只看到空的殼。|One day the men caught a huge lobster, and ate it all up. When the old woman came back, there was only the empty shell.
@@ -61,7 +61,7 @@ g|idle|空的殼。我記得。|The empty shell. I remember.
 g|idle|我那天回去，看了一下是誰在洗碗。|I went home, and had a look at who was doing the washing up.
 @vellamo
 g|nervous|我回去，把我們煮飯的大叔請到最前面坐！他嚇得湯都灑了！|I went back, and gave our cook the best seat! He got such a fright that he spilled the soup!
-g|happy|他問我他是不是要被開除了！快說！|He thought that he'd got the sack! Go on!
+g|happy|他問我他是不是要被開除了！|He thought that he'd got the sack!
 @mizan
 g|idle|路上的石像還在走。上次停在那裡。|The statues were still walking. That's where you left it.
 g|happy|我有聽到它們的聲音。咚。……咚。|I could hear them. Thump. …Thump.
@@ -70,7 +70,7 @@ g|sad|奶奶還餓著肚子！！我好擔心！！|She still hasn't had her din
 g|happy|我帶了一塊餅來！不能給她，可是我帶了！|I brought some cake! I can't give it to her, but I brought it!
 @shirin
 g|sad|沒有人留給她……我想到這個就生氣，又想哭……|Nobody saved her any… It makes me so cross, and it makes me want to cry…
-g|happy|好了，我兩種都準備好了！說吧！|Right, I'm ready for both! Go on!
+g|happy|好了，我兩種都準備好了！|Right, I'm ready for both!
 
 # 1
 s|shoreline|ocean
@@ -83,12 +83,12 @@ a|surprised|刻好以後，它們的臉上有一個地方是空的，要等走�
 q|石像的臉上，少了什麼？|What was missing?
 o|嘴巴|The mouth
 a|happy|嘴巴！嘴巴早就刻好了，閉得緊緊的。它們看起來都有一點嚴肅。|The mouth! They'd got those, shut very tight. They all look rather stern.
-a|surprised|少的是眼睛。要等站好了，才放上白白的眼睛。大家說，那個時候祖先才會看見你。|It was the eyes. They put in white ones, once it was standing in its place. And only then, people said, could your ancestor see you.
+a|surprised|少的是眼睛。要等站好了，才放上白白的眼睛。大家說那個時候祖先才會看見你。|It was the eyes. They put in white ones, once it was standing in its place. And only then, people said, could your ancestor see you.
 o|眼睛|The eyes
-a|surprised|眼睛，對了！要等站好了，才放上白白的眼睛。大家說，那個時候祖先才會看見你。|The eyes is right! They put in white ones, once it was standing in its place. And only then, people said, could your ancestor see you.
+a|surprised|眼睛，對了！要等站好了，才放上白白的眼睛。大家說那個時候祖先才會看見你。|The eyes is right! They put in white ones, once it was standing in its place. And only then, people said, could your ancestor see you.
 o|鬍子|The beard
 a|happy|鬍子！石頭鬍子一定很重，走路會往前倒。|A beard! A stone one would be so heavy that they'd fall on their noses.
-a|surprised|少的是眼睛。要等站好了，才放上白白的眼睛。大家說，那個時候祖先才會看見你。|It was the eyes. They put in white ones, once it was standing in its place. And only then, people said, could your ancestor see you.
+a|surprised|少的是眼睛。要等站好了，才放上白白的眼睛。大家說那個時候祖先才會看見你。|It was the eyes. They put in white ones, once it was standing in its place. And only then, people said, could your ancestor see you.
 q|end
 r
 a|idle|可是山在島的這一邊，海邊好遠。這麼重的石頭，要怎麼過去呢？|But the mountain was a long way from the shore. And they were so heavy. How were they going to get there?
@@ -181,10 +181,10 @@ g|happy|而且我也會自己選地方坐下來，然後不走了！|And I pick 
 g|happy|走到喜歡的海灣，就轉過身。|They came to a bay that they liked, and turned round.
 g|idle|它們沒有眼睛，可是知道哪裡好看。|They'd got no eyes, and they still knew where it was beautiful.
 @chandani
-g|happy|哈哈哈！！吃太飽的石頭！！我要學！！|Wakakaka!! A stone that's had too much dinner!! Let me try!!
+g|laughing|哇嘎嘎！！吃太飽的石頭！！我要學！！|Wakakaka!! A stone that's had too much dinner!! Let me try!!
 g|happy|（一晃一晃，走到窗邊，又一晃一晃走回來）|(rocking all the way to the window, and rocking all the way back)
 @shirin
-g|happy|這個走法我知道！我第一次穿高跟鞋就是這樣去上班的！|I know that walk! That's how I got to work, the first time that I wore heels!
+g|happy|這個走法我知道！我第一次穿高底的木鞋，就是這樣走去上班的！|I know that walk! That's how I got to work, the first time I wore high wooden clogs!
 g|happy|咚，咚，咚！主管還以為是來查賬的！|Thump, thump, thump! My manager thought that it was the auditors!
 
 # 4
@@ -223,7 +223,7 @@ g|idle|他們知道她坐哪裡。可是吃的時候，沒有看到那裡是空�
 g|surprised|都沒有留！！一口都沒有！！|They didn't save any!! Not one bite!!
 g|sad|餵飯的時候，誰還沒來，我都會先把牠的放旁邊。這不是最簡單的事嗎……|At feeding time, if somebody isn't there, I put theirs to one side. Isn't that the easiest thing in the world…
 @shirin
-g|sad|我們辦公室訂點心，也漏掉過一個人。她說「沒關係，我不餓」。|We ordered cakes at the office, once, and left somebody out. "It's all right," she said, "I'm not hungry."
+g|sad|我們錢莊訂點心，也漏掉過一個人。她說：「沒關係，我不餓。」|We ordered cakes at the bank, once, and left somebody out. "It's all right," she said, "I'm not hungry."
 g|sad|沒有人真的「沒關係」啦！！|Nobody ever really means "it's all right"!!
 
 # 5
@@ -254,7 +254,7 @@ g|sad|「今天有好吃的。」|"There's something good tonight."
 g|idle|不是龍蝦的事。|It isn't about the lobster.
 @vellamo
 g|sad|……我笑不出來了。|…I can't laugh at this.
-g|idle|她不是第一天生氣。是第一天有證據。|It isn't the first day that she's been angry. It's the first day that she's had proof.
+g|idle|她應該氣了好多年。今天是第一次有證據。|I expect she's been angry for years. This is the first time that she's had proof.
 @mizan
 g|sad|她彎下腰，看了看裡面。她還是有看一下。|She bent over, and looked inside. She did still look.
 g|idle|石像沒有眼睛，它們還不知道。|The statues haven't got any eyes. They don't know yet.
@@ -301,7 +301,7 @@ g|idle|石像的部分，有。所以她去擦臉。人的部分，沒有。|Abo
 @vellamo
 g|sad|一隻龍蝦，換了全島的石像。這是我聽過最貴的一頓飯。|One lobster, for all the statues on the island. That's the most expensive dinner I've ever heard of.
 a|sad|嗯。|Mm.
-g|idle|其實不是龍蝦貴。是那麼多年都沒有付，利息一次算清。|It isn't the lobster. They hadn't paid for years. And it all came due at once.
+g|idle|那麼多年都沒有付。今天利息一次算清。|They hadn't paid for years. And it all came due at once.
 g|happy|好！我決定了！明天開始，煮飯的大叔第一個吃！|Right! I've decided! From tomorrow, the cook eats first!
 a|happy|他會說「不用啦」。|He'll say, "Oh, no need."
 g|happy|我就說：「你去看看那些石頭！」|And I'll say, "Go and look at those statues!"
@@ -349,7 +349,7 @@ g|happy|封面！|The cover!
 @ahd
 g|idle|島上的人說了好幾百年。沒有人相信。|They'd been saying it for hundreds of years. And nobody believed them.
 a|sad|嗯。|Mm.
-g|idle|不是沒有證據。是不想聽他們說。|It isn't that there wasn't any proof. They didn't want to hear it from them.
+g|idle|證據一直都在。大家只是不想聽他們說。|The proof was always there. People just didn't want to hear it from them.
 g|happy|後來那兩個人先聽，再做。順序對了，石頭就走了。|Then those two listened first, and did it after. They got it in the right order, and the stone walked.
 a|happy|你喜歡這個結尾嗎？|Do you like this ending?
 g|happy|嗯。十八個人，一起喊。有一點想去拉。|Mm. Eighteen people, all calling out together. I'd rather like to pull.
@@ -364,7 +364,7 @@ g|happy|還是他！！我要給他加薪！！|It's him again!! I'm giving him 
 g|happy|繩子綁在頭上，左邊，右邊。遠遠看，它像在跳舞。|With ropes round its head, going left, and right. From a long way off it'd look as if it was dancing.
 a|happy|大家也是。|So would the people.
 g|idle|拉繩子的人，也要跟著它晃。不然會被拉倒。|You've got to rock with it, when you pull. Or else you'd fall over.
-g|idle|所以不是人讓石頭走。是人跟石頭，一起找到一個拍子。|So they didn't make it walk. They and the stone found a rhythm together.
+g|idle|所以是人跟石頭，一起找到一個拍子。|So they and the stone found a rhythm together.
 a|surprised|……我覺得奶奶會說一樣的話。|…I think that's what the old woman would say.
 g|happy|她會說得比較短。「走吧。」|She'd say it shorter. "Off you go."
 @chandani
@@ -380,12 +380,12 @@ a|happy|應該說了。|I expect that they did.
 g|happy|說大聲一點！！我幫你們說！！「我！就！說！嘛！！」|Say it louder!! I'll say it for you!! "WE! TOLD! YOU! SO!!"
 g|idle|錢莊也有這種事。倒茶的伯伯說那個櫃子會倒，說了五年，沒有人理他。|We had one of those at the bank. The old man who does the tea said that a cupboard was going to fall over. He said it for five years, and nobody took any notice.
 a|nervous|後、後來呢？|And th-then?
-g|happy|倒了！裡面全部都是主管的獎盃！他只說了一句：「茶要涼了。」|It fell over! It was full of my manager's trophies! And all he said was, "Your tea's getting cold."
+g|happy|倒了！裡面全部都是主管的花瓶！他只說了一句：「茶要涼了。」|It fell over! It was full of my manager's vases! And all he said was, "Your tea's getting cold."
 
 # end leg
 s|private-courtyard-dusk
 a|nervous|這個時候，山洞裡走出一個人。是最小的學徒，兩隻手一直放在背後，臉紅紅的。|And just then, somebody came out of the caves. It was the youngest of the carvers, with a red face, and both hands behind his back.
-a|surprised|他說：「奶奶，我、我本來要早一點拿來的。可是他們說，只留一隻腳，更丟臉。」|"I w-wanted to bring it sooner, Grandmother," he said. "But they said that one leg's worse than nothing."
+a|surprised|他說：「奶奶，我、我本來要早一點拿來的。可是他們說只留一隻腳，更丟臉。」|"I w-wanted to bring it sooner, Grandmother," he said. "But they said that one leg's worse than nothing."
 a|sad|他把手伸出來。一片葉子包著一隻龍蝦腳，小小的，已經冷掉了。|He held out his hands. There was a leaf, and wrapped up in it was one lobster leg. It was very small, and it had gone cold.
 a|idle|奶奶看了好久。她坐下來，把那隻腳剝開，一點一點吃。吃了好久好久。誰都不敢說話。|The old woman looked at it for a long time. And then she sat down, and cracked it, and ate it, a tiny bit at a time. She took ages. Nobody dared say a word.
 a|happy|吃完，她說：「好吃。」又說：「明天你們煮。」|When she'd finished, she said, "That was good." And then she said, "Tomorrow, you're cooking."

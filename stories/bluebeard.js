@@ -42,7 +42,7 @@ a|nervous|有一位……鬍子是藍色的。|There's one man… with a blue be
 g|surprised|藍色的？！等等，我要想一下那樣算不算帥。|Blue?! Wait, I need to think about whether that counts as handsome.
 
 # recap
-a|idle|前面你還記得吧。我說快一點。|You remember the first part, I think. I'll be quick.
+a|idle|我先把前面收一收，再接著說。|Let me gather up the first part, and then I'll go on.
 s|palace-hall-dusk
 a|idle|藍鬍子很有錢，娶過好幾位太太。她們後來都不見了。|Bluebeard was rich, and he'd had several wives. They'd all disappeared.
 a|idle|鄰居家的小女兒嫁給了他。他出門以前，給她一大串鑰匙。|A neighbour's younger daughter married him. Before a journey, he gave her a great bunch of keys.
@@ -67,7 +67,7 @@ g|happy|我準備好了！手已經在桌上了！|I'm ready! My hand's on the t
 g|nervous|……說到刀的時候，可以說快一點嗎？|…When you get to the knife, could you say it a bit faster?
 @shirin
 g|idle|我把我保管的鑰匙寫成一張單子，叫老闆簽名了。|I've written a list of every key I look after, and made my boss sign it.
-g|happy|他的臉好臭！好，你說！|You should've seen his face! Right, go on!
+g|happy|他的臉好臭！|You should've seen his face!
 
 # 1
 s|palace-court

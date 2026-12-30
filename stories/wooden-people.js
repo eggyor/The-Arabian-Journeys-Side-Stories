@@ -36,7 +36,7 @@ a|nervous|那、那是人耶。|Th-they're people.
 g|happy|我是說第一批嘛！做生意的都知道，第一批最便宜！|I mean the first batch! Everybody in the trade knows that the first batch goes cheap!
 @mizan
 g|idle|沒有人的時候，世界是什麼樣子？|What was the world like, with nobody in it?
-a|idle|書上說，好安靜。只有天空，還有海。|The book says that it was very quiet. There was only the sky, and the sea.
+a|idle|書上說好安靜。只有天空，還有海。|The book says that it was very quiet. There was only the sky, and the sea.
 g|happy|那一頁一定很好畫。|That must be a nice page to draw.
 @chandani
 g|happy|沒有人！那有沒有驢子？|No people! Were there any donkeys?
@@ -48,7 +48,7 @@ a|nervous|第一個……臉是歪的。|The first one's… f-face was crooked.
 g|surprised|啊，好可憐！有沒有鏡子？不要給他看！|Oh, poor thing! Has he got a mirror? Don't let him see!
 
 # recap
-a|idle|前面我說快一點。|I'll go quickly over the first part.
+a|idle|我翻回前面，唸幾行就好。|I'll turn back a few pages, and read you a line or two.
 s|sky
 a|idle|神想做會說話、會記得他們的人。動物不會說，泥巴人會化掉。|The gods wanted people who could talk, and would remember them. Animals couldn't talk, and mud people melted.
 s|farmland
@@ -61,7 +61,6 @@ g|nervous|我那天回去，把椅子都擦了一遍。我怕它們記得。|I w
 g|happy|好了，擦完了！可以繼續了！|Right, they're clean! You can go on!
 @ahd
 g|idle|我記得神問的那一句。會這樣問的，不多。|I remember what the gods asked. Not many would.
-g|idle|說吧。|Go on.
 @vellamo
 g|happy|我跟我的鍋子道歉了！它沒有說話！我當作它原諒我了！|I said sorry to my cooking pot! It didn't answer! I'm taking that as a yes!
 g|happy|快說後來！|What happens next?!
@@ -74,7 +73,7 @@ a|happy|牠們在屋子裡。這次換牠們在屋子裡。|They're indoors. It'
 g|happy|那我可以聽了！|Then I'm ready!
 @shirin
 g|nervous|我在錢莊蓋章的時候，都蓋得輕輕的了。我怕印章記仇。|I stamp things very gently at the bank now. I don't want the stamp to hold a grudge.
-g|happy|主管問我是不是手痛！快說快說！|My manager asked if I'd hurt my hand! Go on, go on!
+g|happy|主管問我是不是手痛！|My manager asked if I'd hurt my hand!
 
 # 1
 s|sky
@@ -182,7 +181,7 @@ g|angry|踢狗。|They kicked the dogs.
 g|idle|有沒有心，看這個就知道了。|That's all you need to know about their hearts.
 @vellamo
 g|idle|我帶過這樣的夥計。做事又快又好，可是你跌倒了，他會從你旁邊走過去。|I've had a man like that on the road. He was quick, and he was good. And if you fell over, he'd walk right past.
-g|sad|不是討厭你。是真的沒看到。那個比較難教。|It wasn't that he disliked you. He really didn't see. That's the hard sort to teach.
+g|sad|他沒有討厭你，他真的沒看到。那個比較難教。|He didn't dislike you. He really didn't see. That's the hard sort to teach.
 @mizan
 g|idle|叩叩叩。裡面有回聲。|Knock, knock. There's an echo inside.
 g|idle|空的地方，本來可以放東西的。沒有人跟他們說。|You can put something in an empty space. Nobody ever told them.
@@ -262,7 +261,7 @@ g|idle|沒有地方可以去。|They'd nowhere to go.
 g|sad|就算他們做錯了。那個感覺，我不喜歡。|Even if it was their own fault, I don't like that feeling.
 @vellamo
 g|idle|房子，樹，山，全部都說「不要」。平常不打招呼，有事的時候才敲門，就是這樣。|The house, the tree and the cave all said no. That's what comes of never saying good morning, and only knocking when you're in trouble.
-g|happy|我出門在外，第一天就會先去跟大家借一根針。不是缺針。是先認識。|When I get somewhere new, the first thing I do is go round and borrow a needle. I don't need one. It's so that we've met.
+g|happy|我出門在外，第一天就會先去跟大家借一根針。我自己有針，只是想先認識。|When I get somewhere new, the first thing I do is go round and borrow a needle. I don't need one. It's so that we've met.
 @mizan
 g|idle|雨裡面都是木頭的聲音。叩，叩，叩。|The rain's full of the sound of wood. Clack, clack, clack.
 g|sad|他們現在應該知道什麼是怕了。那個也是一種心。|I expect that now they know what it is to be scared. That's a sort of heart, too.
@@ -282,7 +281,7 @@ s|forest-dusk
 a|idle|雨下得更大了。有一些木頭人抓住了樹枝，不肯放手。樹甩了又甩，後來也累了。|It rained harder than ever. Some of the wooden people had caught hold of a branch, and wouldn't let go. The tree shook, and shook, and in the end it got tired.
 a|surprised|他們在樹上過了一夜。第二天早上，手變長了，身上長出了毛，後面還有一條尾巴。|They spent the night up there. And by morning their arms had grown long, and they'd got fur, and there was a tail behind.
 s|forest
-a|happy|他們變成了猴子。書上說，所以猴子長得跟人那麼像。是神以前試過的樣子。|They'd turned into monkeys. That's why monkeys look so much like people, says the book. They're one of the gods' earlier tries.
+a|happy|他們變成了猴子。書上說所以猴子長得跟人那麼像。是神以前試過的樣子。|They'd turned into monkeys. That's why monkeys look so much like people, says the book. They're one of the gods' earlier tries.
 a|idle|鍋子回到了爐子旁邊，狗回到了門口。屋子空空的，等下一種人來。|The pots went back to the stove, and the dogs went back to the door. The houses stood empty, and waited for somebody new.
 a|happy|樹後來喜歡他們了。因為猴子會抱它。木頭人從來沒有抱過樹。|The tree grew quite fond of them. Monkeys hug it. The wooden people never had.
 a|idle|抱樹那一句是我自己加的：我想讓樹改變一次心意。|I made up the part about hugging the tree. I wanted it to change its mind, just once.
@@ -342,7 +341,7 @@ a|surprised|他們會說話，會走路，會說謝謝。而且他們的眼睛�
 a|nervous|神嚇到了。這次做得太好了。他們什麼都看得到，跟神一樣。|The gods were alarmed. They'd done it too well. These people could see everything, just as they could.
 a|idle|神就彎下來，在他們的眼睛上輕輕吹了一口氣，像在鏡子上吹氣。從那天起，人只看得清楚近的東西。|So they bent down, and breathed on their eyes, very gently, the way you breathe on a mirror. And ever since, people can only see clearly what's near.
 @after
-a|happy|書上說，我們都是這四個人的孩子。然後神又做了四位女生，他們醒來就看到她們了，好高興。|The book says that we're all descended from those four. Then the gods made four women. The men woke up, and there they were, and they were so happy.
+a|happy|書上說我們都是這四個人的孩子。然後神又做了四位女生，他們醒來就看到她們了，好高興。|The book says that we're all descended from those four. Then the gods made four women. The men woke up, and there they were, and they were so happy.
 a|sad|那口氣，我想了好久。神是怕他們太厲害，還是怕他們太累？書上寫的是第一個。|I've thought a lot about that breath. Were the gods afraid that they'd be too clever? Or too tired? The book says it's the first.
 @nadir
 g|surprised|本來看得到天的盡頭？！然後被吹掉了？！還給我！！|They could see to the ends of the sky?! And the gods blew it away?! Give it back!!
@@ -385,7 +384,7 @@ a|happy|我就知道你會選這一句。|I knew that you'd pick that.
 g|lovestruck|而且那個時候眼睛已經被吹過了！只看得清楚近的！所以他們看得最清楚的，就是旁邊那個人！！|And their eyes had been breathed on by then! They could only see what was near! So what they saw best was the one beside them!!
 a|surprised|……這個我真的沒有想到。|…I really hadn't thought of that.
 g|sad|那口氣是禮物啦……一定是……|That breath was a present… It must have been…
-g|happy|謝謝神！我近視我驕傲！|Thank you, gods! I'm short-sighted, and proud of it!
+g|happy|謝謝神！我看遠的都糊糊的，原來是禮物！|Thank you, gods! Everything far away's a blur to me, and it was a present all along!
 
 # end child
 s|private-courtyard-dusk

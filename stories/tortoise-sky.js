@@ -43,7 +43,7 @@ a|idle|會。所以我先放了一盤餅乾。|It is. So I've put out some biscu
 g|happy|你想得好周到！|You think of everything!
 
 # recap
-a|idle|前面我說快一點。|I'll go quickly over the first part.
+a|idle|前面的事，我先排好給你。|Let me set out the first part for you.
 s|sky
 a|idle|天上請鳥兒吃大餐。烏龜跟鳥兒借羽毛，也飛上去了。|The birds were invited to a feast in the sky. Tortoise borrowed some feathers, and flew up, too.
 a|idle|他取了一個新名字，叫「你們大家」。|He took a new name for himself. It was All of You.
@@ -51,10 +51,10 @@ a|idle|主人說：「菜是給你們大家的。」他就全部吃光了。|"Th
 a|idle|鳥兒把羽毛都拿回去。他下不來，就請鸚鵡帶話給他太太。|The birds took back their feathers. He was stuck, so he asked Parrot to take a message to his wife.
 @nadir
 g|idle|我們班有人學他。講師叫你們大家做題目，他說他不叫這個。|Somebody in my class tried it. "All of you, do this one," said the teacher, and he said that wasn't his name.
-g|happy|結果他多做兩題！說吧！|He got two extra! Go on!
+g|happy|結果他多做兩題！|He got two extra!
 @ahd
-g|idle|我記得。先問清楚是給誰的。|I remember. Always ask who it's for.
-g|idle|他怎麼下來？說吧。|How does he get down? Go on.
+g|idle|先問清楚是給誰的。|Always ask who it's for.
+g|idle|他怎麼下來？|How does he get down?
 @vellamo
 g|happy|我現在訂合約，都寫客人的本名！|I make sure that I put people's real names on contracts now!
 g|happy|不准叫「你們大家」！快說！|Nobody's allowed to be called All of You! Go on!
@@ -66,7 +66,7 @@ g|happy|我記得！鸚鵡飛下去了！|I remember! Parrot was flying down!
 g|nervous|烏龜還在上面！快點，他會冷！|Tortoise is still up there! Hurry, he'll be cold!
 @shirin
 g|happy|我這次先吃飽才來的！|I had my dinner before I came this time!
-g|happy|可以放心聽他吃了！說吧！|So I can bear to hear him eat! Go on!
+g|happy|可以放心聽他吃了！|So I can bear to hear him eat!
 
 # 1
 s|farmland
@@ -361,7 +361,7 @@ g|idle|這種我遇過。進城要繳鞋子稅，結果我的駱駝有四隻腳�
 a|surprised|真的？|Really?
 g|happy|真的！我就說牠沒有穿鞋，是光腳！省了一大筆！|Really! I said she wasn't wearing any, she was barefoot! It saved me a fortune!
 a|happy|……烏龜應該請你幫忙。|…Tortoise should have asked you.
-g|happy|他付不起！這個結局九十分！|He couldn't afford me! Ninety for this ending!
+g|happy|他付不起！他連一雙鞋子都沒有！|He couldn't afford me! He hasn't even got a pair of shoes!
 @mizan
 g|idle|一條路，走過去，走回來，走過去，走回來。|One path. There and back, and there and back.
 a|idle|嗯。每次都一樣。|Mm. It's the same every time.

@@ -200,7 +200,7 @@ a|nervous|……她說了喔。|…She told you.
 g|happy|她說牠好緊張！叫我去摸摸牠！|She says it's nervous! She told me to go and pat it!
 a|happy|好。那你走第五個門。|All right. You take the fifth door.
 s|palace-hall-dusk
-a|idle|黑屋子裡有六樣寶物。國王說，它們都是自己走進去的。|There are six treasures in a dark house. The king says that they walked in by themselves.
+a|idle|黑屋子裡有六樣寶物。國王說它們都是自己走進去的。|There are six treasures in a dark house. The king says that they walked in by themselves.
 g|happy|自己走進去的？！那就是動物了！|By themselves?! Then they are animals!
 a|idle|不可以點燈，也不可以說話。|No lamps, and no talking.
 g|nervous|不可以說話……那我用心裡說：「不要怕，不要怕。」|No talking… Then I'll say it in my head. "Don't be scared, don't be scared."
@@ -294,9 +294,9 @@ a|idle|Vellamo 摸到平平硬硬的。她後來想起來，是皮的，邊邊�
 @nadir
 a|idle|Nadir 摸到像繩子的。他後來想起來，是三股編在一起的。|Nadir felt something like a rope. It was three strands, he remembered later, plaited together.
 @ahd
-a|idle|Ahd 摸到滑滑彎彎的。她說，到最上面，彎成了一個鉤子。|Ahd felt something smooth and curved. At the very top, she said, it bent right over into a hook.
+a|idle|Ahd 摸到滑滑彎彎的。她說到最上面，彎成了一個鉤子。|Ahd felt something smooth and curved. At the very top, she said, it bent right over into a hook.
 @shirin
-a|idle|Shirin 摸到薄薄一大片。她說，邊邊垂到地上，還在發抖。|Shirin felt something large and thin. It hung down to the floor, she said, and it was shaking.
+a|idle|Shirin 摸到薄薄一大片。她說邊邊垂到地上，還在發抖。|Shirin felt something large and thin. It hung down to the floor, she said, and it was shaking.
 @chandani
 a|idle|Chandani 摸到好長的毛。她後來想，那個「噗」，不像打噴嚏。|Chandani felt long hair. She's been thinking, and that "pfft" didn't sound like a sneeze.
 @mizan
@@ -386,7 +386,7 @@ g|happy|對耶！我第一個發現的！而且真的是王子！我全對！！
 a|happy|他不是王子喔。|He isn't a prince, you know.
 g|happy|Nadir 也可以當王子啊！怕黑的王子！好可愛！|Nadir could be a prince! A prince who's scared of the dark! How sweet!
 g|idle|不過 Vellamo 摸我的書耶……她有沒有說皮很好？|But Vellamo was feeling my book… Did she say that it's good leather?
-a|happy|她說，這個不便宜。|She said that it wasn't cheap.
+a|happy|她說這個不便宜。|She said that it wasn't cheap.
 g|sad|……只有她懂。|…At last. Somebody understands.
 @chandani
 g|surprised|是 Vellamo 的頭髮！！難怪香香的！！|It was Vellamo's hair!! No wonder it smelled so nice!!
@@ -395,7 +395,7 @@ g|happy|因為我真的摸過大象嘛！|Well, I've really patted one!
 g|nervous|那個……我有一件事要說……|Um… There's something that I've got to tell you…
 a|idle|什麼事？|What is it?
 g|sad|碰到 Mizan 的，是我另一隻手……我想找還有沒有毛……|It was my other hand that touched Mizan… I was feeling about for more hair…
-a|happy|他早就知道了。他說，那隻手也嚇到了。|He knows. He said that the hand was frightened, too.
+a|happy|他早就知道了。他說那隻手也嚇到了。|He knows. He said that the hand was frightened, too.
 g|happy|……那我明天帶胡蘿蔔餅去！放在兩步遠的地方！|…Then I'll take him some carrot cake tomorrow! And put it down two steps away!
 @mizan
 g|happy|六個叫聲。所以是六個人。|Six yells. So there were six people.

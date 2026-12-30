@@ -47,7 +47,7 @@ a|happy|看你選哪一個結局。|It depends on which ending you choose.
 g|sad|這種回答就是不夠的意思！|That means that it isn't!
 
 # recap
-a|idle|前面我說快一點。|I'll go quickly over the first part.
+a|idle|茶還熱。我先把前面說一遍。|The tea's still hot. I'll run through the first part.
 s|market-stall
 a|idle|僕人在巴格達的市場看到死神。死神看了他一眼，還舉起手。|A servant saw Death in the market in Baghdad. She gave him a look, and raised her hand.
 a|nervous|他以為死神在兇他，就跟主人借馬，往薩邁拉逃。|He thought that she was threatening him. So he borrowed his master's horse, and fled to Samarra.
@@ -70,7 +70,7 @@ g|nervous|那匹馬現在還好嗎？有沒有喝水？|Is the horse all right? 
 g|happy|還有那個揮手的小孩！我一直在想他！|And that boy who was waving! I keep thinking about him!
 @shirin
 g|sad|我第一次聽完就想哭了！他越跑越近耶！|I wanted to cry the first time! The harder he ran, the closer he got!
-g|nervous|手帕準備好了。說吧。|I've got my handkerchiefs. Go on.
+g|nervous|手帕準備好了。|I've got my handkerchiefs.
 
 # 1
 s|market-stall
@@ -121,7 +121,7 @@ o|躲在主人家的地窖|Down in the master's cellar
 a|happy|地窖！很近，又涼。可是他覺得，死神一定會先找家裡。|The cellar! It's close, and it's cool. But he thought that Death was sure to look at home first.
 a|surprised|他要去薩邁拉。那是另一座城，在北邊，馬跑一整天，天黑以前才到得了。|He'd go to Samarra. It's another city, to the north. It'd take the horse all day to get there before dark.
 o|另一座城，薩邁拉|To another city, Samarra
-a|surprised|薩邁拉，對了！在北邊，馬要跑一整天。他想，那裡沒有人認識他，死神也找不到。|Samarra is right! It's to the north, a whole day's ride. Nobody knew him there, he thought. Death would never find him.
+a|surprised|薩邁拉，對了！在北邊，馬要跑一整天。他心想：「那裡沒有人認識我，死神也找不到。」|Samarra is right! It's to the north, a whole day's ride. Nobody knew him there, he thought. Death would never find him.
 o|坐船到海上去|Out to sea on a boat
 a|happy|坐船！海好大，很難找。可是巴格達離海好遠，還要等船。他一刻都不想等。|A boat! The sea's a big place to look. But it's a long way from Baghdad, and he'd have to wait. He couldn't bear to wait.
 a|surprised|他要去薩邁拉。那是另一座城，在北邊，馬跑一整天，天黑以前才到得了。|He'd go to Samarra. It's another city, to the north. It'd take the horse all day to get there before dark.
@@ -391,7 +391,7 @@ g|idle|……他沒有。他那個是睡過頭。|…Not him. He overslept.
 
 # end wind
 s|palace-hall
-a|idle|在更老的說法裡，僕人的主人，是所羅門國王。大家都說，連風都聽他的話。|In an older telling, the man runs to King Solomon. They say that even the wind did as he told it.
+a|idle|在更老的說法裡，僕人的主人，是所羅門國王。大家都說連風都聽他的話。|In an older telling, the man runs to King Solomon. They say that even the wind did as he told it.
 a|nervous|那個人跑進王宮，嘴唇都發青了，說：「死神瞪了我一眼！叫風把我送走！越遠越好！」|He came running into the palace, and his lips had gone blue. "Death glared at me!" he said. "Tell the wind to carry me off! As far as it can!"
 a|idle|國王說：「你要去哪裡？」他說：「印度！」那是他想得到最遠的地方。|"Where do you want to go?" said the king. "India!" said the man. It was the furthest place that he could think of.
 s|sky|wind
@@ -405,9 +405,9 @@ a|sad|國王低下頭，看著自己招過手的那隻手。|The king bowed his 
 a|sad|最後那一句是我自己加的。詩裡沒有寫國王後來怎麼想。|I added that last line. The poem doesn't say how the king felt.
 a|idle|我想到借馬的主人，也想到國王。他們都是因為心軟，才幫忙的。|It made me think of the master with the horse, and the king. They only helped because they were kind.
 @nadir
-g|surprised|死神自己也算不出來？！她那天在想交通問題？！|Even Death couldn't work it out?! She was worrying about how he'd get there?!
+g|surprised|死神自己也算不出來？！她那天在想他要怎麼過去？！|Even Death couldn't work it out?! She was worrying about how he'd get there?!
 a|happy|嗯。她想了一整天。|Mm. She'd thought about it all day.
-g|happy|一百對翅膀，時速要多少……我可以算給她……|A hundred pairs of wings. How fast would that go… I could work it out for her…
+g|happy|一百對翅膀，一個時辰可以飛多遠……我可以算給她……|A hundred pairs of wings. How fast would that go… I could work it out for her…
 g|idle|不過國王好可憐。他不知道。他只有聽到一半的資料。|I'm sorry for the king, though. He didn't know. He'd only been told half of it.
 a|sad|如果他知道呢？|And if he had known?
 g|idle|……那他要跟那個人說嗎？我想不出來。這題好難。我先不寫答案。|…Would he have to tell the man? I can't work that out. It's a hard one. I'll leave it blank for now.

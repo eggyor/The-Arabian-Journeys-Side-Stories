@@ -44,7 +44,7 @@ a|idle|都不是。對方開的價錢，好奇怪。|None of those. It's a very 
 g|happy|我最喜歡奇怪的價錢了！|I love an odd price!
 
 # recap
-a|idle|前面你還記得吧。我說快一點。|You remember the first part, I think. I'll be quick.
+a|idle|茶還熱。我先把前面說一遍。|The tea's still hot. I'll run through the first part.
 s|bamboo-grove
 a|idle|本來故事都叫「老虎的故事」。蜘蛛阿南西想改成他的名字。|All the stories used to be called Tiger stories. Anansi the spider wanted them to have his name.
 a|idle|老虎說：「你把蛇活捉來，我就答應。」大家都笑他。|"Bring me Snake, alive," said Tiger, "and you can have them." Everybody laughed.
@@ -56,7 +56,6 @@ g|happy|我量了一下我自己！躺著比站著長！|I measured myself! I'm 
 g|idle|所以蛇應該選早上量。說吧。|So Snake should have done it in the morning. Go on.
 @ahd
 g|idle|有人說我沒有誰高的時候，我現在都先看他手上有沒有繩子。|When people say I'm not as tall as somebody, I look to see if they've got a rope.
-g|idle|說吧。|Go on.
 @vellamo
 g|happy|我拿他那招去賣布！「有人說你穿不了這個顏色」！|I used his trick to sell cloth! "People say you couldn't wear this colour"!
 g|happy|一個早上賣了三匹！快說！|I sold three rolls in a morning! Go on!
@@ -68,7 +67,7 @@ g|happy|小豬後來有回家！我決定的！|The little pig got home safely! 
 g|happy|所以你可以放心說了！|So you needn't worry! Go on!
 @shirin
 g|idle|現在有人說「大家都在說你」，我都會先問：「大家是誰？」|If anyone tells me "people are talking about you" now, I say, "Which people?"
-g|happy|結果每次都只有他一個！快說！|And it's always just the one! Go on!
+g|happy|結果每次都只有他一個！|And it's always just the one!
 
 # 1
 s|bamboo-grove
@@ -114,7 +113,7 @@ s|forest
 a|sad|我總會想，那天笑他的動物裡，有沒有誰回家以後不好意思。|I always wonder if any of the animals who'd laughed felt bad about it at home.
 a|idle|第一天，阿南西在蛇每天走的路上，掛了一個藤蔓做的圈。|On the first day Anansi hung a loop of vine across the path that Snake took every day.
 a|idle|圈裡放了蛇最喜歡的果子。他自己拉著藤蔓的另一頭，躲在草叢裡。|He put some of Snake's favourite berries in it. Then he hid in the bushes, holding the other end.
-a|idle|他想，蛇一伸頭去吃，他就拉緊。|When Snake put his head in, he'd pull it tight.
+a|idle|他心想：「蛇一伸頭去吃，我就拉緊。」|When Snake put his head in, he'd pull it tight.
 a|idle|蛇來了。牠看看果子，看看那個圈，慢慢趴了上去。|Along came Snake. He looked at the berries, and he looked at the loop. Slowly he settled himself on top.
 a|surprised|阿南西用力拉！結果蛇吃完果子，搖搖尾巴走了。|Anansi pulled with all his might! And Snake finished the berries, waved his tail, and went off.
 q|為什麼沒有抓到？|Why didn't it work?
@@ -152,7 +151,7 @@ a|idle|阿南西坐在草叢裡，手都磨紅了。他說：「明天再來。�
 s|forest
 a|idle|第二天，他挖了一個好深的坑。|On the second day he dug a very deep pit.
 a|happy|坑底放了一串香蕉。坑的旁邊，他全部塗上了油。|He put a bunch of bananas at the bottom. Then he greased the sides all the way round.
-a|idle|他想，蛇爬下去吃，就滑得上不來了。|Snake would climb down to eat, and it'd be too slippery to get out.
+a|idle|他心想：「蛇爬下去吃，就滑得上不來了。」|Snake would climb down to eat, and it'd be too slippery to get out.
 a|idle|蛇來了。牠看看香蕉，看看那些亮亮的油。|Along came Snake. He looked at the bananas, and he looked at the shiny grease.
 a|idle|牠想了一下，轉過身去。|He thought for a moment, and turned himself round.
 a|surprised|過了一會兒，坑裡的香蕉都不見了。蛇一滴油都沒有沾到。|A little later the bananas were all gone. And there wasn't a drop of grease on Snake.
@@ -193,7 +192,7 @@ a|idle|蛇走以前還說：「謝謝招待。明天吃什麼？」|"Thank you f
 s|bamboo-grove-dusk
 a|idle|第三天，阿南西用樹枝搭了一個小籠子，縫剛好可以讓蛇鑽進去。|On the third day Anansi built a little cage of sticks, with gaps just wide enough for Snake.
 a|idle|他放了幾顆芒果，引來一隻小豬。小豬在裡面吃得好開心。|He put some mangoes in it, and along came a little pig. It went in, and ate very happily.
-a|idle|他想，蛇鑽進去吃了小豬，肚子變大，就出不來了。|Snake would go in and eat the pig. Then he'd be too fat to get out.
+a|idle|他心想：「蛇鑽進去吃了小豬，肚子變大，就出不來了。」|Snake would go in and eat the pig. Then he'd be too fat to get out.
 a|nervous|他有一點對不起那隻小豬。我也是。|He felt a little sorry about the pig. So do I.
 a|idle|蛇來了。牠把頭伸進籠子裡。|Along came Snake. He put his head into the cage.
 a|sad|如果是我寫，會先寫小豬有沒有名字。|If I were writing it, I'd start with whether the pig had a name.
@@ -241,10 +240,10 @@ a|idle|他說了一句話。蛇一聽，就自己躺到竹子旁邊去了。|He 
 q|阿南西說了什麼？|What did Anansi say?
 o|「躺下來，背就不痛了」|"Lie down. It's good for your back"
 a|happy|蛇全身都是背耶，那要躺好久。他說的是跟長度有關的。|Snakes are all back, though. It'd take for ever. No, it was about how long he was.
-a|surprised|他說：「大家都說，你沒有這根竹子長。」蛇最愛面子了。|"Everyone says that you're shorter than this bamboo," he said. And Snake's very proud.
+a|surprised|他說：「大家都說你沒有這根竹子長。」蛇最愛面子了。|"Everyone says that you're shorter than this bamboo," he said. And Snake's very proud.
 o|「這根竹子送你」|"You can have this pole"
 a|happy|送牠竹子，牠也沒有手可以拿。他說的是跟長度有關的。|He's got no hands to hold it with. No, it was about how long he was.
-a|surprised|他說：「大家都說，你沒有這根竹子長。」蛇最愛面子了。|"Everyone says that you're shorter than this bamboo," he said. And Snake's very proud.
+a|surprised|他說：「大家都說你沒有這根竹子長。」蛇最愛面子了。|"Everyone says that you're shorter than this bamboo," he said. And Snake's very proud.
 o|「大家說你沒有竹子長」|"They say the bamboo's longer"
 a|surprised|就是這一句！你也好會騙蛇。|That's the one! You'd be good at tricking snakes.
 q|end
@@ -310,7 +309,7 @@ a|nervous|不好嗎？|Isn't it any good?
 g|angry|太好了才生氣！我本來笑得好好的！|It's too good, that's why I'm cross! I was having such a nice laugh!
 g|idle|不過這四天，很像我們商會的新人。|Those four days are just like our new recruits, though.
 g|happy|前三天一直送東西，第四天才學會聊天！|For three days they give things away. On the fourth, they learn to talk!
-g|happy|九十三分！老虎那句「我答應過的」，加兩分！|Ninety-three! And two more for Tiger's "I gave my word"!
+g|happy|不過最好的一句是老虎的：「我答應過的。」我聽了好想鼓掌！|But the best line's Tiger's. "I gave my word." I wanted to clap!
 @mizan
 g|idle|蛇很直。那不是牠的形狀。|Snake's straight. That isn't his shape.
 a|sad|嗯。|Mm.

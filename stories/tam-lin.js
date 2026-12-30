@@ -43,7 +43,7 @@ a|nervous|……是。|…It is.
 g|lovestruck|（馬上坐好，抱住墊子）|(sitting up at once, and hugging a cushion)
 
 # recap
-a|idle|前面你還記得吧。我說快一點。|You remember the first part, I think. I'll be quick.
+a|idle|同一個開頭，這次說短一點。|It's the same beginning, only shorter this time.
 s|forest-dusk|wind
 a|idle|珍妮特在樹林裡認識了譚林。他摔下馬的時候，被仙后帶走了。|Janet met Tam Lin in the wood. He'd fallen from his horse, and the fairy queen had taken him.
 a|idle|仙人每七年要交一個人給地獄。他怕今年輪到自己。|Every seven years the fairies had to give someone to hell. He was afraid that this year it'd be him.
@@ -52,19 +52,19 @@ a|surprised|他變成蛇，變成熊，變成獅子，又變成燒紅的鐵。�
 a|idle|最後他變回了人。仙后停下馬，轉過頭來。|At last he was a man again. The fairy queen stopped her horse, and turned round.
 @nadir
 g|idle|我查過了。燒紅的鐵，手要包濕布，而且只能抓很短。|I looked it up. If iron's red-hot, you need wet cloth round your hands, and you can only hold it for a moment.
-g|surprised|她是怎麼做到的？！說吧！|How did she do it?! Go on!
+g|surprised|她是怎麼做到的？！|How did she do it?!
 @ahd
 g|idle|我這幾天抱過一袋麵粉，看可以抱多久。|I've been holding a sack of flour, to see how long I could.
-g|happy|麵粉不會變成熊。說吧。|Flour doesn't turn into a bear. Go on.
+g|happy|麵粉不會變成熊。|Flour doesn't turn into a bear.
 @vellamo
 g|happy|我把這首歌學起來了！只會變成獅子那一段！|I've learned the song! Only the bit with the lion!
-g|nervous|隔壁叫我不要再唱了。快說！|Next door asked me to stop. Go on!
+g|nervous|隔壁叫我不要再唱了。|Next door asked me to stop.
 @mizan
 g|idle|我把他變的東西，全部畫在同一個輪廓裡面。|I drew everything he turned into, all inside one outline.
-g|happy|是她手臂的形狀。說吧。|It's the shape of her arms. Go on.
+g|happy|是她手臂的形狀。|It's the shape of her arms.
 @chandani
 g|happy|我練習過了！我抱著小黑，牠一直掙扎，我都沒有放！|I've been practising! I held on to Blackie, and he struggled and struggled, and I didn't let go!
-g|nervous|後來牠生氣了。快說！|Then he got cross. Go on!
+g|nervous|後來牠生氣了。|Then he got cross.
 @shirin
 g|lovestruck|我連作夢都在十字路口等！|I've been waiting at crossroads in my dreams!
 g|angry|結果等到我們主管！快說，我要洗眼睛！|And who turns up? My boss! Go on, I need to get him out of my head!

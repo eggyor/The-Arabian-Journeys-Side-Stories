@@ -43,7 +43,7 @@ a|happy|有。可是要等到第四段。|There is. You've got to wait till part
 g|surprised|那麼後面？！好，我忍！|That late?! All right, I'll be brave!
 
 # recap
-a|idle|前面我很快說一次。|I'll go quickly over the first part.
+a|idle|前面我挑幾句重要的說。|I'll just give you the parts that matter.
 s|private-courtyard
 a|idle|一對夫妻偷摘了仙女花園裡的菜，仙女要他們拿剛出生的女兒來換。|A couple stole some greens from a fairy's garden. In return, she took their newborn daughter.
 a|idle|仙女把女孩養大。因為怕失去她，就讓她住進一座沒有門的塔。|The fairy brought her up. She was so afraid of losing her that she put her in a tower with no door.
@@ -51,22 +51,22 @@ a|idle|女孩把長髮放下來，仙女就爬上去。後來王子也學會了�
 a|idle|有一天，仙女發現了。她一隻手抓著頭髮，一隻手拿起剪刀。|One day the fairy found out. She took hold of the hair in one hand, and a pair of scissors in the other.
 @nadir
 g|happy|我算出來了！要留一百年以上！|I worked it out! It'd take over a hundred years to grow!
-g|idle|所以那個仙女一定有用魔法。說吧。|So the fairy must have used magic. Go on.
+g|idle|所以那個仙女一定有用魔法。|So the fairy must have used magic.
 @ahd
 g|idle|我記得。我還沒有生完氣。|I remember. I'm not done being angry.
 g|idle|不過說吧。|But go on.
 @vellamo
 g|idle|我上次回去，把庫房的鑰匙多打了一副給學徒。|After last time, I had a spare storeroom key made for my apprentice.
-g|happy|都是你害的！快說！|That's your doing! Go on!
+g|happy|都是你害的！|That's your doing!
 @mizan
 g|idle|我畫了那座塔。後來幫它加了一個門。|I drew that tower. And then I gave it a door.
-g|happy|好看多了。說吧。|It looks much better. Go on.
+g|happy|好看多了。|It looks much better.
 @chandani
 g|happy|我今天綁了辮子來！這樣就不怕人家爬！|I've come in plaits today! So nobody can climb me!
 a|surprised|……辮子好像比較好爬。|…I think plaits are easier to climb.
 @shirin
 g|happy|剪刀！停在剪刀那裡！我記得！|The scissors! You stopped at the scissors! I remember!
-g|nervous|這幾天我剪線頭都會緊張！快說！|I've been nervous about cutting threads all week! Go on!
+g|nervous|這幾天我剪線頭都會緊張！|I've been nervous about cutting threads all week!
 
 # 1
 s|private-courtyard
@@ -251,10 +251,10 @@ a|sad|我知道。|I know.
 g|sad|「你的小鳥不在了」……她說這句的時候，自己也沒有小鳥了吧。|"Your little bird's gone…" It was her little bird, too, though.
 a|sad|嗯。她把兩個人的都剪掉了。|Mm. She cut it off for both of them.
 g|idle|氣頭上做的決定就是這樣，價錢都是後來才看到。|That's what happens when you decide things in a temper. You only see the price later.
-g|happy|不過那個女孩！荒野求生，還帶雙胞胎！|But that girl! Surviving in the wild, with twins!
+g|happy|不過那個女孩！一個人在荒野，還帶著雙胞胎！|But that girl! Alone in the wild, with twins!
 g|happy|她來我商隊，我直接讓她管補給！|If she joined my caravan, I'd put her in charge of supplies!
 a|happy|九十分？|Ninety points?
-g|happy|九十四！仙女那邊沒交代，扣六分！|Ninety-four! Six off, for never telling us about the fairy!
+g|happy|先不給！仙女那邊你沒有說完，我還在等！|Not yet! You haven't finished with the fairy, and I'm waiting!
 @mizan
 g|idle|他看不見的時候，是用聽的找到她。|He couldn't see, and he found her by listening.
 a|idle|第一次也是。他先聽到歌。|It was like that the first time, too. He heard the song first.

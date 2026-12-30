@@ -224,7 +224,7 @@ a|happy|坎貝是什麼味道？|What does Cambay smell like?
 g|laughing|草！還有一點臭。哇嘎嘎！|Grass! And a bit stinky. Wakakaka!
 @shirin
 g|sad|糟糕，我要哭了。小孩問這種問題，最厲害了。|Oh no, I'm going to cry. Nothing beats a child asking that.
-g|angry|快穿上！趁他出差！加油！|Put it on! Quick, while he's away on business! You can do it!
+g|angry|快穿上！趁他還沒有回來！加油！|Put it on! Quick, before he comes back! You can do it!
 a|idle|孩子還拉著她的袖子。|The child still had hold of her sleeve.
 g|sad|……啊。對喔。|…Ah. Right.
 
@@ -321,7 +321,7 @@ g|happy|去的路和回來的路，中間圍出一塊很大的地方。很好看
 g|idle|那位老婦人是門的鉸鏈。門動了，大家只看門。|The old woman is the hinge. When a door moves, people only look at the door.
 a|surprised|這一句可以給我嗎？|May I have that line?
 g|happy|可以。|You may.
-g|sad|（摸了摸杯緣）說到鉸鏈，忽然有點難過。真奇怪。|(Touching the rim of the cup) Saying "hinge" made me a little sad. How odd.
+g|idle|（摸了摸杯緣）我家的門也有鉸鏈。我回去看看它。|(touching the rim of the cup) My door's got hinges, too. I'll have a look at them when I get home.
 @chandani
 g|happy|背著小孩飛！我就說可以吧！|She flew with the children! I told you she could!
 g|angry|可是那個女王好壞！打老婆婆的人最壞了！|But that queen's horrible! Hitting an old lady is the worst!
@@ -361,8 +361,8 @@ g|idle|所以說沒見過的人，可能只是看的時間不對。|So the peopl
 a|surprised|……我沒有這樣想過。|…I'd never thought of that.
 g|happy|記下潮汐，站對時間，就見得到。這個方法還沒有人試過。|Record the tides, stand there at the right hour, and you'd see her. No one's tried that yet.
 a|happy|小女兒會需要一個你這樣的弟弟。|That little girl could have used a brother like you.
-g|nervous|姊，小時候我說觀星台的台階會咬人，要你背我上去。|Sis, when I was little I said the observatory steps would bite me, so you had to carry me.
-g|happy|其實我知道不會咬。我想坐高一點。|I knew they didn't bite, really. I liked being higher up.
+g|nervous|觀星台的台階不會咬人。小時候那樣說，是要你背我上去。|The observatory steps don't bite, Sis. I only said so when I was little, so that you'd carry me.
+g|happy|坐在你背上，看得比較高。|I could see farther from up there.
 a|happy|我也知道。|I knew that, too.
 @ahd
 g|idle|她走了。這是對的。|She left. That was right.
@@ -454,9 +454,9 @@ a|idle|別的說法要走好多年。|The other tellings take years.
 g|happy|她往上的路，應該是螺旋。轉一圈，高一點。|Her path up must be a spiral. One turn, a little higher.
 g|happy|今天最漂亮的形狀，就是這個。|That's the prettiest shape today.
 a|idle|漁夫只看了一次。|The fisherman only saw it once.
-g|sad|（眨了眨眼）……為什麼呢。明明沒有人難過。|(Blinking) …Why is that? No one in it is even sad.
-a|happy|也許是因為太好看了。|Perhaps because it was too lovely.
-g|idle|嗯。有可能。|Mm. Possibly.
+g|idle|她轉第一圈的時候，地上還看得到她的影子。第二圈就沒有了。|On the first turn you could still see her shadow on the ground. By the second it had gone.
+a|happy|……你連影子都看到了。|…You even saw the shadow.
+g|happy|嗯。我有一直看。|Mm. I kept looking.
 @chandani
 g|happy|他有還！他是好人！我就知道有好人！|He gave it back! He's a good person! I knew there'd be one!
 g|nervous|那她在天上，有沒有小動物陪她？|But does she have any animals to keep her company up there?

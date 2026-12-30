@@ -43,7 +43,7 @@ a|idle|他變有錢的方法，有一點奇怪。|He goes about it in rather an 
 g|happy|越奇怪越好！說不定可以學！|The odder the better! Maybe I can pick something up!
 
 # recap
-a|idle|前面我說快一點。|I'll go quickly over the first part.
+a|idle|茶還熱。我先把前面說一遍。|The tea's still hot. I'll run through the first part.
 s|market-stall
 a|idle|有個窮人放走了一隻鹿。鹿卻把他載到遠遠的大城，丟著就走。|A poor man let a deer go. She said she'd repay him. Then she carried him to a faraway city, and left him there.
 a|idle|他餵了一隻負鼠。負鼠幫他偷東西，害他被關進牢裡。|He fed a possum. It stole things for him, and he ended up in jail.
@@ -303,12 +303,12 @@ a|idle|因為你也是這樣開始的？|Because that's how you started?
 g|idle|嗯。船把我丟在港口的那次，我在岸上罵了一整天。|Mm. When that ship left me behind, I stood on the shore and swore all day.
 g|happy|結果就在那個港口，我遇到第一個大客戶！|And it was in that very port that I met my first big customer!
 a|surprised|那你還氣那個船長嗎？|Are you still angry with the captain?
-g|happy|氣！可是現在只氣半天！九十二分！|Yes! But only for half the day! Ninety-two!
+g|happy|氣！可是現在只氣半天！|Yes! But only for half the day!
 @mizan
 g|idle|鹿只畫了一條線，從這裡到那裡。最簡單的一條。|She only drew one line, from here to there. It's the simplest one.
 a|idle|可是最長。|But it's the longest.
 g|happy|嗯。後面那些彎，都要先有這條才彎得出來。|Mm. None of the bends could've happened without it.
-g|idle|我剛來學城的時候，也是誰都不認識。|I didn't know a soul either, when I first came here to study.
+g|idle|我剛到學院的時候，也是誰都不認識。|I didn't know a soul either, when I first came to the academy.
 a|idle|你那時候怎麼想？|What did you think?
 g|happy|我想，這裡的屋頂好方。看久了，就認識了。|I thought, what square roofs they've got. After a while, I knew them all.
 @chandani

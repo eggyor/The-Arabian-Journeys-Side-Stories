@@ -24,7 +24,7 @@ g|surprised|用走的？！|On foot?!
 @ahd
 g|idle|蛇不對。|The snake's wrong.
 a|nervous|……我還沒有開始。|…I haven't started yet.
-g|headache|好。我等。|All right. I'll wait.
+g|idle|好。我等。|All right. I'll wait.
 @vellamo
 g|happy|終於！我每次打分數，今天正式上任！|At last! I'm always giving marks, and today it's official!
 a|happy|要公平喔。|You have to be fair.
@@ -43,7 +43,7 @@ a|idle|你平常都怎麼評？|How do you usually do it?
 g|happy|先倒茶，再看誰先哭！|I pour the tea, and see who cries first!
 
 # recap
-a|idle|前面你還記得吧。我說快一點。|You remember the first part, I think. I'll be quick.
+a|idle|前面我挑幾句重要的說。|I'll just give you the parts that matter.
 s|caravan-road
 a|idle|一個趕駱駝的人，用袋子把蛇從火裡救出來。蛇卻要咬他。|A camel driver lifted a snake out of a fire in his bag. Then it wanted to bite him.
 a|idle|他們一路問人評理。母牛、棗椰樹和路，都判蛇贏。|They asked for judges along the way. The cow, the date palm and the road all ruled for the snake.
@@ -52,22 +52,22 @@ a|idle|最後來了狐狸。牠說不相信蛇裝得進那個袋子，要看一�
 a|idle|蛇爬了進去。現在，袋口就在那個人手裡。|The snake crawled in. And now the man had the mouth of the bag in his hand.
 @nadir
 g|happy|我回去重算了！三個證人裡面，沒有一個認識那個人！|I went over it again! Not one of the three witnesses had ever met the man!
-g|idle|所以證據還不夠。說吧！|So the evidence won't do. Go on!
+g|idle|所以證據還不夠。|So the evidence won't do.
 @ahd
 g|headache|上次我判了蛇不對，又判了人不對。|Last time I ruled against the snake. Then I ruled against the man.
-g|idle|今天再判一次。說吧。|I'll try again today. Go on.
+g|idle|今天再判一次。|I'll try again today.
 @vellamo
 g|happy|三比零，結果換狐狸上場！這種比賽我可以看一百次！|Three–nil, and on comes the fox! I could watch that match a hundred times!
 g|happy|裁判就位！說！|The judge is ready! Go on!
 @mizan
 g|idle|我今天帶了一個袋子。|I brought a bag today.
-g|happy|我想看，袋口到底有多大。說吧。|I want to see how big the opening is. Go on.
+g|happy|我想看，袋口到底有多大。|I want to see how big the opening is.
 @chandani
 g|sad|我後來對路說了對不起。還叫驢子走輕一點。|I said sorry to the road. And I told the donkeys to tread more softly.
-g|happy|牠們有聽！快說！|They listened! Go on!
+g|happy|牠們有聽！|They listened!
 @shirin
 g|idle|我把這件事拿去問同事，結果我們吵到關門。|I asked the others at the bank. We argued until closing time.
-g|happy|三個判人，三個判蛇，主管叫我們回家！快說！|Three for the man, three for the snake, and the boss sent us all home! Go on!
+g|happy|三個判人，三個判蛇，主管叫我們回家！|Three for the man, three for the snake, and the boss sent us all home!
 
 # 1
 s|caravan-road|wind
@@ -116,7 +116,7 @@ g|idle|可是她說的是她的主人，不是這個人。這是兩個題目。|
 g|sad|每天都給。|Every day, she gave.
 g|angry|那個主人不對。……可是蛇還是不對。|The master's wrong. …But the snake's still wrong.
 a|idle|所以都不對？|So they both are?
-g|headache|先都記著。|Put them both down, for now.
+g|idle|先都記著。|Put them both down, for now.
 @vellamo
 g|sad|……這個證人好強。本裁判需要手帕。|…That's a strong witness. The court needs a handkerchief.
 g|angry|蛇是在哪裡找到她的？！太會找了！|Where did the snake find her?! That's just too good!
@@ -136,14 +136,14 @@ a|idle|他們又走到一棵棗椰樹下面。那個人停下來乘涼。|Next t
 a|idle|蛇問：「對人好，會得到什麼？」|"If you're good to people, what do you get?" asked the snake.
 a|idle|棗椰樹說：「我站在路邊，誰熱了都可以來。我也請他們吃棗子。」|"I stand by the road," said the palm. "Anyone who's hot can come. I give them dates as well."
 a|sad|樹說：「他們吃飽了，睡醒了，就抬頭看我。」|"They eat, and they have a sleep," said the palm. "And then they look up at me."
-a|sad|樹又說：「他們說，這根可以做斧頭柄，那根可以做門。」|"'That bit would make an axe handle,' they say. 'And that would make a door.'"
+a|sad|樹又說：「他們說這根可以做斧頭柄，那根可以做門。」|"'That bit would make an axe handle,' they say. 'And that would make a door.'"
 a|nervous|那個人本來也抬著頭，趕快把臉低下去。|The man had been looking up as well. Quickly he looked down.
 a|idle|蛇說：「兩個了。」|"That's two," said the snake.
 @nadir
 g|surprised|斧頭柄？！用它自己的手，去砍它自己？！|An axe handle?! They'd use its own arm to cut it down?!
 g|nervous|……我的尺是木頭的。我回去要跟它說謝謝。|…My ruler's made of wood. I'm going to thank it when I get home.
 @ahd
-g|headache|……我靠過樹。我沒有問過它。|…I've leaned on trees. I never asked them.
+g|idle|……我靠過樹。我沒有問過它。|…I've leaned on trees. I never asked them.
 a|happy|你又沒有砍它。|You didn't cut them down.
 g|idle|嗯。可是我也沒有謝它。|No. But I didn't say thank you, either.
 @vellamo
