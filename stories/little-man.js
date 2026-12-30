@@ -143,7 +143,17 @@ a|idle|第二天晚上，小矮人又來了。她給他戒指，他又紡到天�
 a|idle|第三個房間最大。國王說：「紡完這一間，我就娶你。」|The third room was the biggest. "Finish this one," said the king, "and I'll marry you."
 a|idle|國王心想：「全世界也找不到比她更有錢的太太。」|"I couldn't find a richer wife in the whole world," he thought.
 a|idle|小矮人問：「今天給我什麼？」她說：「我什麼都沒有了。」|"What will you give me tonight?" asked the little man. "I've nothing left," she said.
-a|idle|他說：「那等你當了王后，把第一個孩子給我。」|"Then when you're queen," he said, "give me your first child."
+q|這一次，小矮人要什麼？|What does he ask for this time?
+o|王后的王冠|The queen's crown
+a|happy|王冠！項鍊，戒指，再來就是王冠，很順。可是這次他不要亮亮的東西了。|A crown! A necklace, a ring, and then a crown. It fits. But this time he didn't want anything shiny.
+a|idle|他說：「等你當了王后，把你的第一個孩子給我。」|"When you're queen," he said, "give me your first child."
+o|她的第一個孩子|Her first child
+a|surprised|……你猜到了。他說：「等你當了王后，把你的第一個孩子給我。」|…You guessed. "When you're queen," he said, "give me your first child."
+o|她的頭髮|Her hair
+a|happy|頭髮！她身上真的只剩這個了。可是他要的，是她還沒有的東西。|Her hair! It really was all that she had left. But what he wanted was something she didn't have yet.
+a|idle|他說：「等你當了王后，把你的第一個孩子給我。」|"When you're queen," he said, "give me your first child."
+q|end
+r
 a|idle|她心想：「以後的事，誰知道呢。」她就答應了。|"Who knows what'll happen by then?" she thought. And she promised.
 a|idle|天亮的時候，金線堆到了天花板。國王就娶了她。|By dawn, there was gold up to the ceiling. And the king married her.
 a|sad|他們見了三個晚上。她還是沒有問他叫什麼。|They'd spent three nights in the same room. She still hadn't asked his name.
@@ -213,6 +223,19 @@ s|palace-hall
 a|idle|第一天，王后把她聽過的名字全部說了一遍。都不對。|On the first day, the queen said every name she'd ever heard. They were all wrong.
 a|idle|第二天，她派人去外面打聽，帶回來好多奇怪的名字。|On the second, she sent people out to ask, and they brought back some very strange ones.
 a|idle|王后問：「你是不是叫羊腿？」小矮人說：「不對。」|"Are you called Sheepshanks?" asked the queen. "No," said the little man.
+q|換你猜。他叫什麼名字？|Your turn. What's his name?
+o|卡斯帕|Caspar
+a|happy|卡斯帕，這個名字好聽！王后第一天，第一個就猜這個。|Caspar! That's a nice name. It's the very first one the queen tried, on the very first day.
+a|idle|小矮人搖搖頭說：「不對。」|The little man shook his head. "No," he said.
+o|排骨|Spareribs
+a|surprised|排骨！書上真的有這一個。他低頭看了看自己的肚子。|Spareribs! That one's really in the book. He looked down at his tummy.
+a|idle|然後他說：「不對。」|"No," he said.
+o|鞋帶腿|Laceleg
+a|surprised|鞋帶腿！書上真的有這一個。他低頭看了看自己的腳。|Laceleg! That one's really in the book. He looked down at his feet.
+a|idle|然後他說：「不對。」|"No," he said.
+q|end
+r
+a|nervous|沒有猜中也不奇怪。全國的名字都問完了，還是沒有一個對。|I'm not surprised. They'd tried every name in the country, and not one of them was right.
 a|sad|這一句是我自己加的：每說一個名字，他就靠近一點，仔細地聽。|This line I added myself: each time she said a name, he leaned a little closer, and listened very hard.
 s|forest-dusk
 a|idle|第三天晚上，森林深處有一間小房子，門口生了一堆火。|On the third night, deep in the forest, there was a little house with a fire in front of it.

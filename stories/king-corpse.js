@@ -134,8 +134,19 @@ a|idle|第一個人搬去墓地，每天睡在她的骨灰旁邊。|The first ma
 a|idle|第二個人帶著她的骨頭，走了好遠的路，送到聖河裡。|The second took her bones on a long, long journey, to the holy river.
 a|idle|第三個人到處流浪，學到了咒語。他回來，讓她活了過來。|The third wandered far and wide, and learned a spell. He came back, and brought her to life again.
 a|idle|屍鬼問：「她應該是誰的太太？」|"Whose wife should she be?" asked the corpse.
-a|idle|國王說：「救活她的像爸爸，送骨頭的像兒子。陪著她的才是丈夫。」|"One gave her life, like a father. One took her bones, like a son," said the king. "Her husband's the one who stayed."
-a|happy|肩膀忽然輕了。屍鬼大笑一聲，飛回樹上去了。|All at once his shoulder felt light. The corpse gave a shout of laughter, and flew back to its tree.
+q|換成你，你會怎麼回答？|What would you say?
+o|救活她的那個人|The one who brought her back
+a|surprised|沒有他，她就不會醒來。很有道理！可是國王說：「給她生命的人，像爸爸。」|She'd never have woken without him. That makes sense! But the king said, "He gave her life. That's like a father."
+a|idle|國王說：「送骨頭的，像兒子。一直陪著她的那個，才是丈夫。」|"The one who took her bones is like a son," he said. "Her husband's the one who stayed."
+o|送骨頭的那個人|The one who carried her bones
+a|surprised|他走了那麼遠的路！可是國王說：「送骨頭去聖河，是兒子做的事。」|He'd come such a long way! But the king said, "Taking bones to the holy river is what a son does."
+a|idle|國王說：「救活她的，像爸爸。一直陪著她的那個，才是丈夫。」|"The one who gave her life is like a father," he said. "Her husband's the one who stayed."
+o|睡在骨灰旁邊的那個人|The one who slept by her ashes
+a|happy|你跟國王一樣！他也說：「一直陪著她的那個，才是丈夫。」|You and the king agree! "Her husband's the one who stayed," he said.
+a|idle|國王說：「救活她的，像爸爸。送骨頭的，像兒子。」|"The one who gave her life is like a father," he said. "The one who took her bones is like a son."
+q|end
+r
+a|happy|國王一說完，肩膀忽然輕了。屍鬼大笑一聲，飛回樹上去了。|The moment he'd said it, his shoulder felt light. The corpse gave a shout of laughter, and flew back to its tree.
 a|sad|如果是我寫，屍鬼會問她自己。她都已經活過來，站在那裡了。|If I were writing it, the corpse would ask her. There she was, alive again, standing right there.
 @nadir
 g|happy|我選第三個！他學會了別人都不會的東西！|I pick the third one! He learned something nobody else could do!
@@ -169,13 +180,24 @@ a|idle|她哭著求女神。女神說：「把頭接回去，他們就會活過�
 a|surprised|她太高興了，手忙腳亂，把兩顆頭接反了。|She was so happy that she got in a muddle. She put them on the wrong way round.
 a|idle|丈夫的頭在哥哥身上，哥哥的頭在丈夫身上。|Her husband's head was on her brother's body, and her brother's was on her husband's.
 a|idle|屍鬼問：「哪一個才是她的丈夫？」|"Which one is her husband?" asked the corpse.
-a|idle|國王說：「有丈夫的頭的那一個。頭管著全身。」肩膀又輕了。|"The one with her husband's head," said the king. "The head rules the body." And his shoulder felt light.
+q|哪一個是她的丈夫？|Which one is her husband?
+o|有丈夫身體的那個|The one with his body
+a|surprised|牽過她的是那雙手，陪她走路的是那雙腳。這樣想也沒有錯。|Those are the hands that held hers, and the feet that walked beside her. I can see why you'd say so.
+a|idle|不過國王選了另一個：「有丈夫的頭的那一個。頭管著全身。」|But the king chose the other. "The one with her husband's head," he said. "The head rules the body."
+o|有丈夫的頭的那個|The one with his head
+a|happy|選頭！國王也是這樣說：「頭管著全身。頭是誰，他就是誰。」|The head! That's what the king said, too. "The head rules the body. He's whoever his head is."
+o|兩個都算|Both of them
+a|happy|兩個都算！那她以後要煮兩份飯了。可是屍鬼只收一個答案。|Both! She'd have to cook twice as much dinner. But the corpse would only take one answer.
+a|idle|國王說：「有丈夫的頭的那一個。頭管著全身。」|"The one with her husband's head," said the king. "The head rules the body."
+q|end
+r
+a|happy|他又答出來了。肩膀一輕，屍鬼又飛走了。|He'd done it again. His shoulder felt light, and off flew the corpse.
 a|sad|我總會想那個哥哥。他醒來低頭一看，那是別人的手。|I always think about the brother. He woke up and looked down, and they were someone else's hands.
 @nadir
-g|happy|答對了！記得事情的是頭！|He's right! It's your head that remembers things!
+g|happy|國王說得對！記得事情的是頭！|The king's right! It's your head that remembers things!
 g|nervous|……可是我寫字的時候，手自己就會寫。那手應該也記得一點。|…But when I write, my hand does it by itself. So hands must remember a bit as well.
 @ahd
-g|idle|頭。|The head.
+g|idle|我也選頭。|I say the head, too.
 a|surprised|你答得好快。|That was quick.
 g|idle|答應要跟她在一起的，是嘴巴說的。嘴巴在頭上。|He promised to be with her. He said it with his mouth. And that's on his head.
 @vellamo
@@ -200,11 +222,23 @@ a|idle|來來回回，走了二十幾趟。天都快要亮了。|There and back 
 a|idle|屍鬼說了最後一個。有一對父子，救了一對逃難的母女。|The corpse told one last story. A father and son took in a mother and daughter who'd fled from a war.
 a|idle|後來兒子娶了媽媽，爸爸娶了女兒。兩邊都生了孩子。|Later on the son married the mother, and the father married the daughter. Both couples had a child.
 a|happy|屍鬼問：「那兩個孩子，要怎麼叫對方？」|"What should the two children call each other?" asked the corpse.
+q|兩個孩子要怎麼叫對方？|What should they call each other?
+o|我不知道|I don't know
+a|happy|說不知道就對了！這一題，怎麼叫都只對一半。|"I don't know" is just right! Whatever you say, it's only half the answer.
+a|idle|從爸爸那邊算，一個是叔叔。從媽媽那邊算，那個叔叔又變成了外甥。|Count through the fathers, and one's the uncle. Count through the mothers, and that same uncle's the nephew.
+o|一個叫叔叔，一個叫姪子|One's the uncle, one's the nephew
+a|happy|對了一半！從爸爸那邊算，真的是這樣。|You're half right! If you count through the fathers, that's just how it is.
+a|idle|可是從媽媽那邊再算一次，就倒過來了。叔叔變成了外甥。兩種都對。|But count again through the mothers, and it all turns round. The uncle's the nephew. And both are true.
+o|叫兄弟就好|Just "brother"
+a|happy|年紀差不多，真的很像兄弟！可是照輩分算，他們不是。|They're about the same age. They must have seemed like brothers! But that isn't what they are.
+a|idle|從爸爸那邊算，一個是叔叔。從媽媽那邊算，那個叔叔又變成了外甥。|Count through the fathers, and one's the uncle. Count through the mothers, and that same uncle's the nephew.
+q|end
+r
 a|idle|國王想了又想，還是不知道。這一次，他沒有說話。|The king thought and thought, and he didn't know. This time, he said nothing.
 b|off
 a|sad|這一句是我自己加的：風停了，屍鬼也安靜下來，好像在等他。|This line I added myself: the wind dropped, and the corpse went quiet, too, as if it was waiting for him.
 @nadir
-g|surprised|（在手心上畫格子）……每個人都有兩種叫法！沒有一個答案！|(drawing a grid on his palm) …They've each got two names for the other! There can't be just one answer!
+g|surprised|（在手心上畫格子）……真的耶！我算了兩次，兩種叫法都對！|(drawing a grid on his palm) …It's true! I've worked it out twice, and they're both right!
 g|happy|所以國王是真的不知道！頭不會裂！我一開始就說過了！|So the king really doesn't know! His head won't burst! I said so at the start!
 @ahd
 g|headache|爸爸的太太的媽媽……是兒子的太太……|His father's wife's mother… is his own wife…
